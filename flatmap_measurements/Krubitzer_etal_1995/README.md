@@ -1,3 +1,5 @@
+**Published text scale checks:** [approximate A and V dimensions and small auditory patches](documentation/text_scale_checks.md) are retained here as source checks for the provisional tracings, not as independent field-area data.
+
 <!-- missing-region-actions-2026-10-20 -->
 **20 October update:** 1 contours added; 0 revised. [Results and remaining limits](documentation/missing_region_actions_2026-10-20.md) · [Before/after review](review/missing_region_actions.html). Earlier counts and generic exclusions below describe the previous state.
 

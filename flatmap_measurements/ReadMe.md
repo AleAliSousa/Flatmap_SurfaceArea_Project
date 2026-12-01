@@ -1,5 +1,7 @@
 # Flatmap measurements
 
+[Published area values and text checks for optional comparisons](reference_comparison_sources.md) records the distinct roles of literature tables, rough source-paper dimensions, and figure-derived tracings.
+
 **Latest source-line and figure recheck (19 November 2026):** [visual gallery](review_2026-11-19/index.html) · [findings and limits](review_2026-11-19/README.md) · [19 before/after area changes](review_2026-11-19/area_changes.csv). The screen covered 1,906 regional ROIs in 48 processed paper folders; all confirmed correctable line errors were rebuilt and verified.
 
 [Workbook PDF batch](review_workbook_batch_2026-10-20.html): ten additional papers assessed, 57 views and 539 provisional field/component measurements. Includes source toggles, editable ImageJ exports and the 35 unresolved anatomical boundaries in Rosa. [Methods and limits](../reports/workbook_batch_2026-10-20/README.md).
