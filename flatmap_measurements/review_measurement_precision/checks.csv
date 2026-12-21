@@ -1,0 +1,17 @@
+paper,map_id,figure,panel,pdf_page,species,specimen,label,hemisphere,extent,row_id,original_fractional_difference_px,original_mask_mismatched_pixels,proper_crossings,review_rectangle_xyxy,baseline_border_samples,baseline_gt5px,baseline_max_gap_px,candidate_border_samples,candidate_gt5px,candidate_max_gap_px
+Krubitzer_Kaas_1993,fig18,18,NA,25,Miopithecus talapoin,89-55,DM,not assigned,complete,Krubitzer_Kaas_1993::fig18::DM,0.0,0,0,"(419, 303, 623, 604)",440,114,11.79,435,52,9.79
+Huffman_etal_1999,fig12,12,left cortical map,17,Dactylopsila trivirgata,SP1,SII/PV,not reported,complete,Huffman_etal_1999::fig12::SII/PV,0.0,0,0,"(163, 1139, 403, 1381)",370,47,10.2,367,0,3.6
+Krubitzer_etal_1995,fig23,23,NA,33,Tachyglossus aculeatus,E2,A,not assigned,complete,Krubitzer_etal_1995::fig23::A,0.0,0,0,"(251, 459, 616, 717)",656,63,10.79,619,23,9.39
+Lyon_etal_1998,fig08_B,8,B,10,Tupaia belangeri,96-12,V1,contralateral (anatomical side not reported),complete,Lyon_etal_1998::fig08_B::V1,0.0,0,0,"(0, 551, 191, 828)",302,60,12.79,281,0,1.0
+Krubitzer_Kaas_1993,fig14,14,NA,21,Aotus trivirgatus,88-16,17,not assigned,complete,Krubitzer_Kaas_1993::fig14::17,0.0,0,0,"(65, 131, 392, 621)",787,28,7.0,790,0,0.0
+Lyon_etal_1998,fig14_A,14,A,16,Tupaia belangeri,96-81,A,ipsilateral (anatomical side not reported),complete,Lyon_etal_1998::fig14_A::A,0.0,0,0,"(464, 504, 777, 779)",551,41,10.6,540,0,0.0
+Krubitzer_etal_1993,fig19,19,NA,26,Pteropus poliocephalus,202,17,not assigned,complete,Krubitzer_etal_1993::fig19::17,0.0,0,0,"(0, 532, 550, 1666)",2439,20,10.19,2526,0,2.0
+Krubitzer_Kaas_1990,fig21,21,NA,27,Callithrix jacchus,87-51,DM,not assigned,complete,Krubitzer_Kaas_1990::fig21::DM,-0.00048828125,0,0,"(373, 134, 595, 342)",311,9,8.2,285,0,4.39
+Krubitzer_Kaas_1990,fig21,21,NA,27,Callithrix jacchus,87-51,DI,not assigned,complete,Krubitzer_Kaas_1990::fig21::DI,-0.0009765625,0,0,"(373, 134, 595, 342)",371,10,8.0,339,0,4.2
+Huffman_etal_1999,fig08B,8,B,13,Dasyurus hallucatus,NQ5,SII/PV,not reported,complete,Huffman_etal_1999::fig08B::SII/PV,0.0,0,0,"(207, 953, 456, 1177)",607,10,8.2,614,0,1.0
+Lyon_etal_1998,fig11_A,11,A,13,Tupaia belangeri,96-43,V1,ipsilateral (anatomical side not reported),complete,Lyon_etal_1998::fig11_A::V1,0.0,0,0,"(690, 162, 927, 379)",269,7,7.19,243,0,0.0
+Huffman_etal_1999,fig05,5,NA,10,Dactylopsila trivirgata,SP1,C,not assigned,complete,Huffman_etal_1999::fig05::C,0.0,0,0,"(1056, 777, 1312, 1015)",304,6,7.19,303,0,3.0
+Beck_etal_1996,fig16,16,NA,19,Didelphis virginiana,93-88,S1,not assigned,complete,Beck_etal_1996::fig16::S1,0.0,0,0,"(1065, 697, 1351, 974)",286,5,7.19,277,0,1.0
+Beck_etal_1996,fig16,16,NA,19,Didelphis virginiana,93-88,SR,not assigned,complete,Beck_etal_1996::fig16::SR,0.0,0,0,"(1065, 697, 1351, 974)",562,5,7.8,552,0,1.0
+Krubitzer_Kaas_1990,fig13,13,NA,19,Saimiri sciureus,87-16,PV/IG,not assigned,complete,Krubitzer_Kaas_1990::fig13::PV/IG,0.0,0,0,"(577, 237, 717, 361)",140,0,0.0,134,0,0.0
+Krubitzer_Kaas_1990,fig13,13,NA,19,Saimiri sciureus,87-16,2,not assigned,complete,Krubitzer_Kaas_1990::fig13::2,0.0,0,0,"(465, 133, 608, 308)",231,0,1.0,250,0,1.0

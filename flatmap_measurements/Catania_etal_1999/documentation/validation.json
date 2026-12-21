@@ -1,13 +1,109 @@
 {
   "processed_views": 12,
-  "measured_fields": 24,
-  "unmeasured_fields": 64,
+  "measured_fields": 42,
+  "unmeasured_fields": 46,
   "overlaps": [
+    {
+      "map_id": "fig03A_97_81",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Nose",
+      "overlap_pixels": 3694
+    },
+    {
+      "map_id": "fig03A_97_81",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Mouth",
+      "overlap_pixels": 22665
+    },
+    {
+      "map_id": "fig03A_97_81",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Trunk/Limbs medial",
+      "overlap_pixels": 8391
+    },
+    {
+      "map_id": "fig03A_97_81",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Trunk/Limbs caudal",
+      "overlap_pixels": 3953
+    },
+    {
+      "map_id": "fig04A_97_47",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Nose",
+      "overlap_pixels": 5858
+    },
+    {
+      "map_id": "fig04A_97_47",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Mouth",
+      "overlap_pixels": 11926
+    },
+    {
+      "map_id": "fig04A_97_47",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Trunk/Limbs medial",
+      "overlap_pixels": 5123
+    },
+    {
+      "map_id": "fig04A_97_47",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Trunk/Limbs caudal",
+      "overlap_pixels": 3846
+    },
+    {
+      "map_id": "fig05A_97_75",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Nose",
+      "overlap_pixels": 2857
+    },
+    {
+      "map_id": "fig05A_97_75",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Mouth",
+      "overlap_pixels": 8959
+    },
+    {
+      "map_id": "fig05A_97_75",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Trunk/Limbs",
+      "overlap_pixels": 1239
+    },
     {
       "map_id": "fig06A_97_79",
       "field_a": "Somatosensory (S1+S2)",
-      "field_b": "V1",
-      "overlap_pixels": 6
+      "field_b": "Nose",
+      "overlap_pixels": 3216
+    },
+    {
+      "map_id": "fig06A_97_79",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Mouth",
+      "overlap_pixels": 8673
+    },
+    {
+      "map_id": "fig06A_97_79",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Trunk/Limbs medial",
+      "overlap_pixels": 3805
+    },
+    {
+      "map_id": "fig06A_97_79",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Trunk/Limbs caudal",
+      "overlap_pixels": 1848
+    },
+    {
+      "map_id": "fig09A_97_44",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Mouth",
+      "overlap_pixels": 26671
+    },
+    {
+      "map_id": "fig13_slongirostris_reconstruction",
+      "field_a": "Somatosensory (S1+S2)",
+      "field_b": "Mouth",
+      "overlap_pixels": 4349
     }
   ],
   "native_imagej_roundtrip": "passed",

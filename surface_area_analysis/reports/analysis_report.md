@@ -1,47 +1,46 @@
 # Flatmap surface-area analysis report
 
-Generated 2026-11-19 22:49 from `flatmap_measurements/*/data/measurements.csv`.
+Generated 2026-12-19 23:15 from `flatmap_measurements/*/data/measurements.csv`.
 
 ## Input coverage
 
-- 48 paper folders read (45 with measurement rows); 3529 measurement rows; 1575 rows with calibrated area (mm2); 63 species.
+- 48 paper folders read (45 with measurement rows); 3586 measurement rows; 1647 rows with calibrated area (mm2); 63 species.
 
 ## Row-level usability tiers (data/02_flag_counts.csv)
 
 | usability_tier | n |
 |---|---|
-| A_field_complete_identified |  444 |
+| A_field_complete_identified |  457 |
 | A_outline_complete_identified |   19 |
 | B_complete_unidentified_specimen |   11 |
-| C_incomplete_or_section |  529 |
-| D_not_a_specimen_view |  572 |
-| X_no_calibrated_area | 1954 |
+| C_incomplete_or_section |  576 |
+| D_not_a_specimen_view |  584 |
+| X_no_calibrated_area | 1939 |
 
 Only tier `A_*` rows enter per-specimen averages. `C_incomplete_or_section` rows are partial extents, approximate borders, single sections/zooms, insets or component labels: they do not give the full surface area of the region. `D_not_a_specimen_view` rows are illustrative, composite or schematic drawings. `B_*` rows are complete but cannot be attributed to an identified animal.
 
 ## Per-specimen averages (data/03_specimen_region_means.csv)
 
-- 787 specimen x region combinations; 95 measured in more than one view; 42 averaged over >1 usable view; 6 where usable views disagree by CV > 0.25.
+- 843 specimen x region combinations; 97 measured in more than one view; 42 averaged over >1 usable view; 5 where usable views disagree by CV > 0.25.
 
 ### Specimens whose repeated views disagree
 
 | species | paper | specimen | label | n_views_usable | mean_mm2 | min_mm2 | max_mm2 | cv_within_specimen | map_ids_usable |
 |---|---|---|---|---|---|---|---|---|---|
 | Callithrix jacchus | Krubitzer_Kaas_1990 | 87-51 | DL | 2 | 25.090 | 19.070 | 31.110 | 0.3392 | fig21|fig26C |
-| Didelphis virginiana | Beck_etal_1996 | 93-59 | PV | 2 |  8.922 |  6.895 | 10.950 | 0.3213 | fig02_93_59|fig08 |
+| Didelphis virginiana | Beck_etal_1996 | 93-59 | PV | 2 |  9.037 |  7.125 | 10.950 | 0.2992 | fig02_93_59|fig08 |
 | Didelphis virginiana | Beck_etal_1996 | 93-88 | S1 | 2 | 19.720 | 12.690 | 26.750 | 0.5043 | fig03_93_88|fig16 |
 | Didelphis virginiana | Beck_etal_1996 | 93-88 | S2 | 2 | 12.030 |  9.665 | 14.400 | 0.2784 | fig03_93_88|fig16 |
 | Sciurus carolinensis | Luethke_etal_1988 | 85-90 | A-I | 2 |  4.832 |  3.900 |  5.764 | 0.2728 | fig03|fig03inset |
-| Tupaia belangeri | Lyon_etal_1998 | 96-43 | V1 | 2 | 75.420 | 61.830 | 89.020 | 0.2549 | fig09_C|fig11_A |
 
 ## Plausibility given species and region (data/04_specimen_region_means_flagged.csv)
 
 | plausibility | n |
 |---|---|
 | FLAG: implausible for species/region |  24 |
-| no usable value | 377 |
+| no usable value | 420 |
 | plausible | 152 |
-| usable with caution | 234 |
+| usable with caution | 247 |
 
 ### Specimens whose regions deviate together (suspected scale/calibration offset)
 
@@ -74,7 +73,7 @@ Only tier `A_*` rows enter per-specimen averages. `C_incomplete_or_section` rows
 | Saimiri sciureus | Krubitzer_Kaas_1990 | 87-25 | PV/IG |    9.123 | 1 |  -1.495 | 0.004273 | all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
 | Saimiri sciureus | Krubitzer_Kaas_1990 | 87-25 | SII |    7.798 | 1 |  -1.842 | 0.003652 | all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
 | Saimiri sciureus | Krubitzer_Kaas_1990 | 87-25 | Neocortex outline | 2135.000 | 1 |  -3.678 |  | all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
-| Saimiri sciureus | Krubitzer_Kaas_1993 | 92-8 | 17 | 2202.000 | 1 |  30.540 | 0.367600 | robust z beyond 3.0 and >= 2.0-fold from species x region median; all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
+| Saimiri sciureus | Krubitzer_Kaas_1993 | 92-8 | 17 | 2234.000 | 1 |  30.880 | 0.372900 | robust z beyond 3.0 and >= 2.0-fold from species x region median; all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
 | Saimiri sciureus | Krubitzer_Kaas_1993 | 92-8 | DM |  112.100 | 1 |   4.787 | 0.018720 | robust z beyond 3.0 and >= 2.0-fold from species x region median; all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
 | Saimiri sciureus | Krubitzer_Kaas_1993 | 92-8 | MT |  129.800 | 1 |   4.040 | 0.021670 | robust z beyond 3.0 and >= 2.0-fold from species x region median; all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
 | Saimiri sciureus | Krubitzer_Kaas_1993 | 92-8 | Neocortex outline | 5989.000 | 1 |   7.322 |  | all regions of this specimen offset from species medians in the same direction (check calibration; may also be an unusually small/large individual) |
@@ -114,12 +113,12 @@ Checks: robust z on log10 area within species x region_group (>= 3 specimens; al
 | Callithrix jacchus | DL | 2 | 1 |  24.580 |  |  24.580 |  24.580 | 0 |
 | Callithrix jacchus | MST | 2 | 1 |  10.340 |  |  10.340 |  10.340 | 0 |
 | Callithrix jacchus | PV | 2 | 1 |   2.422 |  |   2.422 |   2.422 | 1 |
-| Cebus apella (source taxonomy) | V1 | 6 | 1 | 792.700 |  | 792.700 | 792.700 | 0 |
+| Cebus apella (source taxonomy) | V1 | 6 | 1 | 792.300 |  | 792.300 | 792.300 | 0 |
 | Dasyurus hallucatus | C | 2 | 1 |   2.896 |  |   2.896 |   2.896 | 0 |
-| Dasyurus hallucatus | SII/PV | 2 | 1 |   3.055 |  |   3.055 |   3.055 | 0 |
-| Didelphis virginiana | PV | 9 | 1 |   9.614 |  |   9.614 |   9.614 | 0 |
+| Dasyurus hallucatus | SII/PV | 2 | 1 |   3.058 |  |   3.058 |   3.058 | 0 |
+| Didelphis virginiana | PV | 9 | 1 |   9.670 |  |   9.670 |   9.670 | 0 |
 | Didelphis virginiana | S1 | 9 | 1 |  20.990 |  |  20.990 |  20.990 | 0 |
-| Didelphis virginiana | S2 | 9 | 1 |  14.160 |  |  14.160 |  14.160 | 0 |
+| Didelphis virginiana | S2 | 9 | 1 |  14.120 |  |  14.120 |  14.120 | 0 |
 | Didelphis virginiana | Aud | 2 | 1 |   8.934 |  |   8.934 |   8.934 | 0 |
 | Didelphis virginiana | CT | 2 | 1 |   6.757 |  |   6.757 |   6.757 | 0 |
 | Didelphis virginiana | SC | 2 | 1 |  18.630 |  |  18.630 |  18.630 | 0 |
@@ -171,20 +170,21 @@ Checks: robust z on log10 area within species x region_group (>= 3 specimens; al
 | Saimiri sciureus | PV/IG | 4 | 1 |  16.840 |  |  16.840 |  16.840 | 1 |
 | Saimiri sciureus | SII | 4 | 1 |  17.640 |  |  17.640 |  17.640 | 1 |
 | Saimiri sciureus | FV | 3 | 1 |  18.250 |  |  18.250 |  18.250 | 1 |
+| Sciurus carolinensis | 17 | 4 | 1 |  29.360 |  |  29.360 |  29.360 | 0 |
+| Sciurus carolinensis | M | 4 | 1 |  28.750 |  |  28.750 |  28.750 | 0 |
+| Sciurus carolinensis | S-II | 4 | 1 |   5.622 |  |   5.622 |   5.622 | 0 |
+| Sciurus carolinensis | TArv + TAcv | 4 | 1 |   6.392 |  |   6.392 |   6.392 | 0 |
+| Sciurus carolinensis | TP | 4 | 1 |  20.260 |  |  20.260 |  20.260 | 0 |
+| Sciurus carolinensis | UZ | 4 | 1 |   1.896 |  |   1.896 |   1.896 | 0 |
 | Sciurus carolinensis | R | 3 | 1 |   3.298 |  |   3.298 |   3.298 | 0 |
-| Sciurus carolinensis | 17 | 2 | 1 |  25.230 |  |  25.230 |  25.230 | 0 |
+| Sciurus carolinensis | 18 | 2 | 1 |  19.950 |  |  19.950 |  19.950 | 0 |
 | Sciurus carolinensis | A-I | 2 | 1 |   3.930 |  |   3.930 |   3.930 | 0 |
-| Sciurus carolinensis | M | 2 | 1 |  27.070 |  |  27.070 |  27.070 | 0 |
-| Sciurus carolinensis | S-II | 2 | 1 |   4.896 |  |   4.896 |   4.896 | 0 |
 | Sciurus carolinensis | TAi | 2 | 1 |   3.299 |  |   3.299 |   3.299 | 0 |
-| Sciurus carolinensis | TArv + TAcv | 2 | 1 |   5.739 |  |   5.739 |   5.739 | 0 |
-| Sciurus carolinensis | TP | 2 | 1 |  22.920 |  |  22.920 |  22.920 | 0 |
-| Sciurus carolinensis | UZ | 2 | 1 |   1.857 |  |   1.857 |   1.857 | 0 |
 | Tachyglossus aculeatus | A | 3 | 1 |  10.590 |  |  10.590 |  10.590 | 0 |
 | Tupaia belangeri | TI | 4 | 1 |   6.555 |  |   6.555 |   6.555 | 0 |
 | Tupaia belangeri | A | 3 | 1 |  13.980 |  |  13.980 |  13.980 | 0 |
-| Tupaia belangeri | V1 | 3 | 1 |  73.990 |  |  73.990 |  73.990 | 0 |
-| Tupaia belangeri | S | 2 | 1 |  30.280 |  |  30.280 |  30.280 | 0 |
+| Tupaia belangeri | V1 | 3 | 1 |  73.680 |  |  73.680 |  73.680 | 0 |
+| Tupaia belangeri | S | 2 | 1 |  30.390 |  |  30.390 |  30.390 | 0 |
 
 ## Figures
 

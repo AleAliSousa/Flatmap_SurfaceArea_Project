@@ -1,3 +1,13 @@
+## Follow-up on 101 regions
+
+Figure 2 now includes 81 composite observations. The printed CA1 and CA3 labels establish their identities. Three subicular strips are numbered from TH toward CA1. Their common leader does not assign individual names. The grouped row retains a missing area to avoid double counting. Table 2 and the supplied color key were used for interpretation only. These findings supersede earlier counts below.
+
+## 19 December 2026 recheck
+
+[Source and corrected contours](../../review_2026-12-19/index.html) · [Change table](../../review_2026-12-19/area_changes.csv)
+
+The current ROI definitions, measurement rows and per-field notes supersede older counts and historical previews.
+
 <!-- full-dataset-recheck -->
 ## 16 October 2026 source recheck
 
@@ -9,9 +19,9 @@ Felleman, D. J., & Van Essen, D. C. (1991). Distributed hierarchical processing 
 
 ## Scope and interpretation
 
-The80G-R carrier is a macaque hemisphere with literature-composite parcellation, not an independently delineated new animal. All composite fields are excluded from biological case/species summaries. The 20 October 2026 figure 2 revision uses the preserved Harvard color reference to resolve merged monochrome field identities and external leader endpoints; all 74 field envelopes remain in original PDF coordinates. See [revision details](fig02_revision_2026-10-20.md). The scale already includes the source shrinkage estimate; no second correction. Figure1 encloses allo-/paleocortex as well as neocortex, so cannot supply a neocortex denominator. Pages 20–47 render blank in the preserved original measurement PDF, despite ghost text. The replacement primary PDF restores these pages; figures 1–3 retain their prior assessments and additional restored pages await eligibility assessment. See [source replacement](source_update_2026-10-20.md).
+The 80G-R carrier is a macaque hemisphere with literature-composite parcellation, not an independently delineated new animal. All composite fields are excluded from biological case/species summaries. The 20 October 2026 figure 2 revision uses the preserved Harvard color reference to resolve merged monochrome field identities and external leader endpoints; all 81 current field envelopes and components remain in original PDF coordinates. See [revision details](fig02_revision_2026-10-20.md). The scale already includes the source shrinkage estimate; no second correction. Figure1 encloses allo-/paleocortex as well as neocortex, so cannot supply a neocortex denominator. Pages 20–47 render blank in the preserved original measurement PDF, despite ghost text. The replacement primary PDF restores these pages; all eight numbered figures have been assessed. Figure 2 now includes CA1, CA3 and three unnamed subicular strips. See [source replacement](source_update_2026-10-20.md).
 
-The existing inventory covers figures 1–3, their panels, captions and methods. Source pages for those figures are retained in the review; exclusion and non-measurability decisions are recorded in figure_inventory.csv. Source geometry is provisional pending anatomical certification. No denominator is inferred by summing named fields; percentages are NA without an independently established complete-neocortex outline. Missing boundaries and missing scale are NA, never zero.
+The current inventory covers all eight numbered figures, their panels, captions and relevant methods. Figures 4–8 are diagrams and charts. Source pages for those figures are retained in the review; exclusion and non-measurability decisions are recorded in figure_inventory.csv. Source geometry is provisional pending anatomical certification. No denominator is inferred by summing named fields; percentages are NA without an independently established complete-neocortex outline. Missing boundaries and missing scale are NA, never zero.
 
 ## Contour method
 

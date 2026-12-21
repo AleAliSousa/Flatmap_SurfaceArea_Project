@@ -1,0 +1,13 @@
+map_id,changed,other,touch_pixels,interior_after_2px_erosion
+fig09A_CJ58R_flatmap,ITc,TF,15,0
+fig09A_CJ58R_flatmap,ITc,MTc+MST,7,0
+fig09A_CJ58R_flatmap,ITc,VLA,56,0
+fig09A_CJ58R_flatmap,VLA,TF,28,0
+fig09A_CJ58R_flatmap,VLA,MTc+MST,28,0
+fig09A_CJ58R_flatmap,VLA,ITc,56,0
+fig09A_case5,V2,V3+DM,414,0
+fig09A_case5,PO,V3+DM,60,0
+fig10A_case6,POd,PO,12,0
+fig10A_case6,POd,PIP,23,0
+fig10A_case6,PO,V3+DM,68,0
+fig10A_case6,PO,POd,12,0

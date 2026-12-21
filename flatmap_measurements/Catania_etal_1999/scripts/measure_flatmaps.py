@@ -318,10 +318,16 @@ def rebuild(root, java=None, ij_jar=None, skip_imagej=False):
             base.update(scale_length_mm=length_mm, scale_length_px=bar,
                         source_roi_file='../figures/'+mid+'/rois.json')
             map_rows = []
+            parent_coverage = {}
             for index, region in enumerate(regions):
                 cov = outline if region['is_outline'] else coverage(region, im.size, ss)
                 if outline is not None and not region['is_outline']:
                     cov = np.minimum(cov, outline)
+                # Child edges share the parent rim. Intersect fractional coverage
+                # so vertex rounding cannot add pixels outside the parent.
+                if region.get('parent_label'):
+                    cov = np.minimum(cov, parent_coverage[region['parent_label']])
+                parent_coverage[region['label']] = cov
                 area = float(cov.sum(dtype=np.float64))
                 if area <= 0:
                     raise ValueError('Empty ROI: '+mid+' '+region['label'])

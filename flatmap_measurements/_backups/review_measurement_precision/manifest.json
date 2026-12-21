@@ -1,0 +1,274 @@
+{
+  "README.md": {
+    "before": "0399679c1dcd5b43686c984979cb80727bcd9cb92b25b546c3a9644018f84a5d",
+    "after": "0b8c6f74ba713395748d54d89fff450d2f888989e12e60c92d07d7af60e33845"
+  },
+  "flatmap_measurements/ReadMe.md": {
+    "before": "c3ce9e148c8e4b6b4b315530e335d3e8804fea524eee35afcd30cd367c8eb13a",
+    "after": "69057ff164b5c5bc63e35a29223e957ebe0a583a5358588eb63aa9c659e0f4ba"
+  },
+  "flatmap_measurements/review_measurement_precision/README.md": {
+    "before": null,
+    "after": "f641c76a1d361cd139e0c42a2c9372cb496edaa5d76dd90d5f730aadc4832801"
+  },
+  "flatmap_measurements/review_measurement_precision/changes.csv": {
+    "before": null,
+    "after": "b34dd4a11a75872db9e3a55726facdbbb433469dca469a17e8572b87c1b9a07c"
+  },
+  "flatmap_measurements/review_measurement_precision/checks.csv": {
+    "before": null,
+    "after": "92fcf97768003a3489647710c910699d4bc1cde3936a68d27c1a682d5aede84b"
+  },
+  "flatmap_measurements/review_measurement_precision/contacts.csv": {
+    "before": null,
+    "after": "5cc773afe08c35fbac5a0392d535ac4a88ff491daa8388ba630bb5649d93f4b2"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Beck_etal_1996/fig16/Masks.tif.zip": {
+    "before": null,
+    "after": "1199597fd78d829241c231eab1c55a277c442d85c1cac7891827a0197b3abf07"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Beck_etal_1996/fig16/RoiSet.zip": {
+    "before": null,
+    "after": "372f7e127e896b07888ea48f19063faf8d1e0c7af892cd6f743c01379df6335a"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Beck_etal_1996/fig16/rois.json": {
+    "before": null,
+    "after": "8511cb2b682d14ee8945793ca2833870fc29b033e25f9abba7104b92dc3a136d"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Beck_etal_1996/fig16/source.tif": {
+    "before": null,
+    "after": "abdc5a1e59a303514b2671550fa056d5e6e1d22d2f4880ab4c474bb89134071b"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig05/Masks.tif.zip": {
+    "before": null,
+    "after": "65d6007bb3f700aabac71f68e27930e3ccad584332e0da645f3480fe6a2417aa"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig05/RoiSet.zip": {
+    "before": null,
+    "after": "6cec3ed7db617a6b996059c575d958cc0c04fc68e6571501418fbae3c9a07923"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig05/rois.json": {
+    "before": null,
+    "after": "6291f262fbc50397a750d83083352c3ce598b62c68b8138efddee8682902e43b"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig05/source.tif": {
+    "before": null,
+    "after": "412d5fce370d1f0eaae0a42a541c09de7a39b5b43efe9641d8163d8a03c593b5"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig08B/Masks.tif.zip": {
+    "before": null,
+    "after": "6464402296409b31493ee6bfb3ea5d2e0a9bb699efb791d0a5a69df7e5fe9047"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig08B/RoiSet.zip": {
+    "before": null,
+    "after": "cd5386a983539c64d22566b893e3c9387bcc9cfbae48d1c5bf2bae2a10c25ac0"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig08B/rois.json": {
+    "before": null,
+    "after": "5a1fd2737325a1f09ffd0d1631248a356251702f9a876eb206a60326ed337d97"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig08B/source.tif": {
+    "before": null,
+    "after": "ce9d7f45b1e00f5e7da9b6f7cd160a09a7caa5288b530b230295e3c6fc59f9eb"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig12/Masks.tif.zip": {
+    "before": null,
+    "after": "77158c0d2bdc0734bfc827eb0957047f70280b4f6887f0c13be0fa73d526fd94"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig12/RoiSet.zip": {
+    "before": null,
+    "after": "fefcc08c6b8be7c49335dda2f619a78688336a468a31ea1135f18f0fc180dd3a"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig12/rois.json": {
+    "before": null,
+    "after": "52b5565071034e06bb87a3762e6300f7066cce8033a96c7d85628191469aaf1d"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Huffman_etal_1999/fig12/source.tif": {
+    "before": null,
+    "after": "33442b41b2e62526d9492ba9c08f1be478cd9d125c60dbdf5df47a36539d911f"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig13/Masks.tif.zip": {
+    "before": null,
+    "after": "d1388b7b3afb707db2f0b96aa03d69a8fff0f9f2393a33e1b4cf759ba18256fe"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig13/RoiSet.zip": {
+    "before": null,
+    "after": "9372b725b30f436171e1a27cbacc0d5b1e9f2bc409f169eb9b553f2b6d7384e5"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig13/rois.json": {
+    "before": null,
+    "after": "77c130f3208b8a0734642cb6681783b0e18cc5e92b04fe3a8d2d48866fa4577a"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig13/source.tif": {
+    "before": null,
+    "after": "be7fa1ae44e0b60fe95c62e1db042d30df770e27e64e584cca084889dd1885be"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig13/tissue.png": {
+    "before": null,
+    "after": "440e0eb208f105ddf57a626dae1d2b9e8d44334153e4ff2aafb846ecca693bab"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig21/Masks.tif.zip": {
+    "before": null,
+    "after": "6aed5e20a3022bc50afda0d640f4c0926629bbb21cab12b6e21788e8837a1a03"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig21/RoiSet.zip": {
+    "before": null,
+    "after": "61987f00ff723c4e1d9b4e3c1c469eb668215efe24e34de108feda5d05d8a47f"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig21/rois.json": {
+    "before": null,
+    "after": "126d2585dc15352edc2d4584d487a698cefa11c7252aeb5def9e8afa39b53d94"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig21/source.tif": {
+    "before": null,
+    "after": "9990caea491224a040dff828cea7c15ec66a58ef21c8e1bdcca105c8764ef864"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1990/fig21/tissue.png": {
+    "before": null,
+    "after": "c9ebf813ad543261c83eafd1837238ba1f10d6367aee87e608851ba5b9379b58"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig14/Masks.tif.zip": {
+    "before": null,
+    "after": "005a2eb2f5a7137454c084b7363670a4ebe795f6af3944e25770335709d9ddf9"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig14/RoiSet.zip": {
+    "before": null,
+    "after": "836d7189a4581d3cb05bbfcd27890beb55de7ebbbadd6cb7098e21f9a4ea81a6"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig14/rois.json": {
+    "before": null,
+    "after": "01453905bce6c54df2a35d81c553f24ef9f6b5ed8ba7a3970135e372983be3f5"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig14/source.tif": {
+    "before": null,
+    "after": "fa434e88808ded08efb50bbbc722172dbd5dc19339b066a4649c2a10ab42b0d5"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig18/Masks.tif.zip": {
+    "before": null,
+    "after": "a118f70769be7187ea0b4ea6a91b5a8ad67ef70abfc67e0d22d02d417e61ae11"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig18/RoiSet.zip": {
+    "before": null,
+    "after": "055cb61cf8bbec8ab7aed3327ac371e3ddcd50ef0bc94763e73980430278ecb1"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig18/rois.json": {
+    "before": null,
+    "after": "26b451468419de364341af8f6b9eec65eae2806fedc888387d9a2be4cb17e03b"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_Kaas_1993/fig18/source.tif": {
+    "before": null,
+    "after": "100ec89e05e6d718d1e0ae15c0012240188acdd62f0896a5752ff7212a294d1b"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1993/fig19/Masks.tif.zip": {
+    "before": null,
+    "after": "961a64c2f9b86e47ab1f74fcb2b4ea075e55084c980d356205a8fcab30eec263"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1993/fig19/RoiSet.zip": {
+    "before": null,
+    "after": "722bf49c5acf1b71f0fa21441d02afbfcb6b9a23bf9b0077448caf4da8e4a53b"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1993/fig19/rois.json": {
+    "before": null,
+    "after": "a9fc688d6feef5bdc5411fe1e759d03997600b1c968a5d7cfdecaf62351cfae7"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1993/fig19/source.tif": {
+    "before": null,
+    "after": "7a217830902d7644622093d9d327bce776b748ba06d3d1bdf9157854ec776b69"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1995/fig23/Masks.tif.zip": {
+    "before": null,
+    "after": "6a41886de4cd8d000e738527f78aedfd1158ddfe79d23c3be13ce93c11738aff"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1995/fig23/RoiSet.zip": {
+    "before": null,
+    "after": "579e6642f1f01db5d0c90b7bb9b4e2bcdb7a6d8a6628e5be51246a5952f764b6"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1995/fig23/rois.json": {
+    "before": null,
+    "after": "88b80dec74f65f5d5c186382c76cb935df56bbc69dd711ab2011fe6396bf224d"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Krubitzer_etal_1995/fig23/source.tif": {
+    "before": null,
+    "after": "a7519e387438f74bf4075530d217e2982318b5d338b65be53e26695be13f3ddb"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig08_B/Masks.tif.zip": {
+    "before": null,
+    "after": "5fc541a04c7e62b3bbb07eb14053a5cf7dc5a656001ad6441a0ab8dba837e70c"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig08_B/RoiSet.zip": {
+    "before": null,
+    "after": "9c00c32c8865dea64bf4378c08056b9d28c5cdc625305611542fd625202e18c8"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig08_B/rois.json": {
+    "before": null,
+    "after": "6d2f58e9bc7368f4733ecfeb09365e94ac2f2009a6685e5ed481575bf7b9725e"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig08_B/source.tif": {
+    "before": null,
+    "after": "a05c1612f07a351cd75fa47bb7c61ce1fcc3e70530ac8bf374db810547097a34"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig11_A/Masks.tif.zip": {
+    "before": null,
+    "after": "1273d532cc5373064ffe16111437ea8b13a5eb6d53a6a937532fb2dcb7d34495"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig11_A/RoiSet.zip": {
+    "before": null,
+    "after": "451623adb2e0c34119b6c23d520cb5520b5d39bfb64b0c5aae1fd9aa1e169e81"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig11_A/rois.json": {
+    "before": null,
+    "after": "4a2dc5d9be2061d9c8b8ffc75a15a772a3817f27625fe3eb863813c0b8eee126"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig11_A/source.tif": {
+    "before": null,
+    "after": "d93035731d8dfd4a9b6a22844c3e9b8bf8e18ba211d4378478fd9cfa3ded13d6"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig14_A/Masks.tif.zip": {
+    "before": null,
+    "after": "5b89531c3f6b2dc369f079c593586f104f088783665742821689e8251ade5e22"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig14_A/RoiSet.zip": {
+    "before": null,
+    "after": "3b66b221bf407c4777a9002010422ccdd420850e2e12495b6c718e4c5dd84480"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig14_A/rois.json": {
+    "before": null,
+    "after": "a5251b9290e79233883c76fe56a82a582277056b8fb67f8b40d40e764308e4bd"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej/Lyon_etal_1998/fig14_A/source.tif": {
+    "before": null,
+    "after": "44f58c6ce0beab17210d1dbaf8f060488335a7b12159eb3667a94e8ee05c85b7"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej_measurements.tsv": {
+    "before": null,
+    "after": "f98457700b08384b33b90198789f66800087a1721ff35ea3ab88bf3ea098799f"
+  },
+  "flatmap_measurements/review_measurement_precision/imagej_runtime.txt": {
+    "before": null,
+    "after": "5bb60192fb7cf4634c542c6b4d4c1c8ef6a5620a6a4f7d15202cde45eee5d565"
+  },
+  "flatmap_measurements/review_measurement_precision/index.html": {
+    "before": null,
+    "after": "0cc7378e382acabea6a3667ce936aadc0b5f5c9bab117e8d0ce492428ad5bfcc"
+  },
+  "flatmap_measurements/review_measurement_precision/inspected.csv": {
+    "before": null,
+    "after": "c3f1e2aadec60b23da0f4bf3db49e943fc08eda82058ca6ff5007c693c86eb64"
+  },
+  "flatmap_measurements/review_measurement_precision/overlap_audit.csv": {
+    "before": null,
+    "after": "881ba43157932160b27d15a6118ebd0464cd171a808f86afa8143cf3df1873fe"
+  },
+  "flatmap_measurements/review_measurement_precision/scripts/ImageJIO.java": {
+    "before": null,
+    "after": "83011f530f0329d902e05de1ed5b301119565a24567f76fd14061ee95e044760"
+  },
+  "flatmap_measurements/review_measurement_precision/scripts/verify.py": {
+    "before": null,
+    "after": "17c3fcbc2face32855c91dd20d58e2b280d3268b097517ab317171fce65463fb"
+  },
+  "flatmap_measurements/review_measurement_precision/sensitivity.csv": {
+    "before": null,
+    "after": "7533f67acfdbce71f491da3a58d4622fee21ae5d52271be151a7821da5e153ab"
+  }
+}

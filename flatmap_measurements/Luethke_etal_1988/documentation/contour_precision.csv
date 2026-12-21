@@ -1,7 +1,29 @@
 map_id,label,extent,vertices,source_render_pixels_per_pdf_point,source_visual_check,tracing_method,anatomical_certification
 fig01inset,A-I,complete,121,4,enlarged perimeter reviewed; short symbol continuations documented,Regularized source-envelope following; pixel staircases suppressed before fitting to continuous printed stroke,pending
+fig01main,M,complete,458,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,UZ,complete,89,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,S-I,approximate,489,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,S-II,complete,161,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,PV,approximate,205,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,R,approximate,119,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,TArv + TAcv,complete,166,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,TP,complete,314,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,17,complete,407,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,A-I,approximate,133,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig01main,TAi,approximate,177,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
 fig02inset,A-I,partial,116,4,enlarged perimeter reviewed; short symbol continuations documented,Regularized source-envelope following; pixel staircases suppressed before fitting to continuous printed stroke,pending
 fig02inset,R,complete,78,4,enlarged perimeter reviewed; short symbol continuations documented,Regularized source-envelope following; pixel staircases suppressed before fitting to continuous printed stroke,pending
+fig02main,M,complete,447,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,UZ,complete,76,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,S-I,approximate,474,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,S-II,complete,162,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,PV,approximate,154,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,R,approximate,125,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,TArv + TAcv,complete,202,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,TP,complete,290,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,17,complete,459,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,18,complete,460,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
+fig02main,TAi,approximate,133,4,enlarged perimeter reviewed; short symbol continuations documented,Manual guides and local centerline fitting. One path per shared anatomical stroke.,pending
 fig03,M,complete,63,4,enlarged perimeter reviewed; short symbol continuations documented,"Dense closed source compartment contour, visually reviewed",pending
 fig03,S-II,complete,36,4,enlarged perimeter reviewed; short symbol continuations documented,"Dense closed source compartment contour, visually reviewed",pending
 fig03,TP,complete,64,4,enlarged perimeter reviewed; short symbol continuations documented,"Dense closed source compartment contour, visually reviewed",pending

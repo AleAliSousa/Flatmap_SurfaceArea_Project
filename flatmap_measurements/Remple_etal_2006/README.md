@@ -1,3 +1,7 @@
+**19 December 2026 update** · [Review the current contours](../review_2026-12-19/index.html) · [Area changes](../review_2026-12-19/area_changes.csv)
+
+This dataset now has 24 regional masks across 4 traced views. This review revised 15 existing contours and added 0 regions. Current per-view JSON and CSV files supersede earlier counts and historical previews below.
+
 # Remple_etal_2006
 
 Tree shrew: 3b/S1, face/oral and limb subdivisions, S2/PV and its modules, V2, temporal intermediate and auditory fields. V1 is a visibly clipped component because its medial edge is open. Motor maps show open-ended M1/M2 strips; no complete field area is invented. Case320 left/right are paired, and enlarged Fig7B is not a new animal.

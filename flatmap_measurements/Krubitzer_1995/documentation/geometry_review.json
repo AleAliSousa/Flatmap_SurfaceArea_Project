@@ -40,6 +40,22 @@
       "overlap_pixels": 1,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig01_squirrel",
+      "field_a": "OTc",
+      "field_b": "OTm",
+      "overlap_pixels": 14,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig01_squirrel",
+      "field_a": "OTm",
+      "field_b": "OTr",
+      "overlap_pixels": 10,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
     }
   ],
   "new_tracings_source_visually_inspected": true,

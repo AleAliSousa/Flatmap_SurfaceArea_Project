@@ -1,5 +1,41 @@
 # Flatmap Surface Area Project
 
+## Review of 322 cortical boundaries
+
+[Inspect all 322](flatmap_measurements/review_322_regions/index.html) · [Source comparisons](flatmap_measurements/review_322_regions/comparisons.pdf) · [Nine unresolved boundaries](flatmap_measurements/review_322_regions/holds.pdf) · [Decisions](flatmap_measurements/review_322_regions/decisions.csv) · [Proposed areas](flatmap_measurements/review_322_regions/changes.csv) · [Methods and ImageJ files](flatmap_measurements/review_322_regions/README.md)
+
+Sensitivity ranks 136–457 cover 127 views from 16 papers. The review supplies 72 new corrections, two further corrections and 11 confirmed earlier proposals. It retains 228 outlines and flags nine measurements. Use the latest versions of ranks 186 and 420 in place of the previous proposals. Source data and analysis tables are unchanged.
+
+## Review of 115 cortical boundaries
+
+[Inspect all 115](flatmap_measurements/review_115_regions/index.html) · [Printable comparisons](flatmap_measurements/review_115_regions/comparisons.pdf) · [Decisions](flatmap_measurements/review_115_regions/decisions.csv) · [Changes](flatmap_measurements/review_115_regions/changes.csv) · [Holds](flatmap_measurements/review_115_regions/holds.csv) · [Methods and ImageJ files](flatmap_measurements/review_115_regions/README.md)
+
+Sensitivity ranks 21–135 yielded 23 new corrections, two rechecked proposals, 83 retained tracings and seven holds. The shared MT edge paired with MST is recorded separately. Current measurements and the 34 open regions are unchanged.
+
+## Boundary placement and measured area
+
+[Compare the 16 proposed corrections](flatmap_measurements/review_measurement_precision/index.html) · [Areas and specimen means](flatmap_measurements/review_measurement_precision/changes.csv) · [Sensitivity](flatmap_measurements/review_measurement_precision/sensitivity.csv) · [Methods and ImageJ files](flatmap_measurements/review_measurement_precision/README.md)
+
+This separate review covers 13 measured maps. It flags SII in Krubitzer & Kaas (1990), Fig. 16, for review. The project measurements and the 34 open regions are unchanged.
+
+## Recheck of 34 partial tracings
+
+[Inspect open ends](flatmap_measurements/review_34_regions/index.html) · [Source comparisons](flatmap_measurements/review_34_regions/comparisons.pdf) · [Individual decisions](flatmap_measurements/review_34_regions/decisions.csv) · [Editable lines and checks](flatmap_measurements/review_34_regions/README.md)
+
+This pass updates the 34 partial tracings within the earlier 43-region review. Twelve entries have longer margins, 18 have adjusted guides, three have trimmed or split guides and one adds evidence on a paired section. All 34 remain open. Area measurements are unchanged.
+
+## Boundary review of 43 open regions
+
+[Inspect the maps and references](flatmap_measurements/review_43_regions/index.html) · [Decisions](flatmap_measurements/review_43_regions/decisions.csv) · [Editable lines and verification](flatmap_measurements/review_43_regions/README.md)
+
+This review updates the 43 open entries from the 101-region pass. POd has a provisional outline in Rosa Figure 10A. Burman VLA is a separate dashed estimate in pixels. The other 41 have no closed selection. Open lines and landmarks stay outside the area tables.
+
+## Follow-up on 101 regions
+
+[Inspect the enlarged figures](flatmap_measurements/review_101_regions/index.html) · [Decisions and limits](flatmap_measurements/review_101_regions/decisions.csv) · [Verification](flatmap_measurements/review_101_regions/README.md)
+
+The follow-up supersedes the pending list from the earlier review. All new contours are provisional. Joint areas count once. Partial projections and open segments cannot provide whole-field estimates.
+
 Reproducible measurements of cortical flatmaps from published or unpublished source material. Each publication has its own folder under `flatmap_measurements/`, with original source provenance, editable ImageJ tracings, measurement tables and visual review.
 
 ## Reusable skill
@@ -31,7 +67,11 @@ These are reference resources for anatomical interpretation and alignment. Atlas
 
 ## Dataset reviews
 
-**Latest recheck (19 November 2026):** [visual correction gallery](flatmap_measurements/review_2026-11-19/index.html) and [methods/results](flatmap_measurements/review_2026-11-19/README.md). All 48 processed paper inventories were checked; 19 regional contours in nine papers were corrected, an omitted Catania paper was processed, and the downstream aggregate was rebuilt from canonical paper files.
+**19 December 2026 review** · [Source and tracing comparison](flatmap_measurements/review_2026-12-19/index.html) · [Scope and limits](flatmap_measurements/review_2026-12-19/README.md) · [Area changes](flatmap_measurements/review_2026-12-19/area_changes.csv)
+
+The review covered all 48 processed papers. It revised 76 contours, added 46 regional measurements and retired one obsolete ImageJ selection. The 465 saved views now contain 1,952 regional masks. The new comparisons and active measurement tables supersede the counts and overlays in earlier reports.
+
+**Previous recheck (19 November 2026):** [visual correction gallery](flatmap_measurements/review_2026-11-19/index.html) and [methods/results](flatmap_measurements/review_2026-11-19/README.md). All 48 processed paper inventories were checked; 19 regional contours in nine papers were corrected, an omitted Catania paper was processed, and the downstream aggregate was rebuilt from canonical paper files.
 
 <!-- workbook-pdf-batch-2026-10-20 -->
 [Workbook PDF batch: 10 papers, 91 numbered figures, 57 traced views and 539 provisional field/component measurements](flatmap_measurements/review_workbook_batch_2026-10-20.html). Native ImageJ exports are verified. Thirty-five unresolved Rosa boundaries remain explicit NA; Haug has no eligible planar field contours. [Methods and limits](reports/workbook_batch_2026-10-20/README.md).

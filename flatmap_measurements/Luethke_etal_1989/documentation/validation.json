@@ -37,7 +37,7 @@
       "map_id": "fig05_panel4",
       "field_a": "A-I",
       "field_b": "R",
-      "overlap_pixels": 73
+      "overlap_pixels": 60
     },
     {
       "map_id": "fig06_panel1",
@@ -108,5 +108,11 @@
   ],
   "native_imagej_roundtrip": "passed",
   "anatomical_review": "provisional; pending user review",
-  "reference_comparison": "not_run; core workflow does not require reference data"
+  "reference_comparison": "not_run; core workflow does not require reference data",
+  "geometry_overlap_audit": "passed; shared-border slivers and explicitly documented source overlaps reviewed",
+  "all_numbered_figures_assessed": true,
+  "numbered_figures_assessed": 17,
+  "assessment_status": "eligible_views_digitized_provisional",
+  "whole_neocortex_summary": "unavailable; no independently established complete-neocortex view",
+  "source_visual_review": "completed; anatomical certification pending"
 }

@@ -11,7 +11,7 @@ def main():
  manifest=json.loads((root/'source/manifest.json').read_text())
  if digest(root/'source/paper.pdf')!=manifest['source_sha256']:raise ValueError('Source PDF checksum changed')
  inv=list(csv.DictReader((root/'documentation/figure_inventory.csv').open()))
- figs={int(x['figure']) for x in inv};defs=list((root/'figures').glob('*/rois.json'))
+ figs={int(x['figure']) for x in inv if x['figure'].isdigit()};defs=list((root/'figures').glob('*/rois.json'))
  if defs:
   subprocess.run([sys.executable,'-B',str(root/'scripts/audit_vertices.py')],check=True)
   cmd=[sys.executable,'-B',str(root/'scripts/measure_flatmaps.py'),'--rebuild']
@@ -39,7 +39,7 @@ def main():
  s+=marker+'<hr><h1>All-figure source assessment</h1><p>'+html.escape(root.name)+f': {len(figs)} numbered figures assessed; {v["measured_fields"]} field/fragment measurements. '
  s+='Saved observations, where present, are provisional. No certified complete-neocortex denominator is available.</p><p><a href="../documentation/figure_inventory.csv">Figure inventory</a> · <a href="../documentation/methods.md">Methods and limits</a> · <a href="../data/measurements.csv">Measurements</a> · <a href="../data/field_area_summary.csv">Complete-field absolute-area summary</a></p>'
  for x in inv:
-  label='Figure '+x['figure']+(' '+x['panel'] if x['panel'] else '')+' — '+x['processing_status']
+  label=('Figure ' if x['figure'].isdigit() else '')+x['figure']+(' '+x['panel'] if x['panel'] else '')+' — '+x['processing_status']
   s+='<details><summary>'+html.escape(label)+'</summary><p>'+html.escape(x['interpretation']+'. '+x['reason_or_result'])+'</p>'
   if x['linked_main_map']:s+='<p>Main maps: '+html.escape(x['linked_main_map'])+'</p>'
   s+=f'<p>PDF page{x["pdf_page"]}; review preview only.</p><img style="max-width:95%" src="source_pages/page{int(x["pdf_page"]):02}.png" alt="Original source page"></details>'

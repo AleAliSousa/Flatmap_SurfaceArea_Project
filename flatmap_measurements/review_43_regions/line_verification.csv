@@ -1,0 +1,14 @@
+paper,view,archive,polylines,vertices,max_coordinate_error_px,verification
+Burman_etal_2008,fig09A_CJ58R_flatmap,Context.zip,8,38,0.0,passed
+Burman_etal_2008,fig09A_CJ58R_flatmap,Joins.zip,2,5,0.0,passed
+Burman_etal_2008,fig09A_CJ58R_flatmap,Open.zip,63,398,0.0,passed
+Catania_etal_1999,fig11A_scinereus_source,Open.zip,3,329,0.0,passed
+Catania_etal_1999,fig11B_scinereus_V1,Open.zip,2,207,0.0,passed
+Rosa_etal_1993,fig05A_case1,Open.zip,2,179,0.0,passed
+Rosa_etal_1993,fig06A_case2,Open.zip,2,166,0.0,passed
+Rosa_etal_1993,fig07A_case3,Open.zip,2,138,0.0,passed
+Rosa_etal_1993,fig08A_case4,Open.zip,1,108,0.0,passed
+Rosa_etal_1993,fig09A_case5,Open.zip,4,480,0.0,passed
+Rosa_etal_1993,fig10A_case6,Context.zip,2,101,0.0,passed
+Rosa_etal_1993,fig10A_case6,Joins.zip,2,5,0.0,passed
+Rosa_etal_1993,fig10A_case6,Open.zip,4,306,0.0,passed

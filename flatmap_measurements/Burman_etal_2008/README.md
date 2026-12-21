@@ -1,6 +1,10 @@
 # Burman_etal_2008
 
-NOT READY FOR ANALYSIS: 28 saved ROIs comprise seven provisional gray-band-center outlines in CJ58R (three revised and four added in pass3), plus 21 older outlines still rejected pending retracing. See the pass3 review and original boundary audit. The earlier printed-interior pilot is not a whole-field estimate. Marmoset: dorsal M1 components, M1-face component and core visual/sensory/auditory fields from Fig9A. Pixel areas only: Fig6 caption prints 1 μm, inconsistent with a whole-brain image; Fig9 bar length is not specified. No silent correction to 1 mm. Additional atlas labels are listed as not yet digitized, not falsely classified as impossible.
+[43-region boundary review](../review_43_regions/index.html) · [Source checks](../review_43_regions/decisions.csv)
+
+[101-region review](../review_101_regions/index.html) · [Individual decisions](../review_101_regions/decisions.csv) · [Earlier comparison](../review_2026-12-19/index.html)
+
+The four views contain 36 pixel-only masks. Six are partial motor projections and 30 are drawn on CJ58R. The latter include three joint territories and an author-dashed VLA estimate. Use the new field-by-field review for the current interpretation. The older pilot and rejection notes are historical records. Figure 6 has an inconsistent printed scale. Figure 9 has no stated bar length. No field from this paper enters specimen means.
 
 ## Results
 

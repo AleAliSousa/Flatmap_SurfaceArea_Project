@@ -5,7 +5,7 @@
       "map_id": "fig09_C",
       "field_a": "V1",
       "field_b": "V2",
-      "overlap_pixels": 185,
+      "overlap_pixels": 190,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },

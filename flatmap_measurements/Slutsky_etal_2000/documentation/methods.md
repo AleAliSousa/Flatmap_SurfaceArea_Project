@@ -1,3 +1,9 @@
+## 19 December 2026 recheck
+
+[Source and corrected contours](../../review_2026-12-19/index.html) · [Change table](../../review_2026-12-19/area_changes.csv)
+
+The current ROI definitions, measurement rows and per-field notes supersede older counts and historical previews.
+
 <!-- full-dataset-recheck -->
 ## 16 October 2026 source recheck
 

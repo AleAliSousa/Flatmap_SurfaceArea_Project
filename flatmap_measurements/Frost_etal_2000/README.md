@@ -1,3 +1,7 @@
+**19 December 2026 update** · [Review the current contours](../review_2026-12-19/index.html) · [Area changes](../review_2026-12-19/area_changes.csv)
+
+This dataset now has 24 regional masks across 16 traced views. This review revised 2 existing contours and added 0 regions. Current per-view JSON and CSV files supersede earlier counts and historical previews below. The obsolete snout selection in case 9211 is archived. Its area remains missing.
+
 # Frost_etal_2000
 
 Short-tailed opossum: S1, S2, combined face/oral territories, enlarged distal forelimb, and vibrissae/jaw motor territories. No separate architectonic M1 is demonstrated. ICMS, low-impedance and bipolar protocols remain distinct. The open 9211 snout contour was not artificially closed.

@@ -1,3 +1,9 @@
+## 19 December 2026 recheck
+
+[Source and corrected contours](../../review_2026-12-19/index.html) · [Change table](../../review_2026-12-19/area_changes.csv)
+
+The main reconstructions in Figures 1 and 2 use their own 1 mm bars. Each repeats an existing animal. The separate insets retain their original scales. The current ROI definitions, measurement rows and per-field notes supersede older counts and historical previews.
+
 <!-- missing-region-actions-2026-10-20 -->
 [20 October correction and field-specific decisions](missing_region_actions_2026-10-20.md) supersede earlier generic exclusions for the affected views.
 

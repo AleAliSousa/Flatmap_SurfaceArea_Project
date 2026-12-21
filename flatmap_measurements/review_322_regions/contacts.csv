@@ -1,0 +1,62 @@
+paper,map_id,field,other,old_contact_px,old_interior_px,new_contact_px,new_interior_px
+Beck_etal_1996,fig02_92_51,S1,S2,51,0,58,0
+Beck_etal_1996,fig02_92_51,S2,PV,58,0,64,0
+Beck_etal_1996,fig02_92_78,S1,S2,45,0,54,0
+Beck_etal_1996,fig02_92_78,S2,PV,50,0,31,0
+Beck_etal_1996,fig03_92_57,S1,S2,31,0,45,0
+Beck_etal_1996,fig03_92_57,S2,PV,126,0,126,0
+Beck_etal_1996,fig16,S2,S1,47,0,47,0
+Beck_etal_1996,fig16,S2,SR,20,0,20,0
+Beck_etal_1996,fig16,SC,S1,157,0,157,0
+Beck_etal_1996,fig16,S1,SR,158,0,165,0
+Beck_etal_1996,fig16,SR,PV,13,0,13,0
+Catania_Remple_2002,fig02_case4,S1_lower_incisor,S1_upper_incisor,0,0,71,0
+Catania_Remple_2002,fig02_case4,S1_lower_incisor,S1_buccal_cavity_tongue,0,0,5,0
+Catania_Remple_2002,fig02_case4,S1_lower_incisor,S1_forelimb,0,0,3,0
+Catania_Remple_2002,fig02_case4,S1_lower_incisor,S1,69585,64161,70558,65112
+Catania_Remple_2002,fig02_case4,S1_upper_incisor,S1_buccal_cavity_tongue,0,0,51,0
+Catania_Remple_2002,fig02_case4,S1_upper_incisor,S1,46217,43441,47067,44213
+Catania_Remple_2002,fig02_case4,S1_buccal_cavity_tongue,S1_chin,0,0,40,0
+Catania_Remple_2002,fig02_case4,S1_buccal_cavity_tongue,S1_vibrissae_head,0,0,66,0
+Catania_Remple_2002,fig02_case4,S1_buccal_cavity_tongue,S1,36075,32354,37441,33513
+Catania_Remple_2002,fig02_case4,S1_chin,S1,22022,19107,23013,20131
+Catania_Remple_2002,fig02_case4,S1_hindlimb,S1_forelimb,0,0,65,0
+Catania_Remple_2002,fig02_case4,S1_hindlimb,S1,28265,26115,29235,27011
+Catania_Remple_2002,fig02_case4,S1_forelimb,S1,39593,36599,41739,38997
+Catania_Remple_2002,fig02_case4,S1_trunk_tail,S1_vibrissae_head,0,0,38,0
+Catania_Remple_2002,fig02_case4,S1_trunk_tail,S1,64272,60972,67609,64529
+Catania_Remple_2002,fig02_case4,S1_vibrissae_head,S1,60635,57441,61916,58994
+Huffman_etal_1999,fig12,SI (closed lower mapped islands),SII/PV,120,0,120,0
+Krubitzer_Kaas_1990,fig12,18,DL,36,0,36,0
+Krubitzer_Kaas_1990,fig12,DI,DL,17,0,17,0
+Krubitzer_Kaas_1990,fig12,DL,MT,19,0,19,0
+Krubitzer_Kaas_1990,fig12,DL,FST,24,0,24,0
+Krubitzer_Kaas_1990,fig14,18,DL,47,0,47,0
+Krubitzer_Kaas_1990,fig14,DI,DL,10,0,10,0
+Krubitzer_Kaas_1990,fig14,DL,MT,8,0,8,0
+Krubitzer_Kaas_1990,fig14,DL,FST,4,0,4,0
+Krubitzer_Kaas_1990,fig21,DL,MT,20,0,20,0
+Krubitzer_Kaas_1990,fig21,MT,MST,15,0,11,0
+Krubitzer_Kaas_1990,fig21,MT,FST,20,0,25,0
+Krubitzer_Kaas_1990,fig22,17,18,132,0,136,0
+Krubitzer_Kaas_1990,fig22,18,DM,33,0,33,0
+Krubitzer_Kaas_1990,fig22,18,DL,7,0,7,0
+Krubitzer_Kaas_1990,fig26A,MT,MST,26,0,26,0
+Krubitzer_Kaas_1990,fig26A,MT,FST,30,0,30,0
+Krubitzer_Kaas_1993,fig06,DM,VPP,13,0,13,0
+Krubitzer_Kaas_1993,fig06,MT,MST,18,0,7,0
+Krubitzer_Kaas_1993,fig06,MT,FST,27,0,0,0
+Krubitzer_Kaas_1993,fig15,SII,3b,3,0,0,0
+Krubitzer_Kaas_1993,fig19,DM,17 + 18,40,0,85,0
+Krubitzer_etal_1997,fig02B,R,S1,21,0,5,0
+Krubitzer_etal_1997,fig02B,S1,PV/S2,42,0,42,0
+Krubitzer_etal_1997,fig06,S1,PV/S2,45,0,35,0
+Luethke_etal_1988,fig03,R,PV,18,0,18,0
+Luethke_etal_1988,fig03,R,TArv + TAcv,2,0,2,0
+Luethke_etal_1988,fig03,S-I,PV,104,0,51,0
+Luethke_etal_1988,fig03,TAi,TArv + TAcv,17,0,17,0
+Luethke_etal_1988,fig05,TArv + TAcv,R,11,0,11,0
+Luethke_etal_1988,fig05,TArv + TAcv,TAi,21,0,39,0
+Luethke_etal_1988,fig05,R,TAi,105,0,105,0
+Lyon_etal_1998,fig09_C,V1,V2,190,0,182,0
+Lyon_etal_1998,fig11_A,V1,V2,235,0,230,0

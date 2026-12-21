@@ -33,170 +33,159 @@
       "polygons": [
         [
           [
-            332.0,
-            18.0
+            345,
+            44
           ],
           [
-            332.0,
-            60.0
+            333,
+            67
           ],
           [
-            316.0,
-            98.0
+            314,
+            108
           ],
           [
-            302.0,
-            130.0
+            308,
+            130
           ],
           [
-            294.0,
-            176.0
+            305,
+            168
           ],
           [
-            274.0,
-            220.0
+            284,
+            190
           ],
           [
-            268.0,
-            262.0
+            280,
+            231
           ],
           [
-            236.0,
-            294.0
+            247,
+            274
           ],
           [
-            210.0,
-            324.0
+            207,
+            306
           ],
           [
-            196.0,
-            360.0
+            207,
+            360
           ],
           [
-            178.0,
-            408.0
+            150,
+            403
           ],
           [
-            174.0,
-            440.0
+            185,
+            448
           ],
           [
-            218.0,
-            404.0
+            251,
+            397
           ],
           [
-            258.0,
-            384.0
+            301,
+            369
           ],
           [
-            300.0,
-            362.0
+            350,
+            345
           ],
           [
-            336.0,
-            340.0
+            379,
+            305
           ],
           [
-            376.0,
-            312.0
+            384,
+            236
           ],
           [
-            384.0,
-            270.0
+            403,
+            180
           ],
           [
-            392.0,
-            224.0
+            430,
+            154
           ],
           [
-            406.0,
-            188.0
+            499,
+            114
           ],
           [
-            426.0,
-            162.0
+            519,
+            72
           ],
           [
-            466.0,
-            140.0
-          ],
-          [
-            504.0,
-            106.0
-          ],
-          [
-            518.0,
-            84.0
-          ],
-          [
-            518.0,
-            22.0
+            517,
+            22
           ]
         ]
       ],
       "extent": "partial_dorsal_projection",
-      "boundary_note": "Follows dashed author M1 outline. Closed at upper panel boundary; medial continuation is not shown. Not complete native-surface M1.",
-      "status": "rejected_pending_retrace",
-      "analysis_eligible": false
+      "boundary_note": "CJ60. Traced the dashed M1 estimate through short gaps between dashes. The straight upper closure joins the visible endpoints where the projection stops. It is a clipping edge. The medial edge is clipped by the projection. Physical scale unresolved. Pixel area only, excluded from specimen means.",
+      "analysis_eligible": false,
+      "status": "provisional_drawn_component"
     },
     {
       "label": "M1_face_dorsal_component",
       "polygons": [
         [
           [
-            236.0,
-            294.0
+            228.534,
+            288.773
           ],
           [
-            268.0,
-            288.0
+            207.0,
+            306.0
           ],
           [
-            300.0,
-            302.0
-          ],
-          [
-            340.0,
-            308.0
-          ],
-          [
-            376.0,
-            312.0
-          ],
-          [
-            336.0,
-            340.0
-          ],
-          [
-            300.0,
-            362.0
-          ],
-          [
-            258.0,
-            384.0
-          ],
-          [
-            218.0,
-            404.0
-          ],
-          [
-            174.0,
-            440.0
-          ],
-          [
-            196.0,
+            207.0,
             360.0
           ],
           [
-            210.0,
-            324.0
+            194.339,
+            369.551
+          ],
+          [
+            188.0,
+            406.0
+          ],
+          [
+            237.0,
+            405.0
+          ],
+          [
+            300.0,
+            335.0
+          ],
+          [
+            365.745,
+            323.283
+          ],
+          [
+            379.0,
+            305.0
+          ],
+          [
+            379.737,
+            294.824
+          ],
+          [
+            294.0,
+            294.0
+          ],
+          [
+            254.0,
+            285.0
           ]
         ]
       ],
       "extent": "partial_dorsal_projection",
-      "boundary_note": "Intersection of yellow face territory with dashed M1 boundary; top follows visible forelimb/face transition. Not complete face M1.",
-      "status": "rejected_pending_retrace",
-      "analysis_eligible": false
+      "boundary_note": "CJ60. Intersected the printed yellow face territory with the revised dashed M1 perimeter. Excluded face responses extending outside M1. The shared outer arcs coincide. The yellow hull represents responses within the projected M1 outline. It cannot give a whole face field. Physical scale unresolved. Pixel area only, excluded from specimen means.",
+      "analysis_eligible": false,
+      "status": "provisional_drawn_component",
+      "parent_label": "M1_dorsal_projection"
     }
   ],
   "unmeasured": [],
@@ -212,8 +201,8 @@
     ]
   ],
   "printed_scale_length_text": "1 \u03bcm",
-  "anatomical_review": "rejected_pending_retrace",
-  "review_note": "REJECTED FOR ANALYSIS: existing outlines do not adequately follow architectural borders. Original geometry retained for audit. See boundary_audit.html; the CJ58R printed-interior pilot is separate and is not a full-field area estimate.",
+  "anatomical_review": "partial_projection_scale_unresolved",
+  "review_note": "Checked the dashed M1 arc and yellow jaw and face response polygon against the Figure 6 legend. The upper crop limits the projected area. The 1 \u03bcm caption remains inconsistent with the drawing. Pixel-only drafts remain excluded.",
   "boundary_semantics": {
     "gray_bands": "architectural boundary uncertainty zones",
     "dashed_lines": "authors best estimate of M1 outer boundary",

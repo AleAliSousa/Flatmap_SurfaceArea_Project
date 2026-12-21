@@ -1,8 +1,12 @@
 # Rosa_etal_1993
 
-12 numbered figures assessed; 8 views and 107 provisional field/component measurements saved. Counts are observations, including overlapping domains and repeated drawings, not animals.
+[43-region boundary review](../review_43_regions/index.html) · [Source checks](../review_43_regions/decisions.csv)
 
-Six right-hemisphere case maps (figures 5A–10A) and two composite schematics (3C, 11) are measured. Case-map bars are 10 mm, without shrinkage correction; schematics remain pixel-only. Source taxonomy is Cebus apella. Thick tissue/sulcal outlines and black/striped tracer deposits are not substituted for thin areal boundaries. V1 envelopes include their internal sulcal and tracer marks. External POm leaders identify medial compartments in cases 2/3. LIP and MST are combined where subdivisions are not separately traced. Thirty-five case-field boundaries remain needs_anatomical_review with NA area; other absent or non-independent outlines have explicit reasons. These are defensible provisional contours, not a completed anatomical parcellation.
+[101-region review](../review_101_regions/index.html) · [Individual decisions](../review_101_regions/decisions.csv) · [Earlier comparison](../review_2026-12-19/index.html)
+
+12 numbered figures assessed; 8 views and 127 provisional field/component measurements saved. Counts are observations, including overlapping domains and repeated drawings, not animals.
+
+Six right-hemisphere case maps (figures 5A–10A) and two composite schematics (3C, 11) are measured. Case-map bars are 10 mm, without shrinkage correction; schematics remain pixel-only. Source taxonomy is Cebus apella. Thick tissue/sulcal outlines and black/striped tracer deposits are not substituted for thin areal boundaries. V1 envelopes include their internal sulcal and tracer marks. External POm leaders identify medial compartments in cases 2/3. LIP and MST are combined where subdivisions are not separately traced. Twenty-one case-field boundaries remain needs_anatomical_review with NA area; other absent or non-independent outlines have explicit reasons. These are defensible provisional contours, not a completed anatomical parcellation.
 
 [Source-toggle review](review/precision_review.html) · [All-figure assessment](review/gallery.html) · [Measurements](data/measurements.csv) · [Methods](documentation/methods.md) · [Field inventory](documentation/field_inventory.csv)
 

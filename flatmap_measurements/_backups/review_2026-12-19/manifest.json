@@ -1,0 +1,1950 @@
+{
+  "README.md": {
+    "before": "d1c63143179e5786362b1c4a7bfef68d31ad80b1018a1b8733457efe1c5d7034",
+    "after": "56156b9ae2e8a600ff8775eb64839c5bc2fa54e1a7e66c341c6736f05cf72abb"
+  },
+  "flatmap_measurements/Beck_Kaas_1998/documentation/checksums.json": {
+    "before": "72c0df3a010d7cc6b947ee960d6f32e88a9e423170540f6e238906ac98755c3c",
+    "after": "67891a42689fba6675d4b7dc3e17b9e498ed6ca04a4ebb2ceaf236865c290367"
+  },
+  "flatmap_measurements/Beck_etal_1996/README.md": {
+    "before": "c4205dcdc8696af4773d5917da09e0866f6dfa91d2fc3db4dae5499cc698e87a",
+    "after": "32a4422159271a2dfdd2e2c5393e540ff76a85fa3e35b26aa48f2ab28ebc9b6e"
+  },
+  "flatmap_measurements/Beck_etal_1996/data/measurements.csv": {
+    "before": "88648ed0e3ccd772017a2fb55a625ae15e92a70c618bd65ae7290540315442d9",
+    "after": "c83a677564981bb075f1bf65832d6301a1bd7521f9434ed67543a966ebf61e21"
+  },
+  "flatmap_measurements/Beck_etal_1996/documentation/checksums.json": {
+    "before": "b9056135fd7fead92826952e2c33b8ac9806d69b2d9e05211b349a8e0080715c",
+    "after": "d8583bbe3651eab11614e25b0532b3b3014f5fb1cdf9ca9d0b0f66e695dc33a3"
+  },
+  "flatmap_measurements/Beck_etal_1996/documentation/contour_precision.csv": {
+    "before": "60331f90432ef517fbb48d366fd37dbaf03040fb182349f713c8c2c93aa08c46",
+    "after": "2e310981efeeb3a88e76549ffbf81d6706336048be9bfa35213d95e5c5bc85e9"
+  },
+  "flatmap_measurements/Beck_etal_1996/documentation/geometry_review.json": {
+    "before": "7f9c966cd5617c838f4bab348854cbda3475063b03f758959dd8a6c1e8ab7570",
+    "after": "9931fbef5a0b49e8ee215fb8dbb7fa82c5b41f4f28771ceb9e90afd651c2fde8"
+  },
+  "flatmap_measurements/Beck_etal_1996/documentation/imagej_measurements.tsv": {
+    "before": "2aed03e7b9fc2b5974db8d207e154609451216dec719e3299a4249e90b9bf415",
+    "after": "28ddb4db909e635f70257519ae0f59c12d34f33553f890d36e3b27190d5f31d2"
+  },
+  "flatmap_measurements/Beck_etal_1996/documentation/methods.md": {
+    "before": "066d51dec1d7c407211227e87ecb58fa2c9668f1d0958ff9eab73ae8929a8094",
+    "after": "a88fdc55c079be060280dc733a0688096c356fa03e559b4fbb14dac9d1c03e0c"
+  },
+  "flatmap_measurements/Beck_etal_1996/documentation/validation.json": {
+    "before": "f37d63f92b8015af7aea62265d33ac6468edf0f83f906a845e509a58b29a8154",
+    "after": "678cca7cfe452f0ca89db19e872621bf4463405dbfc29b647666f85801227776"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig08/Masks.tif.zip": {
+    "before": "4875916327f09b911c4a98199d01c0fa1558062c5b809e498a46fae5863e8ce3",
+    "after": "18763d09da890f24ff32ab6dd20d56e2df4fafb8882ad933efc90f6a38cf7432"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig08/RoiSet.zip": {
+    "before": "402493596cc82a45b25792c60c2a4ca11909da4211c2fe02e6a0104013c94082",
+    "after": "1df8ca24f7351fcfd33d0dfb39dd11ffc618f4d3de32f46af791818bf31afd90"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig08/rois.json": {
+    "before": "7e295e43ff91129a4be738b699264044ffaba3da8c683b49dc3b355cb47d8aa6",
+    "after": "d12f4936342b0ae27c3992147b40a3eb64fb8a09dcf315df6a20502fe2b9b076"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig08/source.tif": {
+    "before": "a90324a8b494b140cadba10e794eda38544236b69bd1fe7cec5a0abf60fe0021",
+    "after": "458c1f1fea6298f61bebec0b48fe7d59179472188e4a92cdf25330487d955f93"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig08/tracing.png": {
+    "before": "140961f0054cbac62019ab3cd59a9a7697f126638a23920253d775b6ef95c41c",
+    "after": "66608745cb23257470b983e6aa02370f5f070d81cf2492caad9fa57586dae439"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig09/Masks.tif.zip": {
+    "before": "aa3336b3833bafbab0ec7e075cf49735019ea2754745f88b07c6b1afbf7258f5",
+    "after": "ae861d74bcc54734c30f29885e5a0ac328e5bc6d24e254595e1dbfdf7008a31d"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig09/RoiSet.zip": {
+    "before": "bd5208a0f3cf7c2b63e37a882cdca9f7f531a0cd24b67f0faf6d16a1a5c55302",
+    "after": "dea110c71f5666b16a118ac1b39ea896f0a595112a61cb0ca8f78304e1a9c2b5"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig09/rois.json": {
+    "before": "c3440cfc49815658a3ce3af7c18623fb076b8788112094821b1dff095f1fea45",
+    "after": "0d512eba9e34b0ed110d6a9f94cbcb1ce31cd20c279532d838cd2bd8ae930e88"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig09/source.tif": {
+    "before": "0c868446de1d0752df5fb61ea2d2dfab0301e936fcaf3927bb8ed3c9a3bbe806",
+    "after": "09ff65f57cfe30d6fb21986bf9d711ad4eaef83c6f2c91db85c066570833cc60"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig09/tracing.png": {
+    "before": "584b91daa56eb7515beefe1c210f82422a40863bc93dff6582b5ed3bdcff6fa3",
+    "after": "c27a92dac17654f6e7e1172de589cfb01153c432bd8eedd4ab0f467ed10e3c93"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig15/Masks.tif.zip": {
+    "before": "0c45870a91d319ea014682d18f1f64658d5b14ae436f4d9d365e1e52b6b9aae9",
+    "after": "f1e3446968d9435386049f33342bd0228acd8ca00377f4a20b3de874cd682108"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig15/RoiSet.zip": {
+    "before": "1fc6888d5e1bd226eba6889118fa2497c4c05145ad859199daa961c244eeb80d",
+    "after": "c8d4dd4f22bf7334a21383a6ccfc326a3ec07fd32ab7f47df731b8a7b089a0a7"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig15/rois.json": {
+    "before": "d2afc1fae4ac0ef13b8ca0c4c5c33b5b685c320eb02e7b44372a8d6ae00f9009",
+    "after": "ed0b2b6a094aa3f92db65f4dae4fe4aa42678246ef33799c668e1411358df1d9"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig15/source.tif": {
+    "before": "e83d40273ff5dea216b5ee2b9b4253566016b933d10ec4abf76d140958fedebc",
+    "after": "1bf44d02a7152c5a58c9b5d5e5b9dc3ca7ac1aaba147898aaf60761538e69f85"
+  },
+  "flatmap_measurements/Beck_etal_1996/figures/fig15/tracing.png": {
+    "before": "603865c4d0d5b78dc38f0729f06de81a43f74f2e360ba93974ce3df557df20d1",
+    "after": "0b61317ade3c3fe1e30a3f3b7c0ca1143cfa14f6b254d02db99b64beeb7670ad"
+  },
+  "flatmap_measurements/Beck_etal_1996/review/gallery.html": {
+    "before": "76626e9885cb3ee602c34a4e562f100adb17ed5ed877361c1688fdb05b831da7",
+    "after": "5d661fbd91360721077fbec401a126a2bbf92b2945cbb066222def372189f394"
+  },
+  "flatmap_measurements/Beck_etal_1996/review/precision_review.html": {
+    "before": "0f1cfdbd9eed6912433efff89c234380a5a933fcf098a9200c298291270be5a2",
+    "after": "d00a5080dcb988e2f351ce8bb16870f74db1a5ff8f994f7c186551e2dc026548"
+  },
+  "flatmap_measurements/Burman_etal_2008/README.md": {
+    "before": "995f32e800fe465b1474a041c1d0a77aa4298a21deeda8add3bcb620126bc10e",
+    "after": "b52be105f238ba0051e761a56ffac177838c67731961a235bede04466119b0aa"
+  },
+  "flatmap_measurements/Burman_etal_2008/data/measurements.csv": {
+    "before": "36032a56d1d9fc1cf178df66bd98e43521bed332b52fd5eb654abc2f54f0f409",
+    "after": "687737284a53446f19b054c25512a21c5c16b83deef955a1347a646ff99fb31b"
+  },
+  "flatmap_measurements/Burman_etal_2008/documentation/checksums.json": {
+    "before": "f7fa8e0b9369c1c7e6a2e6e38a3571fb5eee1af0e609b1c6f9eb510fffb41f2e",
+    "after": "8e3e0505111740efe43ef0b3c5e96d851059b27575248ed6bf6eeddee7941fcf"
+  },
+  "flatmap_measurements/Burman_etal_2008/documentation/imagej_measurements.tsv": {
+    "before": "7b39c1f40a8bf53c0c3357189ed57d998d6d11df31ffcffc790028d1d3c4e2bb",
+    "after": "e75b07b291e65accbadb521f016996941d416d4474d47d2a7814fa8fd080ce30"
+  },
+  "flatmap_measurements/Burman_etal_2008/documentation/validation.json": {
+    "before": "5924ecd19d5d5ed4c3632aed5924b493f66b722b8264edadabb2b6208bd8bba9",
+    "after": "c7ff00bdfd6d626c953c4ff694b557a0f8f7334202506c8f825d69318a0c90d8"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06A_CJ64/Masks.tif.zip": {
+    "before": "98f08d82330a4cdec29efbd2666cdb40d8ea427692679d3fb0807327063a6390",
+    "after": "195f1853008eb52320bd3e4500de5b10732f45e56fe3434159866b10a5bc50f8"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06A_CJ64/RoiSet.zip": {
+    "before": "4521ce591a095d22a34ac0b2a79eaa39047617501b0310463ed09ca889081a47",
+    "after": "a1748d2e9a513ff798ce3676845dceb77067715c9b3be68f74507a186ea76243"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06A_CJ64/rois.json": {
+    "before": "c6d3b568018520b400c43b9fec42077be0d0a4f2ceeb63d3e428f3bb6ebb1c56",
+    "after": "a6ffb7ba225343e5f2b8af30dbb245e2086b99221efb9f908a309fb62099ccf3"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06A_CJ64/source.tif": {
+    "before": "e02d55b55cdef37959a3c46b751d6bc204434b504c62f9dfa838ed27fa9aa3fe",
+    "after": "6f7516e683c3a12c569186430d6e61996393ad26a68cbf2044d1b02a9f6d8aa6"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06A_CJ64/tracing.png": {
+    "before": "647f6136e6025f49b041cda3e5e5a6821fbe4dedaaf7029110a96295b06eb544",
+    "after": "93597bf4307ad5f8856b62a92b5bcf6e939d91f1b54fe1ad33ea2629636aa462"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06B_CJ60/Masks.tif.zip": {
+    "before": "0662b63bdca225ddd8c8464bbabece3ebdbf509a258dabb32092d3f20ab2e47f",
+    "after": "a42e91433f474a13fb576b68e389d18794bacacf3502bce000f65695d6d5382f"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06B_CJ60/RoiSet.zip": {
+    "before": "62991aebe612e26af8d9a545f46a5f0492fd0dce492e06355b666dad1fdc3f46",
+    "after": "e461e8f15b1e635adc9922893dae6dcc4b78f55d8f4d0ad37c87b2601a6f9734"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06B_CJ60/rois.json": {
+    "before": "7a8a2ed7f484bc72d698ac2c2904d0e8b558d299ab392d6d4e24cf0d6e4ff722",
+    "after": "a213153561864ddb07f403d4cb353be9d79cfd7205fe06923d2e958ae09fc961"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06B_CJ60/source.tif": {
+    "before": "6d60b9c6e4341604a5f568d9aa51e3273f795985a61e70d001cb9261b7402a21",
+    "after": "ac1f59935cc1f031e9c803cb6d75506d30bbc22bb955baa9db285c74ddb843af"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06B_CJ60/tracing.png": {
+    "before": "989a7668a80da0daf25558044a042c6a6759c544e039436a3975cb1bd9bf80e5",
+    "after": "ce52678cf2d8a06d8bd408aeeb0c0a6f4ee52463cf68ff3a8a25349b6f3f8fa8"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06C_CJ61/Masks.tif.zip": {
+    "before": "affeaa6a8668b3cf206ddca9ce689115d0fb954044200a87b46380f57757066a",
+    "after": "3fa41a1f98ba5e1afbacc10e4b6edc6f3783fe570c8631ed254b2bd0513796e6"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06C_CJ61/RoiSet.zip": {
+    "before": "81d3b223aa49cd0b2d880651b44dd2a6f7cd41bb4f9c28c1e1d5c4a8c8a29cc2",
+    "after": "bdff0a540740ca87f6189b4e3176e6573791a3811696c614579ce89bcd5fa168"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06C_CJ61/rois.json": {
+    "before": "dd79a4f8e5e0dd3c41ddec1d18006749d43389f0f3ceb20a5757964c11a8800a",
+    "after": "916978ca44516dc8d94f1349c3836f55734d760dc7d65fe0a107c36f6436f00b"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06C_CJ61/source.tif": {
+    "before": "195b1111e2f784b865ac1a0e16905fb1304a0a512f18d40431f6c366438ae8a9",
+    "after": "392e0b6247cb28fc85803cebf1e21789432aec4bee518d3ee8f924b85a0b5816"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig06C_CJ61/tracing.png": {
+    "before": "e1ccd9bf58450402d746e50158eee82ecfdc083e273abcef73f0128f3516232b",
+    "after": "1d7af9c1e092e675f93e274d71ab2bb5b7adaf6b6c03c61a08e90a65b1332761"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig09A_CJ58R_flatmap/Masks.tif.zip": {
+    "before": "2e4c8188373427580129d7c0e6b6d4af7d0fabfb8352d654cec4f494b70652df",
+    "after": "3d754f2b645e1cd63831e59624bb117815b1f634aa58e58a19189871b2fc9134"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig09A_CJ58R_flatmap/RoiSet.zip": {
+    "before": "f16d6c14476421ccfcab4f89db2f51cf3c77b05156e7240342007761d33d7753",
+    "after": "3c6ef40ff7a91d577e57c0545cd2223f3578fad9c1022dfc3d6676999f489f7d"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig09A_CJ58R_flatmap/rois.json": {
+    "before": "7d8aa358b9bddb166e91752777c1e3dfc88c292c3975be8b77810763c6050881",
+    "after": "3e9a04a4f36f5e40a438674752a26bd6f2d7a2cfc5cf3f672f414840b91accad"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig09A_CJ58R_flatmap/source.tif": {
+    "before": "f6c578f5b166c4ff74df9273d9e1654896320a293b1983b62314e5e4f51e6a6b",
+    "after": "dac8cf2a41307b3ff698a32ab24c7b8b5a349ac2ea8764e5b6cf86d482101907"
+  },
+  "flatmap_measurements/Burman_etal_2008/figures/fig09A_CJ58R_flatmap/tracing.png": {
+    "before": "d604223a1e78a852cb996232b1a6796945f385d5576410da950e6be009078c41",
+    "after": "330ae493c2278b649fabd8ba45aa7afe5c0c67ee12827dea93449e0ac17ad7c8"
+  },
+  "flatmap_measurements/Burman_etal_2008/review/gallery.html": {
+    "before": "2f784b73f8061de1db3dc4681e8d65234acfa914a123a0923a12b539f2c61917",
+    "after": "ef6e61c8cb41a88e02ce7586b55c87ca78d7a455ba320b9a38d7f78cbbce638e"
+  },
+  "flatmap_measurements/Catania_etal_1999/README.md": {
+    "before": "9834531263723a4dfca7b9891a30a359ac20ea29e05e06126e7d6fb4baf3ee62",
+    "after": "60c8885218dff8ffe02d9fcadf94cfa5eef73bc3c530ecc1da4034f6ff817c99"
+  },
+  "flatmap_measurements/Catania_etal_1999/data/measurements.csv": {
+    "before": "9f03c3c60308a19f1b6f8a096e76d696ff9d8b0d0a79b1ce08cf13204bd533f0",
+    "after": "bb50bb1412d0dd14a19ceeff0365b6a5d55bd2cfed285f23749be7ad2f702af5"
+  },
+  "flatmap_measurements/Catania_etal_1999/data/view_index.csv": {
+    "before": "838f6aeea20c0b70f6b7eec6394487d4f53011b2d3134c9b0ee9cf678682c92d",
+    "after": "52a2a038896a3fb9cf2ab9ec0d109873c8e44b6903b0514f2be9e93703dc6c66"
+  },
+  "flatmap_measurements/Catania_etal_1999/documentation/checksums.json": {
+    "before": "0dd8afb531fac960fcf6b3aed0cde7d13793d3443cc0809108ced5807600fdae",
+    "after": "f315ae21b3f64e9c621db872db46da3f223a9ddacadfdb036c5d97f600303077"
+  },
+  "flatmap_measurements/Catania_etal_1999/documentation/figure_inventory.csv": {
+    "before": "1a9af163d58f6399d1dc6dcd0d5c567243efdf93091a4fbb2aae4e6665c3158e",
+    "after": "cc24331163a5c97d268535410bec83859fc78286b6f7978664b9d189911e89fb"
+  },
+  "flatmap_measurements/Catania_etal_1999/documentation/imagej_measurements.tsv": {
+    "before": "86506ce5873970c4baa45fb5a8045624a95cd23f246a15363f90fac10ab776a5",
+    "after": "b577e1ccd5310c05ef6af0b88db2c2a7c7588eddde192df81a182f8827ba595b"
+  },
+  "flatmap_measurements/Catania_etal_1999/documentation/imagej_runtime.txt": {
+    "before": "f91d3c42feac0e01041c6d2d2d9eb096046880dc8400b12722257107e70c7603",
+    "after": "768bd9e72dcb74a32b36e93a28a1e80e6cb180c78bba8902b1528e6d810956b3"
+  },
+  "flatmap_measurements/Catania_etal_1999/documentation/methods.md": {
+    "before": "288382752759c5758e3741b3becfd58e2a18969dd0f655578b4ae33f5a36b8f7",
+    "after": "03f7231d29d70fa9178cb29ad52f5d009753d09c124bc210bf3dd01d1b5ab1a4"
+  },
+  "flatmap_measurements/Catania_etal_1999/documentation/validation.json": {
+    "before": "76159f8ba9db164bfcb1ffe5c9faabe094b07643b72bfead7166c1be5935eb80",
+    "after": "5e736739eb3f47d950ec180f9c5c8d04c8472ced54ca778b4d4be4adbab7c51b"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig03A_97_81/Masks.tif.zip": {
+    "before": "13eb2405e24555f9f7c09d76d1584cf39616544e2c349e571ad4482da7ebcc62",
+    "after": "bdeb8348d624145c4fa8eedc924fc8dddd8321a6d42e6f7dab6e1f5ceda66614"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig03A_97_81/RoiSet.zip": {
+    "before": "fb84f24c42d24b733301f2814e3b303e937ff392ec61ff8ba7a66d1eacbab6fd",
+    "after": "ca22645ffad2eadde9bc3856d851173da7e7cd9386dd72e2422122f8b6df6b44"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig03A_97_81/rois.json": {
+    "before": "674b48bcd709db932fc1b30388d71bf73d2216538c3a21e475a6adbc3008d673",
+    "after": "730c51fc0fd702aee957326d694bc41094ae30381b32307b45ad2ed0678511b8"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig03A_97_81/source.tif": {
+    "before": "c39af1a47fa16f94cb3285f5511f2cc6a31ff4064aa4c04a058defa549379e72",
+    "after": "169bff919087bbe5d222d469efcc91e07aff0924ec28f51dcf3d340e58413cc5"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig03A_97_81/tracing.png": {
+    "before": "7855df25982010c58004dc567fe724c03a2463f7c6d4828f3f1c14b22ebd8474",
+    "after": "a71e98a248c0f616db3270be52d48b5c8d82c5c8da51cbd53a040b154404c9da"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig04A_97_47/Masks.tif.zip": {
+    "before": "b741d9813039e426adb4b462a9be291a2655b9c6a246d7c8a7ee84419ac30bd0",
+    "after": "531b5aab9fc0d9d0e2b0b7328bfc63220847c27fbba02d2d4781c34f4c6b22bd"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig04A_97_47/RoiSet.zip": {
+    "before": "705f2c6641b89a5a3ff3f8659952eb5b6846993d00f78602e32c3d988fbb6ab3",
+    "after": "508dcd022f37ef85f43d7e86c679eb8b63d51663950c26d4bea6f569290226f9"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig04A_97_47/rois.json": {
+    "before": "90239a7dbf2699e568df79746c55099213e4ddbe2f2202b87f63ef13d77e7063",
+    "after": "812b6cd1ed96ee998426a458d6802cb43d52fc6704e152333a12aa712832e233"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig04A_97_47/source.tif": {
+    "before": "d241f3df21bfaaa3e2d732aa5b0564280aad2de0ebc68c709320b3de5ec71a89",
+    "after": "4739e0340abfd99d8fe6e314d914fff3aa0192e9ca7f294e875b823be3138d1f"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig04A_97_47/tracing.png": {
+    "before": "9c90bc71ed4b91aeb05faf70d28f7cf4b37dd8b7236f8ea803e87532211834c0",
+    "after": "d92f20dac0cd064321ffeee6e752887640ed5c933193af869f445be1efc6cb6e"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig05A_97_75/Masks.tif.zip": {
+    "before": "7ff4a33e6e30b329b85436e607cbdae5374113896138e899caed95afbc87f531",
+    "after": "09f75881c26bfde171322cf4c6eb0842183f541b73b364423056db8cdeb428bb"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig05A_97_75/RoiSet.zip": {
+    "before": "4f86e1a0dd32a69111a878c49f011409a96f19383b1951bb0aa81dcc9262e191",
+    "after": "7a2c695eef0f1f6377745c7004390b3c58545df668a986701d69dd9d960288d9"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig05A_97_75/rois.json": {
+    "before": "129c9ffcf308b3f9a6a7307f184702fe7c318500fece2632b66ec41517d580a3",
+    "after": "ebf1c98b00f470ccc25d1f58480f4d078dbee5f24d2fd301f962470318931790"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig05A_97_75/source.tif": {
+    "before": "4a9b38b25412f252f5e8932245629766708995829d3965b0d19f834859761421",
+    "after": "57c61f7f6b2be509d7eb1ec3b325d3dfbf4d8b7c5b24041addb8e378820ed4de"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig05A_97_75/tracing.png": {
+    "before": "d73e9c002b4a21d00fb0d96d40983e5195def9a5afd66738e8eb2fda4f638c84",
+    "after": "d6ad67d08eb3c62b2671ca05e47ab05700e85617d288c4af912fe2e732037485"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig06A_97_79/Masks.tif.zip": {
+    "before": "2657087e0a6275983e3e8df06817c95c0bc6a576413cdeab7613a7b6f1172fb1",
+    "after": "ab4d3b34ca7f3ccfbb4fbcd6d9c6f9cb62095a9273eb4007044849a7c6c88458"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig06A_97_79/RoiSet.zip": {
+    "before": "1e28b38054db89cd242b0158a7b5796befaae9da68ddca7fdf0f7cf1306c5881",
+    "after": "a21f9d84ab5944e9e6bded2758898d446229da8be6698d034755d5492b18b09f"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig06A_97_79/rois.json": {
+    "before": "779dc55922c32b3b481e6e9f3c5af2e07a42dae1c55de9c601ef8381214d4c83",
+    "after": "f4e84638fc740f316f62fcd50477d2d6abeda3816ce39ccf02c43d293b726f38"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig06A_97_79/source.tif": {
+    "before": "9010872426d3346914bd3625550650be4977c31544f2f7d0179d678a58bc3015",
+    "after": "0f7767c634ee31c9225a2f1ec8e125f1ce6fe087b67edc8e83d961109f9a9df7"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig06A_97_79/tracing.png": {
+    "before": "1816c8d3fe2aa7b24fd3c926fc36921034f79c4769fb55ff76c33ac4c44f82b9",
+    "after": "65603f8c5874116c78a6086692f88187ddb259aa0dc80e9a8a2dda7e069faae3"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig09A_97_44/Masks.tif.zip": {
+    "before": "d3790fc59221ec0df7f5d1e9a7c100203fd46082896cfdf2a9894fe1df314eae",
+    "after": "9ee86c953c9a2cfd41d3789fd01181dcfe8d56a2f63252629b9134b29c0214ee"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig09A_97_44/RoiSet.zip": {
+    "before": "b9b684025da959a97e31109ffa1133526405b1b7eb79689e561dad3d6ca48f17",
+    "after": "93ddf3fd477908b557a075a66db413c52c4973b47757f4581ef764d8fef331bc"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig09A_97_44/rois.json": {
+    "before": "07e6a24f997952c58b0c84a9c1ae5e1daf3b92f64d97e58557d69a8f8a297767",
+    "after": "ae77e1bec0fb820de586b7588a9cd5b143f6f56807fb163c2e390e2a61b04282"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig09A_97_44/source.tif": {
+    "before": "57a2dd371b3f73e17632a8a19dba5cf1d42509bcffebe5ff66135d315d9310ad",
+    "after": "dddd17a15b96f62b5ef7be448c01933c2d66b5f542b21318b8dce2c63e8a5ef5"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig09A_97_44/tracing.png": {
+    "before": "1fc5ddece49ea7f449c21c90195c79ec535973c3a98798b6aaf10b86161d9a71",
+    "after": "9a30ec8a8bae9ba074f7a7f79551f0aff1a9b4011e74d499109fd9dde2615776"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig13_slongirostris_reconstruction/Masks.tif.zip": {
+    "before": "05e2ce80646f53effbb31c28f1315b09403b71a6dec2c498ec7f8b7d91ad0750",
+    "after": "8c1b81f13c12102a332bb399edbaf7e3561f765f6a40c7013d301bcc113bc226"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig13_slongirostris_reconstruction/RoiSet.zip": {
+    "before": "47071c8def4fc90a1d76b5c67ee753209100ddf639cb5aa7b00fd33c9c366df3",
+    "after": "94249da71addfeba5b61cb64d4fac3b504df428f51c8f32fb060b80d7d196730"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig13_slongirostris_reconstruction/rois.json": {
+    "before": "7b5f4b360d78d7c5aff501b18081842e5efd0c0d2f7a296411c44cca1e6adcac",
+    "after": "1be40f3a02450e70488710cb4922bc52912c9b252bf11ec7f8ea305e93e51cc5"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig13_slongirostris_reconstruction/source.tif": {
+    "before": "dca2c26d6fde7caa3205a031f051978852073c02d25be79404074c08950a6574",
+    "after": "d9f49f61d62fedf25583917ecddfb0ec2ce58a6d6722182f2bbbdbc495507a63"
+  },
+  "flatmap_measurements/Catania_etal_1999/figures/fig13_slongirostris_reconstruction/tracing.png": {
+    "before": "6ccc0603e7bd946cd3302656fa7d13e67222da00d86620ae40a5bbd299630b9c",
+    "after": "bae29522884f5ae052c156787f22cfcb7e0e63e2a304d94489b3d487104fb0c9"
+  },
+  "flatmap_measurements/Catania_etal_1999/review/gallery.html": {
+    "before": "9c3d0a30c1b214ecefaef18f5cd817ae45374bf35fc073f6888b10f37c72e157",
+    "after": "1554a6f46c7ef3d79e937481ed64bd6534ca79ead9b1ef7084bc2ae4ce27d9ac"
+  },
+  "flatmap_measurements/Catania_etal_1999/scripts/measure_flatmaps.py": {
+    "before": "4f7441f8aa8f3c302d97f67c3f358e89c7a28312f1a113745f1b450d7ddfbef8",
+    "after": "639a9c78e5dd04ac1ed569c17186e91deaa948d4ff8037d7f5a05e885d48cd63"
+  },
+  "flatmap_measurements/Catania_etal_1999/source/manifest.json": {
+    "before": "9f42f07602e590a5d94eef7c468e01022b680ed81662ca5e33355016db5d6169",
+    "after": "f1d002362c1693f781b95fa72f81a9df3718156b0ed263a188f8f97c33e193d7"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/README.md": {
+    "before": "0f10a1bb134458c98b6c7c07676dd1d6481b3f33b5510c1b8c83cd8e6977a2da",
+    "after": "dd1c28e071aed6fddbf302cab6bbaba19f1d46a21c3680575464591ac0a38b48"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/data/fig02_revision_changes.csv": {
+    "before": "fd52626d8d71d03a7728ee93947ddff1271a081e3a048358cbe3fcdcf1525cf2",
+    "after": "a1f4ed736307427e5423d79e74a041c4ebb0253a79597c552acceb7bebe3d9e8"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/data/measurements.csv": {
+    "before": "25f7616f52cd89a8499368c41ac2d6db33f39bea971cac4993721d56a28be5fc",
+    "after": "3f507881871f0d01a7f5f6745a34d2994934f847a862337b3ab2114d9a7a3110"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/documentation/checksums.json": {
+    "before": "de279f359abd686196f46c56de70c5e0fff56850a13761f61716c07fcbb1d3ef",
+    "after": "5f62dcd1507e077dec0d2e2ff50dbe69016ef5c4ddfa880df726195693f54f08"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/documentation/contour_precision.csv": {
+    "before": "781ecb799087984fc02e1dae3a0c7f47640b8ebe6ee748f6ba21ceb440c334d8",
+    "after": "5a3aee106580f4baff91629c0de80b519b103fc84bd3eee3cd30250986750947"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/documentation/figure_inventory.csv": {
+    "before": "3c38187f5d4ce1fce6d9bb77f88e21ec364a57f75d2bf64a21b28d8ab3f48a79",
+    "after": "7d42dd85866a7ab4561f1e97e523e4d85940cfdc02fd84ed478d34221c5cc8f3"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/documentation/geometry_review.json": {
+    "before": "0efbc7001d6bc6ccde4f74f849a4d96b8b095055334b230f7e54cda8da8af34f",
+    "after": "934d420ec2682ee623b5b018c0139605780892cb01866dbcdc9a449fb10300e7"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/documentation/imagej_measurements.tsv": {
+    "before": "bf61fe033ca080cdb6ef0126dcf36573dbff1255da7c1f75cb030a26fecc099a",
+    "after": "06a802c6dba36d72bba0437ea7e89d41774497a1590359c98c5e3c1d395c104f"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/documentation/methods.md": {
+    "before": "c1d0b1b2d0063fd5a2ecb874c1f5cd5a2b5cc41de041698d88d0231d3f21a361",
+    "after": "b9f147bd501b71ee1c579b7025db321ab4c43e0403f51c639735accee441aae1"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/documentation/validation.json": {
+    "before": "c7059753d1edb2ecb7d36d8b974c8490d237daf6c3cf851ac764af7fc53c92f7",
+    "after": "c07e45d22306f79a9f989755ae0b2fcdcfa00234f36ff0cde8289db1e7c3e89b"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/figures/fig02/Masks.tif.zip": {
+    "before": "05d0caa6fd15c5ef0ae853239ea0d024f5172ee744541f3277dfceada442308f",
+    "after": "ef96051c963c854b2b866168cb95c4e9f7aea412b6a220adb87813b870300fe2"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/figures/fig02/RoiSet.zip": {
+    "before": "681ee1eb84d739eef3f236278f3c75bcac6e80931885b0cc7ef31d92ab4306f9",
+    "after": "d6a8e8c8f532b3b5defd6d216865cf823e6a5f9180bf822c0af4a32173b6d454"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/figures/fig02/rois.json": {
+    "before": "de6d376dd9c8a114be9cf47bcbfa4a876281f69644e08847a13d5afb7dd3eecf",
+    "after": "e33869c98064f8690e10bab666fe703064d96806d78e421bcf4380643b8ed7a8"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/figures/fig02/source.tif": {
+    "before": "7a2dec1842f5fc22b69786fc15189f6f2ed11e038ebe4e8bc01553d718b5c5dd",
+    "after": "f38f058d71c486121cf479ac6a769703b0bdc057f0aaefdd70da458d9d845f4a"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/figures/fig02/tracing.png": {
+    "before": "a3915682ac08445903aca84016f1c21bf8c058e5676d0e0086a99bbae36bc09d",
+    "after": "6917dc40aafcd1ea91378093e4441443c7265f0bf4bfb0912dc4b1c42df18fc5"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/review/fig02_revision/visual_ribbons_comparison.png": {
+    "before": "fc7e7b254bf6819f89359910ea64e150460e3ecab461e0a9ff27658965a082c4",
+    "after": "ead76004ad0474a4b2be11165ba5e981d43318ef2a2d8ca048b54ae4d5c94fe1"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/review/fig02_revision.html": {
+    "before": "044d24c7fac6b742526272770ba8bd2aa3e6b11ee397fbefe800b79d9e030685",
+    "after": "361d0d2924bf49c1cc3ef40ccaf70f3489117cf4944028e5c74649a49cbbb8ed"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/review/gallery.html": {
+    "before": "58222bbfddb1158e3cdb4387f66f039cb06c03fa336401a95dfd7a528592d96a",
+    "after": "e587f89d73e1eb3880a43c0e30b682a6157846b2fedb04cb7ecb0d24d1831a87"
+  },
+  "flatmap_measurements/Felleman_VanEssen_1991/review/precision_review.html": {
+    "before": "ccaeb8e342556bec9102b3f26cc5d05d2f1b2ccb1c76e6ff29d22ce712dc0c7c",
+    "after": "cf2a7cb843d703c7035fba492b9bb103b23487f91de95e1bce46645d1d2fd405"
+  },
+  "flatmap_measurements/Frost_etal_2000/README.md": {
+    "before": "fc1752f34ba4915e49a7a595344aa2c3b104bb577d5a0f6aeb51f4056dfc2741",
+    "after": "acf9c09899748745e1bed6e99f0c969edd0d566af284052939d82ea509b31b7d"
+  },
+  "flatmap_measurements/Frost_etal_2000/data/measurements.csv": {
+    "before": "eff5906aead8116f990ec2413e8d1189c6e6ba2ba81ee7a6df60d57c7cc74d98",
+    "after": "01ca5ad79a689c8b34e48b5bed4b85c0513bdf48f33ebe7a3dd418588f6bf12c"
+  },
+  "flatmap_measurements/Frost_etal_2000/documentation/checksums.json": {
+    "before": "4d3be5ad5c52734183884425ae3a1ee50ffdecb20aaeb3cc81f074a8961b44bd",
+    "after": "7a940d0011b50f34b0d68197e5fac910fcf88d7fc5ac359d28492d653be7f034"
+  },
+  "flatmap_measurements/Frost_etal_2000/documentation/imagej_measurements.tsv": {
+    "before": "a73fa03f7dccac6ae0992bf220ec8a8461eb7550f99e99b0c8efc2a750f3cafa",
+    "after": "8cf30411748024f266d4dad6d7f5aab6c375ca40777df73f30a8c30b1c94b6fd"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig02_9211_sensory/Masks.tif.zip": {
+    "before": "9a894d915c6c52527974353b490bba4000841a7558eea867b0b90a13f3206a8f",
+    "after": null
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig02_9211_sensory/RoiSet.zip": {
+    "before": "7a252f37842c33328d117470ba8b824e69b16165cbb93947f2001450d815cbdd",
+    "after": null
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig04_9212_distal_forelimb/Masks.tif.zip": {
+    "before": "5b580d52f08d96e32ee384944f02f8a38d5fe75f19ffd78013dd1200bb31139b",
+    "after": "96e9f2d26dfbb1ba5056582c3634d969317d75f2216024eb44743a702965d748"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig04_9212_distal_forelimb/RoiSet.zip": {
+    "before": "f597d4659af091cc9b708b300c4f3bbe82c68bd7548e177593bbe19cc15fa194",
+    "after": "93068d2878d61b06eb2b5897126a9be81d85d951039c1f757074559917073403"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig04_9212_distal_forelimb/rois.json": {
+    "before": "2267b3f11827c85734250c708df13a941ce89802ba1533e7fa7762077d9af145",
+    "after": "3298b75b759b4b339159a077b0ea46e48bc854ed89dc0d8d2cded991dadfb355"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig04_9212_distal_forelimb/source.tif": {
+    "before": "c0fb0146fced794ac4efa0b1b5b3e086982cf3dc2a0985aefd062ce370b946ce",
+    "after": "dacda7e0a1320ccc8880280c3bb7e602934d4b0fab59f874671692892ba97a8a"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig04_9212_distal_forelimb/tracing.png": {
+    "before": "566e0d4d80ff69136537293cd8673587f4832e543683e1a3a79a45b52d00d7fd",
+    "after": "a7ffdba40e4a5186c038d1bda876d97fd3f3fc935f469b29ca2ab82e1ebc866c"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig08_9209_ICMS/Masks.tif.zip": {
+    "before": "b4e98aaf50dbe142a72596ac5aca2c2cd423e19653605c4aeb6873176aa03361",
+    "after": "f6311f1a7ab28555b5bd3d975e6680eccdb550aff19099fc274c0b60181b96e1"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig08_9209_ICMS/RoiSet.zip": {
+    "before": "3356a5e0dbb324ea76d0d48f4457eceab267817fb2b6f6980bdc10c2d55cd121",
+    "after": "602f477973a7dded21dea9d1c10739320c70480d5fa8fc21dd1a7a892af09749"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig08_9209_ICMS/rois.json": {
+    "before": "9ed57e71efd0d17e388ead087f1ea2a0d6ddc0386b5a5eb8eec6091642d306f5",
+    "after": "baf664cb80a060c04a185bc293ccb2418abacc1120c7a2f825612539c086475b"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig08_9209_ICMS/source.tif": {
+    "before": "d252c947ae597cdaf372c3da936170530f95e20475491adbcc39e7967c559f2d",
+    "after": "34efe07348600c1122dcb88ff861767de92158f6dfc262bbe2be42c030702b26"
+  },
+  "flatmap_measurements/Frost_etal_2000/figures/fig08_9209_ICMS/tracing.png": {
+    "before": "70980b519c4068fe4385ad267de78c9fb7be37e02f10374892a22e1f22cbffbb",
+    "after": "abd467fb0b3ebe1783181d7eefe75b8c46e9c86d20efe9b00da4fa6d3923bbb0"
+  },
+  "flatmap_measurements/Frost_etal_2000/review/gallery.html": {
+    "before": "2a97135ada877644c3e65844d9f992eae989afa9bd835773a64103ad269aedfa",
+    "after": "5f34cc713bcf8591e7b2453849ba1947378cfd18579ad4dce06d26c5332dfcd1"
+  },
+  "flatmap_measurements/Huffman_etal_1999/README.md": {
+    "before": "f3a696c2f3e53ddbe892e2482e41791860d688484586dd47200fe2fb7694c8ca",
+    "after": "dcf90ebb43984db3ac7d7f8e5b9cd0dfd63ff41ba35c71d9c27eeed42ac12271"
+  },
+  "flatmap_measurements/Huffman_etal_1999/data/measurements.csv": {
+    "before": "360fb88d435f6a9cdbb4d5d58051ff8e565a4c3921cdf3997398fc1c27ccfba2",
+    "after": "1b877f9a42f70d9eb0d54c9803a826b7b879092cb574a984d48aab1b06f910cf"
+  },
+  "flatmap_measurements/Huffman_etal_1999/documentation/checksums.json": {
+    "before": "c971d36bea0413b67bfafe1a09c19423bf3f439201b57e339d41edfca6c21854",
+    "after": "3246422ed25e79d091662588dd52129caafeb1df603fe971e729c010734a365c"
+  },
+  "flatmap_measurements/Huffman_etal_1999/documentation/imagej_measurements.tsv": {
+    "before": "ba312fa5727a0cd11b04781cdee0ef76284ed5bbd920306e409f2167c59a5cfe",
+    "after": "dee10eb1ee6b68f5020bee3c8098137c2f01037019958074a5ffdb2e7c11f8c6"
+  },
+  "flatmap_measurements/Huffman_etal_1999/documentation/line_refinement_changes.csv": {
+    "before": "3d4e061b219a3c66768b29983deb93c91cdb4947c235d3e9f901f55b65b14ca6",
+    "after": "dfa44bd156c0ee2a38a7c8366e7dee1dff11a61df3238b95d281cb85b2ea300d"
+  },
+  "flatmap_measurements/Huffman_etal_1999/documentation/methods.md": {
+    "before": "9787de59c04258378ab4f884aacf85da35dfd9f2a4fe8c840e3a86a53ce5404d",
+    "after": "a3c9dbe8d8fe827b70beb04bf7175678a9bb00f6be6a8e8399bff833f32938f8"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig03/Masks.tif.zip": {
+    "before": "49575a0d039f8de8a0d6b99f420f95e331d27cd20f89b759bdd6f133b181100b",
+    "after": "f072134e8c0d15d2f2332bee9d4f543b948857b81ae0240421a7c8e6264e30eb"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig03/RoiSet.zip": {
+    "before": "448a628d326b2210e0d646f7e967aee1170481a7f513f59e9a443280f7e08e8a",
+    "after": "ea8d2d2ef5c6c8b83176b524725ec474fa2a9f68d1f8cf9d8e9bf41790d69616"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig03/source.tif": {
+    "before": "db67cc1db2798f16e79f773dd0be41a07d30738b00f088934dad59c72ca000d2",
+    "after": "ddb03254b5393802ec1ce137e7867054b043d579f73e6fb411852365b1417513"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig11/Masks.tif.zip": {
+    "before": "f141c8520ea9af90aa7695bacccd8a487a65e0ce7dad936e9140699afc82bf0a",
+    "after": "dd9a5448b8c6aaada03d83f430a88de5b11a898334257527a7e7031a5bd20197"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig11/RoiSet.zip": {
+    "before": "8de8b2328de8d762443a0f1eca500d353f423db530d1200b1f724fd37f1b4820",
+    "after": "968039c49a3c9149e12cfbcff43c93b74be0ac05a7e596fb2f6d60c90ad4f446"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig11/rois.json": {
+    "before": "59aa36365a93165a8f9745868eb9f22e5165a342f9d744dcad4c6d0c2d2247bc",
+    "after": "1c5ae7663adccddec7b1b99bc15491a2cbb6af8a8b9cad190e6e45a6cc25fa7b"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig11/source.tif": {
+    "before": "2d8b021768f6980b4e0584e7c7549ed0f7b296aedfaacd6020bb9359c7f7925d",
+    "after": "f03c46784c44c3225aa0d195b1efa092624ae742368d8101903121fb0326d209"
+  },
+  "flatmap_measurements/Huffman_etal_1999/figures/fig11/tracing.png": {
+    "before": "de9939a1665712c62b746a2b883522578b3ea55fb3a27a950fab1c66f4917bd8",
+    "after": "31fad07ce50cb6f119e1b3ea1a96104c1f63b927633ea88b5d5e03810db4c449"
+  },
+  "flatmap_measurements/Huffman_etal_1999/review/gallery.html": {
+    "before": "eb49f7057acb5bff9c3079dd1e344320c092e6653eca5aa1690a4a488566d0d5",
+    "after": "423ed745df0d35b30b479f5b3ceb6a3a06e1b967c6d0d0dcb10a50c3ec58ebb6"
+  },
+  "flatmap_measurements/Huffman_etal_1999/review/line_refinement.html": {
+    "before": "ff7d0cc93d29a863b782433d69b82027a71e4f8b3dcbe91f2c7151803e92e9d7",
+    "after": "a26d2b594e4b3790bfce960966172ce11f393714be22b0bb0234ed261fad8279"
+  },
+  "flatmap_measurements/Krubitzer_1995/README.md": {
+    "before": "fc9d92465383380da39a91f1f117692c82addf18097c2b8f3ad5ec2529f8dc80",
+    "after": "359fbd7e95572f208fc94cf55b4b35169123cbc50ecfc96fdff5fd6569f4d6b6"
+  },
+  "flatmap_measurements/Krubitzer_1995/data/field_area_summary.csv": {
+    "before": "118c30ed1daafc8485448d1256bf3166ef1185867192a0abf0547512b2c16469",
+    "after": "a13b95aa957cc749e3a8208520a4be2e8f4a2ca7f3a9dfd59fb10e1560fe5021"
+  },
+  "flatmap_measurements/Krubitzer_1995/data/measurements.csv": {
+    "before": "479fd733a14df7a6143ca1637e3a8f7e905b58f0d238cc74d9e8716f85fb74b2",
+    "after": "9e0ac8fb3e46dfc1e5d4dd46dd14ea1f0fb26263335fc7309dbf226d003ff32b"
+  },
+  "flatmap_measurements/Krubitzer_1995/data/view_index.csv": {
+    "before": "a9d0c8c69fdf62c310687aac325679f39d0fff07f355b9a251ca88ab5c5656ee",
+    "after": "3f2e2c6ea5ec66d192afa5f437d412b9d0901a04948a69ced7f0c9134a44526d"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/checksums.json": {
+    "before": "7cf73b40930adce0c4a9ccf08ac4da44bc64bcb2585b91046c8bb8c1fcbd18d3",
+    "after": "4ebebe7577e37696fbabb3bed1339b219c71baa1d5003e0c120c7b3a958caf22"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/contour_precision.csv": {
+    "before": "ec4a5be8f0f15686ffc4b3bf7210b205e9b982c3dfe6d803a49e33756d46aa02",
+    "after": "b84bf9e5339ffb7fdf17b4f3ad1a1f7fa6aa92c90425c26e352df4f603e30b7b"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/figure_inventory.csv": {
+    "before": "055334cb86aa7fff7f4db6cc065828841d6aa1ad4dc9360d64a5068f018a7824",
+    "after": "cd50435a6aee2371a8feab5127039e0bb8199f83bdb7c87429889d9f135d7d32"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/geometry_review.json": {
+    "before": "831175bc0ffdbed89a5b644aaa68e1db56b482702b80a1d206168d269647ae74",
+    "after": "ce3fecd3afeef05704151c9044933477d26856de9b01b6ad36a60a44d50495ca"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/imagej_measurements.tsv": {
+    "before": "2a8b3b95269e17a958c6ad45077b5118ca8e22011ec7d5f473da5d7ef756333d",
+    "after": "123ea370efefdc4f7e78b2f6e6f6600647865a56f33d48a51d1c05ed02d503cd"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/imagej_runtime.txt": {
+    "before": "d90fefad7d4c17f69cba5fa6f41677969e74adcdc01e09a9bfe4e3d03a77bd75",
+    "after": "251976c72e6b0a423109c6123394b542b2c30d1fb39c1c284fcb48a16ec9fc59"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/methods.md": {
+    "before": "986904bc52d935a0940918d18046c3a5a997ab80b1491ca8c6aa3b360c3c48d8",
+    "after": "ad1c34235ea43a3592815875e4a72d80448fa95d1f19c0dbd490236fb0166edc"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/validation.json": {
+    "before": "9bf56e991f14037216bbd05d792a7675145d92f8aab6fe86562fe948f89fdb0c",
+    "after": "6afa0e742fd3a484575f747f1c863f96e9a125a1e326097fe102fdfe18df39a9"
+  },
+  "flatmap_measurements/Krubitzer_1995/documentation/vertex_validation.json": {
+    "before": "481ed74b3f2eb964f1abee47b7b8f9432df88cc93261df24cd4342babbbad740",
+    "after": "4b92333606a54822333263615b8e114ad55e6eebd3fec5837c107b5f21e4266e"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/box03B_marmoset/Masks.tif.zip": {
+    "before": null,
+    "after": "1375248737ce9800cd578ba3262018ee6164bb0d76a2a4ca1d27dad2122f0934"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/box03B_marmoset/RoiSet.zip": {
+    "before": null,
+    "after": "cce17ff58401a2ed66a43954af44d1891a67161791ec42db38bc3cc27ecc1114"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/box03B_marmoset/rois.json": {
+    "before": null,
+    "after": "202f21209914f31e4074c75554ffa1ce51e80dab61f3fa4c866c8d4653d85d45"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/box03B_marmoset/source.tif": {
+    "before": null,
+    "after": "7f6ee2e2354518240ff83dfad3e77ead4fa224df01ad225c75166bf1a56afeb4"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/box03B_marmoset/source_preview.png": {
+    "before": null,
+    "after": "ab97e70a1cc9c93aa3879ba26f2b5ab4ad628a8645740abc91fdf54c8e3ab3d1"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/box03B_marmoset/tracing.png": {
+    "before": null,
+    "after": "798d9ae7ff870e9389bb66be815da2c57317dec20ab6b7230c3c1beec94b8f0b"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_echidna/Masks.tif.zip": {
+    "before": null,
+    "after": "493678dddb9418477746fb5cfedfc1c0d3132e21c5fcf9e61b021d87da723b53"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_echidna/RoiSet.zip": {
+    "before": null,
+    "after": "450229ac0768679d1f0b5ddfe7abcab37ead779a23deec4dfcaff5c10546d5dc"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_echidna/rois.json": {
+    "before": null,
+    "after": "a437dab6658cdcc2bb4be861eae3445bcce08600d36ac79cb2deef3b9c1f81ef"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_echidna/source.tif": {
+    "before": null,
+    "after": "c7419639710a86cc802c5a9719f711ccfe765115ceeccdc4f1bb6ba338bffb5c"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_echidna/source_preview.png": {
+    "before": null,
+    "after": "768ba1b5677eb601319d04be4336554a48a25e2834002f79ff40f5ad6a3cdb62"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_echidna/tracing.png": {
+    "before": null,
+    "after": "418c143ef9a3581eaf7604576e310aab8351d189d01fb808a66532c24950a753"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_squirrel/Masks.tif.zip": {
+    "before": "21bfac1167d43b9ed7439f2256bcad076b5d6a6837eab5185f809fbc74fea9eb",
+    "after": "dc0fbd9f22bf9c45794c105e0604dda890a0cf008f35b4b9f5de3bcd04927db9"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_squirrel/RoiSet.zip": {
+    "before": "8aa13607a8e90f681805aee278c562064298e74c78cea1fad97196f217d1f7ac",
+    "after": "bdb2015116f16f514a963a6d5bd4bf70560524bf44b7a1c934538d2ea324e98f"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_squirrel/rois.json": {
+    "before": "4b1b90776cdc2e1b9b99fdfad8d323e710847774bd22ee88f21bb57cb947a46e",
+    "after": "e0bc383319b0d2340b4b63149512b4537e42b3087166e8c052804636d967c92f"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_squirrel/source.tif": {
+    "before": "73cca797591d1b3daad3380b4a6be87eefe672a1b245a345a85242ce5e3a6067",
+    "after": "6a6ea4beef94da99a9c0048615f4472dc40b1587678cc7ac66c1e49cd255defa"
+  },
+  "flatmap_measurements/Krubitzer_1995/figures/fig01_squirrel/tracing.png": {
+    "before": "7eecbce5a7c7715f45e7c3034b3f8808d24ac7661f621c20e33dfcc37e784fb4",
+    "after": "3e1e4d9d202caf8a89440e6bb1b8acef0a0c020f5d7ec36abc556043977a303e"
+  },
+  "flatmap_measurements/Krubitzer_1995/review/gallery.html": {
+    "before": "75e7f46a5b3fc920ecd4109ec5f91791492f0bda04020389dbd9d17d76c0a2fb",
+    "after": "edc597ab83da582be0bfe566f78261b77a99e68d5443e8b5c3a29d9f65476b64"
+  },
+  "flatmap_measurements/Krubitzer_1995/review/precision/box03B_marmoset.png": {
+    "before": null,
+    "after": "ab97e70a1cc9c93aa3879ba26f2b5ab4ad628a8645740abc91fdf54c8e3ab3d1"
+  },
+  "flatmap_measurements/Krubitzer_1995/review/precision/fig01_echidna.png": {
+    "before": null,
+    "after": "768ba1b5677eb601319d04be4336554a48a25e2834002f79ff40f5ad6a3cdb62"
+  },
+  "flatmap_measurements/Krubitzer_1995/review/precision_review.html": {
+    "before": "986610f6104d7828b8c2c391072eaa675b2f1e0a82dbeac9655e905e1cf1b697",
+    "after": "3c41bf49f2310ca3f0efeae0ad94b4eed275f06eecc0f61ed8c5c694c07542b9"
+  },
+  "flatmap_measurements/Krubitzer_1995/review/source_pages/page07.png": {
+    "before": null,
+    "after": "62a8fe38e44c8afa3a429dc5ddb2289d6b3e252601b88de291fb6540a2c6bc60"
+  },
+  "flatmap_measurements/Krubitzer_1995/scripts/rebuild_all.py": {
+    "before": "1e10dd4bc477cc77d8602667affd6e91a9f5413976e7a7146e118524c1f77a60",
+    "after": "2cb9ec8f6272468842a5c8e6093db69ee5e47b43b5ec2152a8adf61194934120"
+  },
+  "flatmap_measurements/Krubitzer_2009/documentation/checksums.json": {
+    "before": "7eba15aa5fa649963fdd06a720340b4e30744cc80bdb2eb749603cfe76dc83a4",
+    "after": "579e6db007d2495f082a2b822595d6c9ec869b2e28686069ebb47f46662c1ca0"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/README.md": {
+    "before": "b55977f9f5c4d86591425399cd0b00b000dc29a6158ef4aceb3c62bcbfdf42cc",
+    "after": "4143f984df899816ca2c8a847eee334760639be4777002fbb5149642c031a477"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/data/field_area_summary.csv": {
+    "before": "5ac402764a7e01eb320b5724f0694dbc784dcee9a67f566a773d5f8d1cf5007b",
+    "after": "535b4817c062aac2fd7e1c613c101bc8cf05a5b45e6d598f685a1d3ebb321ec4"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/data/measurements.csv": {
+    "before": "935ed4b8cd4d216c56de54b27fbc4c2c65cc9426603e0328e0b7726e009a9526",
+    "after": "703009b044a107f53c5a989ec98d8f14076ed4b736f6729fd3fabd1b235f3609"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/data/species_summary_percent.csv": {
+    "before": "69e6d96811916ea64a28d5b2722d88d5e12076177809811f3d8e23d3d6230f6b",
+    "after": "299485e88c895e66791ac171ae4a100b90746d99d89db7499dc7f5b1262a0156"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/data/summary_case_selection.csv": {
+    "before": "dd3fe5cdbe9448ec0490e8b60ae3573bbaa62becafebb25069f5fd26acd23bf4",
+    "after": "a991b44c885a4a60194e913e53420887d4a4696c8398d73a1cd9a7e0b993c5b5"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/data/view_index.csv": {
+    "before": "78d4c4acac2697e50196565de8e76eabee9caf0d84b7f8afb1927152ee12c087",
+    "after": "e1fc8a031e4203635d8b693cfe438965e8d11238d80c66da5760b90660757ecb"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/documentation/checksums.json": {
+    "before": "2e75bc403a0bf4087011aedb9cfea4cdf9d1b73b1de810eeafb25972dd6f6a92",
+    "after": "17394ece08363c20e99b1cf2f342ee3ae9baa7775bd11d6be0e08b33cb4c6186"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/documentation/contour_precision.csv": {
+    "before": "b6f92c03da6497e8e1a3fa048cc2eadd9da5fc7484f9460ac32db7445b7bc883",
+    "after": "bc0a8bf08f93a7ad741fe31cbbcd55949f0739569368e49dca080038082a7480"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/documentation/imagej_measurements.tsv": {
+    "before": "45c01fb6fc6da76690c47517fedc78a20c205473a26b3d4752250245813aff3d",
+    "after": "fbc01afac7a7f31fa6523bea206471e28bb2747dc3c9bdf67cc194a5f81cbbde"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/documentation/methods.md": {
+    "before": "3425c1aa4955c359366ed8a741583d061e0b0d63ac619ee69c0b2ffee0d8c0f1",
+    "after": "e62659dfed20a9d86ed2db331a29ee0d726e6dcc0de88b8a0db024fc11658405"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/documentation/precision_area_changes.csv": {
+    "before": "2699e911598b2d5cc749e1493eaef739c1806debb9ec16a87cdb43cb4494ecca",
+    "after": "9c46d5ecb99a24806fb0d62b95df090331c5d3f7434fb2061ec0f745ad7874a1"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/figures/fig16/Masks.tif.zip": {
+    "before": "77e4862a740fc2a7b0a819ffc94f038043279c7736c014da6ff1a375fa119aaf",
+    "after": "e90c71f27e22321c7539d21db4b2274b72edbdfa0f0d207cc0b3eeeb65785c7a"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/figures/fig16/RoiSet.zip": {
+    "before": "01dadbf9b1e8036a841aaa80bdb6f16745847f786005ae79655fc3af44c8daae",
+    "after": "a0408592785931213bdec2b44d4ae0d6441700593991c94d9e47aeb0022a68b5"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/figures/fig16/rois.json": {
+    "before": "47f692d1e68c07e524e0142d33421541e679089cc66beadf76d2289e72993cbd",
+    "after": "90f137a57cdd50b0518c70fd156996c1c6eb2036f884e82404f1229244b69592"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/figures/fig16/source.tif": {
+    "before": "8525f1d320cb4707446deed80280a5fe7b89a744aacb03ed54960e15e9710796",
+    "after": "636933ff4e60d2ebab9e6487ce59d55ecaeb107a1b704a03f0ca16318685d644"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/figures/fig16/tracing.png": {
+    "before": "233cc628a08dfc10ca9415fccab05610484126be5c753daf5e5838583a31c147",
+    "after": "057b77d737ee6da20b27240277ab3367a28385a2493cce57daffff51deecf19c"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/review/gallery.html": {
+    "before": "88fc91937a6415a3ab1b19097fe82f2e5561efa0882ef405df50ca6ff6c6968b",
+    "after": "379ccaf9f95e62c4d3224d0936791113fbbb706ef65308736e08e11ea9588cf4"
+  },
+  "flatmap_measurements/Krubitzer_Kaas_1993/review/precision_audit.html": {
+    "before": "f9b555ad3095e71b832e85695dfa1454f9d0b5722d7289d6ec9c4cfc72426d6c",
+    "after": "87ea883b3ce82558ef7f96269c2f21974bc89d03dc1e069fd89929ab1bef2e41"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/README.md": {
+    "before": "1778e1ce520d06469746c289ccdcf681a73fd9c0abb384bd1468390f6e01eb19",
+    "after": "9519dbb68b87876a0f717bd637c49194f7abfc75a90b99f929ef85c160c14740"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/data/measurements.csv": {
+    "before": "0f767c0b74920f524e4b2cfc80d6d957a2de209ce33a7edf0ce57d2d7159b60c",
+    "after": "c8d69418343654f908a0d57897b85a07bc9364398c8a1ffcfe24392d311d8c79"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/documentation/checksums.json": {
+    "before": "ed5fae3b93d2441da4c316e38de23998959ff3ff95750be69af78827b227e438",
+    "after": "1185af1273700715f107a5cdda1ed701f8e58289a22fb5ffeb925a5bed1f16fb"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/documentation/contour_precision.csv": {
+    "before": "74eba2c1f8c0f7e6434923f1266d8cfea1a4d67a37334fbdd36addc4d8038faa",
+    "after": "2e6dbe5fadcaede57094e9b827f2c59480c817adff080e9bcc298fab0eb3ba80"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/documentation/imagej_measurements.tsv": {
+    "before": "3788326ce09e5a1104249b55d73c99fe2d62e1f8b83fe75352f4455ae4901879",
+    "after": "ceaf647ac86b09f9d9a0a34fd9a50f596e3c388dd01b85059154ed3b3f7177ce"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/documentation/methods.md": {
+    "before": "09d6d8383c321c9658fad84eee79bd7353658f8c83f1b2041943f10b25cdea79",
+    "after": "9af8d7f9868be6f4ca8ba9143a9003977f63b50de7f65f3f21d08f2b276cfd75"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/documentation/validation.json": {
+    "before": "5ce3809aa577993a3fa70519ac9f9d58ed56cabd1e3e2e8a8a394ec8a9a7b9bf",
+    "after": "eab650c5f6ef3842f0a0f07b0b446f147684cbf92ddb7d3d55a6e2d9c318efb6"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/figures/fig04_local/Masks.tif.zip": {
+    "before": "a68ff7e13bb8c3fbc9c5ca9d16d4934bd5383d5356328e83c3491d3c3f3783df",
+    "after": "7f0713d8780650f762701371f7121766b38d11956873670198e0f39e11fa70cb"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/figures/fig04_local/RoiSet.zip": {
+    "before": "389170f6a13f50c6062608d04ea3e6e88d6011cb54aa373fad63a176d95d100e",
+    "after": "ab301c11d7edcec9effdde8e75f48dc7a584ca24c4b7871f3932b276489a76a7"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/figures/fig04_local/rois.json": {
+    "before": "1f7f9744a6d6e573f5fcb5f31df49c6f8b2576cdd6521618340b3687fa398742",
+    "after": "02c34e37aec987cb5963352f77fb7c529b0e8758f15a59d8e60907c34ab3f50c"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/figures/fig04_local/source.tif": {
+    "before": "66becafd594a79aa1346074a7c9c3e50980656c79231e4aac87cbe7aeeae2fe2",
+    "after": "814ecdf4bdf1ea45cd1b7caa9ea6e39e9dbaa94a72ee8848a9f9a8a658f689be"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/figures/fig04_local/tracing.png": {
+    "before": "65bbb2601a256f1946947b19f935d42c61a20864662e2da88f91a6c5bd76d1cb",
+    "after": "61367ebb80460fdfe64ec08c6d5007441ad2416aee13885c88242c5b3222c31d"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/review/gallery.html": {
+    "before": "d07a5274cf812502285cc6e5333cbfe341819d6e51e0d4275f2f483333c31b18",
+    "after": "ed908a2fa4736c1d68fda7ea38cb88f457e1b5bd30fb13b6f7f8c0787bf3ee47"
+  },
+  "flatmap_measurements/Krubitzer_etal_1993/review/precision_review.html": {
+    "before": "eb9fb5f106e37b7f586dd47d3e0a0c22a2153a7c8aa3fbd786ed31e575ed11a5",
+    "after": "5684f85b48abe939e6334887f1fafd4c3c1ade653a9a8ae0638aaabb49734198"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/README.md": {
+    "before": "821b127c8d19abe75b4373ccfc1c8cd90e4a185b874dbd59134a9ec734600920",
+    "after": "2d033de8a1f03577a11581d446a187c0d6a484150713dbd70ea74904fdf8e3e6"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/data/measurements.csv": {
+    "before": "bd6dad80bc42c9f0fd840e3b7531e40759ba2f7c4d523e07d8967cc835c0eff7",
+    "after": "e0e9dc0e01d6418fa94abf0ced86dbdab95b521c96c1a88e4e340b067755fe51"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/documentation/checksums.json": {
+    "before": "454d2c75c45dea1c25161229eca52cbd8c9eb0b9cb0595bebec770921999be4e",
+    "after": "0ad958fb45c7a8e4211580a3ebd6ba0932a151fe0e99e0c010c46449f3380cbc"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/documentation/contour_precision.csv": {
+    "before": "efcc557d955140c7f57a80e40abdeadf94476536ed9ee9a333fdf176ebce7012",
+    "after": "00de4a48a94d6aee0d3a412f6b7cf9cc33970295a1be2be14a875e2d9d117a4b"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/documentation/imagej_measurements.tsv": {
+    "before": "75f5b49d20f7dc040220f8d8cb71f7277cf31f445634fa488b4a05fd9b6fa17b",
+    "after": "0037f9830e3d7e433b64002ce3a7281b60208635da5cb9ae64f0eab2f6e1d7cf"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/documentation/methods.md": {
+    "before": "2da01daec9958ba9f2f727fcc1ad1eff37df1d4f5fcbf4afc4221bea0073fe1d",
+    "after": "8606c476bf6a8787d01c0ed5fd93fb33ab5ed96ef795c816983ceee9f5853981"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/figures/fig07_local/Masks.tif.zip": {
+    "before": "2d190a1dacbbc8e4e2a6f741081c1af785c00b910eed1ee76440925ccd39932a",
+    "after": "f5eb5e5a5f4282d9535e815b2c7034e48bd3859c636451ff501359778b49a5f1"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/figures/fig07_local/RoiSet.zip": {
+    "before": "46adf43ff6ddd4bdb29d02ad964fd36fa1a520fa23caca6ed31a71d30b7a9312",
+    "after": "6d6f7bede661c47c72d07acfebfc85f2be343a38ebf4e36db54dc97547ac4848"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/figures/fig07_local/rois.json": {
+    "before": "3cad6f75fce9181dab523e9489cf474dc29cad497613fca0cbac51940ece9541",
+    "after": "c0ca23a6c4af85efdcfcd6f759666df4c88595231c05a744fe33a1f8fe7b291b"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/figures/fig07_local/source.tif": {
+    "before": "aff7eacd7b114761715b702bc5a6b814b7ee36f8adf6aaf20553afa840275e8d",
+    "after": "a3460c1992dff8a1823ef1fac0b1ae9dcdfa9b9df20ff754564de115e310d5a2"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/figures/fig07_local/tracing.png": {
+    "before": "a293dee35f84c9ba58d539224135f20218b75f9497179cb8af3d2658d40d57c5",
+    "after": "cf35fcc4a2ace61667ff8a19941c28f60ed15a40b35781f31a1d9e6495d249f3"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/review/gallery.html": {
+    "before": "a3ea0d3ee71dd57a179e8204727cedf7842b8e6cb52041249f8207a43d88349b",
+    "after": "1a78380c9be48ce942a15d461cf10bfa6acf2b39497173594f48855fff6ada44"
+  },
+  "flatmap_measurements/Krubitzer_etal_1995/review/precision_review.html": {
+    "before": "efbc0b122bdd695cfb1e21e7d78e3bc3692c293c82b50a60ea8a1f9f241006c8",
+    "after": "e06b49ce1044d34d1d4f801884d8ce9baef713bfcc58aa907dc9cf64e4cd9619"
+  },
+  "flatmap_measurements/Luethke_etal_1988/README.md": {
+    "before": "e9d602c3293f863db31979e877f0a03c034605037ef32795485985aae98648a6",
+    "after": "6063dd964bb621477a4144d3aec7bfc1e5bde75ae88222a89acc4aec30a4d905"
+  },
+  "flatmap_measurements/Luethke_etal_1988/data/field_area_summary.csv": {
+    "before": "6c42325371e93e2a091d6c2ed24b0b1372f65fcf7875cce2dd28b5d3da66708e",
+    "after": "ce26805eec6281fcbd54720af0541f1c967c8ec9aaa1517590a448c00ebaf56e"
+  },
+  "flatmap_measurements/Luethke_etal_1988/data/measurements.csv": {
+    "before": "79b4951657fa865f03a7f4db7e71c71d7fdcf66f6e05f9b4ea1d5a163c8ba977",
+    "after": "9479d082a042c9ef02f58fbcc3545c4a88cfa3c4a6660ecd908165fceff4addb"
+  },
+  "flatmap_measurements/Luethke_etal_1988/data/summary_case_selection.csv": {
+    "before": "cc318d4a47e92cd5e17bcd0d0b4664f86dff17c8259c0e192cc9d9770053f3e1",
+    "after": "54fe5183c297a8c594ae5f726fb3ca960df06ccd3f6ff2599b9fd62b97d64538"
+  },
+  "flatmap_measurements/Luethke_etal_1988/data/view_index.csv": {
+    "before": "df357bd768269089859488fe83e3fedc7de3e30d017c65fc7b79b7bf0810e349",
+    "after": "3557a808dedd9fad3d3eca200cb460b90f751e201007d48b728f368261ab86bf"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/checksums.json": {
+    "before": "7bfc3999faeca2b4f4bdeb3c37cad11e935e904aedf72cd56ae8546376a1c763",
+    "after": "12f9ca255c90a226088aff815b3923d9b27a62013bb85a5ad095509093d860b2"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/contour_precision.csv": {
+    "before": "18f0ec4a30969557e4d7ddc206ba4cdef56fa065ce04090e49279ddcfbe2546b",
+    "after": "e091fc63ea636bd93f51f9a5c18f68246de4779c93859fe90a4da49a580e47c0"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/figure_inventory.csv": {
+    "before": "caa264c8813f150655a66ae96da2fd29587163decc342d8c626443756b8e9d8a",
+    "after": "cbc0d756fa9a2490793b809ac82a1db506cbbdf1f3882af6b948178e37aaf141"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/geometry_review.json": {
+    "before": "2b2f7917895bde7afdf2d63928af0bbc21ccd270872aa38ff87a5c435f92cf4d",
+    "after": "5f8cefa8da1d65c8ca7e0c2e89ba87724f634e617b8ddacd2c1d39521e7a14b0"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/imagej_measurements.tsv": {
+    "before": "86f8fdfd46347a7ffc71a7ed1720082786229714153259c2db312dc13a14241a",
+    "after": "c5f76fb06b63292453c7c681e9ae93b5263e37beaef4d3442ccc3663926bac1c"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/imagej_runtime.txt": {
+    "before": "9cff66836ee1c1e849f578d24702e4313f0c5c74a87b162ac994a3d73c10e97c",
+    "after": "143ee9b07bf5b8c559998101d2c65a2cb57f3673e791de9df7635839414c85d8"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/methods.md": {
+    "before": "142a8a04b0ca61958243223b53f099a793f6fbf42002954c646785a7b5ffd0ab",
+    "after": "f2e4b651e100880201179744fc94d655764b581064ec73c6eb85e7bab20a1347"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/validation.json": {
+    "before": "cfdaa51556377550f2a3c50b4d39c28d4a50f202284b58d39e956871d23801f7",
+    "after": "3eb1c54d7088980d663ceb9346eebf54fac9de1ca57cb5bc6767ad30731ebf20"
+  },
+  "flatmap_measurements/Luethke_etal_1988/documentation/vertex_validation.json": {
+    "before": "06dc296a8e3f2d87e418bd96d0b5d12da3a0b385fd7fd515f859d0b4f2a921c7",
+    "after": "7c2a50bb60479bae4aba132cfa4e852577062955a25ae70c6dec80cfbacb7e02"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig01main/Masks.tif.zip": {
+    "before": null,
+    "after": "bcb8faf96a37fe1d3e87eb184500369a9a8a963d0b91379f17e4e09f687c959b"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig01main/RoiSet.zip": {
+    "before": null,
+    "after": "64a3bc6a7a8f66945926ac1ea890760f6ec215bd809f4ccfb3a5f98ab42d244b"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig01main/rois.json": {
+    "before": null,
+    "after": "d5927c1410a9a261279b45dacde74e5a363c20f4efd0997e83e635b8e737a415"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig01main/source.tif": {
+    "before": null,
+    "after": "a704adb32441145dc8c0d1e8ed9a5e136b184a8ebe31cbf8f09ee5f2335a8d2d"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig01main/source_preview.png": {
+    "before": null,
+    "after": "fda232f0513e6550817cb16ddc25a72aae69b8671a083c8df9da65c59b03b360"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig01main/tracing.png": {
+    "before": null,
+    "after": "a2dd52603280b5a3c00ddb284dfc72e248cdee69c62288df93fbb206ddcb9dac"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig02main/Masks.tif.zip": {
+    "before": null,
+    "after": "e84d34eb55a442cf857415e32a48ee8465737cb84b27f0dcea4b39fdc6af5f10"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig02main/RoiSet.zip": {
+    "before": null,
+    "after": "4675a1d92243d8fd98adf2f6fab77938276b2242fc2a0e212b3d67c54a5469e6"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig02main/rois.json": {
+    "before": null,
+    "after": "81f3dbd4e50be603f7e8f9b78570e337258ada33546d8c9e4e0f14d014e20e21"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig02main/source.tif": {
+    "before": null,
+    "after": "d187b9ba20957d31cdf6f91f056983cc0d6834a9a7c98585b9cc965b4cc7d92d"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig02main/source_preview.png": {
+    "before": null,
+    "after": "6d6a7a40285084e10e5d09c5757a2fe63d668848a58a14ab40a750d1b1804ec1"
+  },
+  "flatmap_measurements/Luethke_etal_1988/figures/fig02main/tracing.png": {
+    "before": null,
+    "after": "674dbd94d1b471a439ac7ddd1b4690b08295d1355cbdc29c47fd797cb8cddf09"
+  },
+  "flatmap_measurements/Luethke_etal_1988/review/gallery.html": {
+    "before": "3c34fa86fdc16819dab813d54aa767b9501b94abc8beb4b234a96203291727d2",
+    "after": "9a64b421b12ad28f96899048d6897e34634107e9a70a343990490225772c7aff"
+  },
+  "flatmap_measurements/Luethke_etal_1988/review/precision/fig01main.png": {
+    "before": null,
+    "after": "fda232f0513e6550817cb16ddc25a72aae69b8671a083c8df9da65c59b03b360"
+  },
+  "flatmap_measurements/Luethke_etal_1988/review/precision/fig02main.png": {
+    "before": null,
+    "after": "6d6a7a40285084e10e5d09c5757a2fe63d668848a58a14ab40a750d1b1804ec1"
+  },
+  "flatmap_measurements/Luethke_etal_1988/review/precision_review.html": {
+    "before": "ba5142080b6fee1ccc1c61c0b5034a050b8d9c62893700940974041f2f6ee9db",
+    "after": "5996017dfbd5018e4aca1c9a3115d87b99dd87933abafdaeea8c7540c83ea9dc"
+  },
+  "flatmap_measurements/Luethke_etal_1989/README.md": {
+    "before": "b62858c34660ee57d6613c76b69eb3772ede80628c1defcbafa7de4e3dc0eb65",
+    "after": "027865b26ceb85d410c6a40eecd413ce3815276fbdef906856c0354357c77393"
+  },
+  "flatmap_measurements/Luethke_etal_1989/data/field_area_summary.csv": {
+    "before": "764b2b245f5c891c4fd4dac5a847606ca43b5baffca797c7e8b0b69c4d4a2ca2",
+    "after": "2c46063d6759a3b6adc87e98a49c696b1d7eb95255b71afa6a74be777137424b"
+  },
+  "flatmap_measurements/Luethke_etal_1989/data/measurements.csv": {
+    "before": "df6fba97b82662089102353ca3cab3052bf5cd065ffb6a83f0864229ed70963c",
+    "after": "95e5853fa18552639c49c2d3a0aced0e5d5a6bdcdfa346827ae8bdc41c02fa87"
+  },
+  "flatmap_measurements/Luethke_etal_1989/data/summary_case_selection.csv": {
+    "before": "fec51871d82ece0bd6cb90cdf623eb1e30c2ce568f0e9091d3f03f29f2342cf2",
+    "after": "16f4b7c7729eac4a208b00efc21fbd3abb6f4481e9a94eed3f0ecfa7e1bf815c"
+  },
+  "flatmap_measurements/Luethke_etal_1989/documentation/checksums.json": {
+    "before": "a7c836aadb68302db70a48f190d5667bb0946b9befc6a79d2424b3e68d99cf5f",
+    "after": "f61ab5abbb6f81162e6c8d59d16b0b3856af68c2882b3224ca9046ec40929283"
+  },
+  "flatmap_measurements/Luethke_etal_1989/documentation/contour_precision.csv": {
+    "before": "b8943353b4ba886cda73d6b10e92530039bf975ffc10707b01cf818dc897c919",
+    "after": "3e0c773524eebaf21b3b2e2db41291cff401ed271a2298bf0d6f7cd8422fbb58"
+  },
+  "flatmap_measurements/Luethke_etal_1989/documentation/geometry_review.json": {
+    "before": "525423f9fda9049da7e141af00316047a28aa4dceb7616d00c83c913ef67ab18",
+    "after": "3c9bfc5e8cc8ee98b3ebfe5cdf817789379e441087a8f9f1e5cca05eeac5fb7d"
+  },
+  "flatmap_measurements/Luethke_etal_1989/documentation/imagej_measurements.tsv": {
+    "before": "1cb1ccc2a4d3ee135d5765b9d1f3f023d02cea8853831952144408b5a0c172e2",
+    "after": "df78ad65e4838e0a7df0d70d6f7ad31d4d847273049c6d7271c374f1666fb731"
+  },
+  "flatmap_measurements/Luethke_etal_1989/documentation/methods.md": {
+    "before": "038926ca7f90145aa6dc3db23649072f83433b30b1bc93a4ff9e60409948d7d8",
+    "after": "398e5f11c5917afa230a65e9adf74e3bb50b29152e3131299ed05ead2af20c8a"
+  },
+  "flatmap_measurements/Luethke_etal_1989/documentation/validation.json": {
+    "before": "1d883d73bf084e3ded33008c74154dd8f6352f58289aef3f650c063bc2708bf9",
+    "after": "f9f78f3b6e0ea999e393fc93e2781ca469c294f4844215e6c89aca7604b99cbe"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig05_panel4/Masks.tif.zip": {
+    "before": "e733f38c66b14149fff2f04228df35713ad76273c2700eaae6205ddb9343ba6e",
+    "after": "125f4640f42e499020c4a47e513e99ea5e90d256f9ceba5aaac278aa9d54eb2e"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig05_panel4/RoiSet.zip": {
+    "before": "18fbc046e26705fbea8413f15c462f42e1713cd1dcdb2514b8cd0c3b690ac0aa",
+    "after": "c4f4b9ae528ed41f3c4bb70f68c07c740ace5a7aec40bd72d234196fffbbe5fd"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig05_panel4/rois.json": {
+    "before": "e8680a64e74f83865b53f3e2ca4c0a20e3b7e0a6183db14be05a51c5d6a5e216",
+    "after": "9c09a689f563cd766923ca9719b44bf03592d3f2da8211434f56410a90b638dc"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig05_panel4/source.tif": {
+    "before": "8b4c2d01f2a410ae7796de86e74fd0c7b4a393115ad550db64d49a5a97ee986a",
+    "after": "e2a021c055538c2176ada5dda18f721166cb071c3175297af96e17152aab19c7"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig05_panel4/tracing.png": {
+    "before": "b1ce8742f9c27ab0722d21a1efb0df586493b5fec1d3e3593be1c1714373578a",
+    "after": "2bfbc779c087558a06d40a0d2a870636c8cc06c1269a729bee2575083a8b6df4"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig06_panel4/Masks.tif.zip": {
+    "before": "e5baf504a831ec0a7a6375b25f6c267ff7dcaebf721f69f3d9790cdc334dd63f",
+    "after": "bd5628507d0c6afd1479ec26462ec160ca597b99dd057f967d1a0e775c476b9f"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig06_panel4/RoiSet.zip": {
+    "before": "1c1e6eb7b7f2890180372c86219aedb01ed239e0383553b2ffc672e54fe77668",
+    "after": "f059bb8062e3b70c48d2a0657015f618676892f9be95b3264716fccd509a5880"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig06_panel4/rois.json": {
+    "before": "1c6009fedd49cffeb26af679020e80be9a3d6c63ca32fc04beeac2c672757a0e",
+    "after": "15678e93b2677ea1f3616b3bf482c876db67b2e4478e04ed27d055303f15bc88"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig06_panel4/source.tif": {
+    "before": "ff29ed3e2b272982078cbb4f7a48e06730fea7f6ca9c2fd8a35d71bd0b5eae80",
+    "after": "7706e3a5cbdeff036fc0d8e17af698eebc9545234bcc5cc6030f25930fac3142"
+  },
+  "flatmap_measurements/Luethke_etal_1989/figures/fig06_panel4/tracing.png": {
+    "before": "4369ccc7abcf76ea527e8003789afd657432a80ee52554d96677a1988af01a27",
+    "after": "d9c4608b630adf979f8c61661e97bb4ae68ab2a117fc7fcc52dc6851e7bd2463"
+  },
+  "flatmap_measurements/Luethke_etal_1989/review/gallery.html": {
+    "before": "c9ffb07d09f5c7dce949d666302e8ce4bdc79d1eb71190f602b41cea0e7854d5",
+    "after": "d27804047adfac30d02cdad5aea7f558ff06d28204285568b0650fef0c0f2b6c"
+  },
+  "flatmap_measurements/Luethke_etal_1989/review/precision_review.html": {
+    "before": "a15e90f5b39dc77cdee4755d8d813873ad0cc587bda5b8d154113f24a2ec6eaa",
+    "after": "ef51d372de63f9f6b3f716fb2bad2f92e5aea818e317a3a333733289968b3fc7"
+  },
+  "flatmap_measurements/Lyon_etal_1998/README.md": {
+    "before": "f594bd1e1760fdaaaca974fe26c2d707bdadc932630bbfb68bdd19355a203642",
+    "after": "56d345e62a668e0757eb45e2c2ea5bc2e7c03d114164b3404c19979c18e5855c"
+  },
+  "flatmap_measurements/Lyon_etal_1998/data/field_area_summary.csv": {
+    "before": "ff9c4d12d0dfd273b312ac57fb3e16eab6dd93ff3b89fb374cfd23e853d04f58",
+    "after": "611dc04ef38e8084847d67bd933793c5ead0931eebcff117ba5cd60521fa08a1"
+  },
+  "flatmap_measurements/Lyon_etal_1998/data/measurements.csv": {
+    "before": "230c125b90177b2017127de463036338d2c25fcc6af8301b6244dfe6da490d81",
+    "after": "8c25ba098e99848f3f5ef792669bc2e840e51b84022c001358915bd74759e52b"
+  },
+  "flatmap_measurements/Lyon_etal_1998/data/summary_case_selection.csv": {
+    "before": "06b28940e4e558e29efd388fc31da8a75c199e01dfee6aca7bc21b876f3bdae6",
+    "after": "65bc215b02a8e961c1a5ca2bebb483d32031bb457952363a336c81d3b40bc80e"
+  },
+  "flatmap_measurements/Lyon_etal_1998/documentation/checksums.json": {
+    "before": "632c2ee64b24f8d0d425afb928d72711ad325e2b2f360483577d8183b0518d9c",
+    "after": "90eeab934fdeaebef9863c9f091f27da08b989f9fd37d5f6f59b88015c75076e"
+  },
+  "flatmap_measurements/Lyon_etal_1998/documentation/contour_precision.csv": {
+    "before": "c647ce8bbd745f9633d2f35af9a9e649e1fe9dcaa9b9a4d877ab7280595b17f1",
+    "after": "302148d17deabadfb9afc8375aeaa5a0f69373f78d5600dd6a215f832fd84439"
+  },
+  "flatmap_measurements/Lyon_etal_1998/documentation/geometry_review.json": {
+    "before": "da43d256a9159527fc66b2d796f0ff7f3be020fe5f31e8ae8508031d4672aabc",
+    "after": "0a6c573ecd2c142dbf90aa70828da2a53391d801a827168de7c6cf3509aedfa2"
+  },
+  "flatmap_measurements/Lyon_etal_1998/documentation/imagej_measurements.tsv": {
+    "before": "9620ee38c1878f7d0392591078374d2692aca35bc0297c2d05cdcd14b5ff450f",
+    "after": "d044af6575567db8ed3cc587ac88a35406f968ee2766adcf0138f28418f1f9b5"
+  },
+  "flatmap_measurements/Lyon_etal_1998/documentation/methods.md": {
+    "before": "ef151a296db9813e45dbead8b88b1221aedcf9db9967f27e89cb07cb4e16903a",
+    "after": "e96bae70b2ff188b36e11004bf09c5117b5e0dd8b5b40a2e8336b3a88cf2b907"
+  },
+  "flatmap_measurements/Lyon_etal_1998/documentation/validation.json": {
+    "before": "c7c3697c9b28e05db6d28a7bce6b2c3abfcbd2beb9e169c73e47a0d811774021",
+    "after": "c52ed74060c4c6d441d0a2b2efd7b4f7776e2fcf4908e5042c1c78cd4d7c9299"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig08_B/Masks.tif.zip": {
+    "before": "2daea64be64a2ba1bded590c87028ac608b3913457251939cd6eca63ae937918",
+    "after": "e77510270586228e91f8c5ba96638a53143e1d39b66fb1e7c1e20914bed68f62"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig08_B/RoiSet.zip": {
+    "before": "38d3c32963292594a85267a0251212678dd9873e9813f264d253202faf29a525",
+    "after": "93a8d9903dd0c6e5fc26034d9f0f3cbba46eafb59993c73b18abab8af0e3648f"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig08_B/rois.json": {
+    "before": "7a548d38f4bf85bfde7bd6fcd8a812c021e2aaa49cebc901373b683226984386",
+    "after": "767730630ee9bca14a352638bf1ed5b102d7e4498971438a3aa9797fe13c6b2b"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig08_B/source.tif": {
+    "before": "b41795985a73ba5883a55267a0a45a4ed2ecd02951c4603d9ecc236fdcfac656",
+    "after": "1d48f78b853d54defa94255c234108550ae615a7310a7f18e08fa3d0e5ac270a"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig08_B/tracing.png": {
+    "before": "08e4a61ea2d5c287cbf3b31a2c605e814181a1998c0cee5b2f0fa3b95aa6c4f1",
+    "after": "5e3ce05715900dd38b516aa255aac3e85635fcf7ed293e6fc259944d21606563"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig09_C/Masks.tif.zip": {
+    "before": "e38b38238ce091b498eb0c2d66c9200b14557d1f8e9809a4176365be30c580e1",
+    "after": "dd1dc605c75738e2505739dda40f9a26c3e058dd82cae556c419372a6e156294"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig09_C/RoiSet.zip": {
+    "before": "404169ba7517ba0fda5618901cd7eefc4a53ce8166fff0cc5319bfe4abd14012",
+    "after": "b04706e70fcee4d9cbfca228e1c780ee10322e0dcdb623ab18885bd3e16d10dd"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig09_C/rois.json": {
+    "before": "c25550ffb511c58aa2c4dd508e1eca927b9563f98c018214dd82ad7781d0de94",
+    "after": "7a7daf0f08cd575a6376f1bb73cf8c4a51b169a2259a349b53827415df3fb033"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig09_C/source.tif": {
+    "before": "71eb894a1f1bf7ad1f707e9c90ce8fbf63c53d99ca7cfac1d5df057d18531507",
+    "after": "71790d807a22037fe57ff72cff2778b26db7af203cd80e7a3968fdf1cd641b5f"
+  },
+  "flatmap_measurements/Lyon_etal_1998/figures/fig09_C/tracing.png": {
+    "before": "50d3e5c73b967055433f2765dac58d97f3f1a4d7092823d0e50a156eb050083d",
+    "after": "6b99f437aa52b949f63642e6e47a9d2f7858f5d7d72cab7d695103b6de00cab3"
+  },
+  "flatmap_measurements/Lyon_etal_1998/review/gallery.html": {
+    "before": "5a077fc0f670f30303196b766b280a38b7122296be94871409eff97c754a771c",
+    "after": "6f0f1acc0059de7745460c76a0c4d8c7893aa0e69c54073c6ceb1328e8163854"
+  },
+  "flatmap_measurements/Lyon_etal_1998/review/precision_review.html": {
+    "before": "4d2c28811fdd5987f233ec9917ef38cd60cc74db0bbc90c2edffa313c4b495bb",
+    "after": "e8be4177bebc5391511713f1f0459a088078c3841908ddd480edebc45672015d"
+  },
+  "flatmap_measurements/ReadMe.md": {
+    "before": "45d299ee5a3919f4ee5255f220f104a4d18dd4ccbaa98f7bc47d36e674547aee",
+    "after": "ee852074660982ab26f99ed98cbaed4766bd61f70348d6e228feaa0e6b0fc7f5"
+  },
+  "flatmap_measurements/Remple_etal_2006/README.md": {
+    "before": "45899d01798ca5f9a17da3e9fb694c37b1761de3b3a29e7dcb7ebc9ca5ca1617",
+    "after": "f119d2b72e4cd038e32a209f45b24de84c43d254b8371f5f308d381a6c4d5e19"
+  },
+  "flatmap_measurements/Remple_etal_2006/data/measurements.csv": {
+    "before": "20a50b9b62e219d8e1588df21e98b907d05883c84d4dd2c92a3c21e23daa0ff4",
+    "after": "f28028756abf2f7dfd4874d1881251dfcafffcc6e5b2ba32397c49e5498694b0"
+  },
+  "flatmap_measurements/Remple_etal_2006/documentation/checksums.json": {
+    "before": "9893fa7a95ac605665c55b152c4eb52a6da862880aad8a408e17a44992e84bbd",
+    "after": "3b08a86763047c4b027686cda04d779d1860811df8cbf1e83084793f854cf76a"
+  },
+  "flatmap_measurements/Remple_etal_2006/documentation/figure_inventory.csv": {
+    "before": "e691416988fa6a5e66617907306302a8b3378716c8ba0e020126584e09606d42",
+    "after": "06157501c63b370e10b415d33b5585da0fb1a88f3f5993fa4e8a9814b8a9fc4b"
+  },
+  "flatmap_measurements/Remple_etal_2006/documentation/imagej_measurements.tsv": {
+    "before": "795dc8e179b17e963348ba9c97232dd164eb0121dd443ac0b505741a88dc7294",
+    "after": "12888a3865b8dfb02d59f52f69a28699d0cc2c2e8f5464d596c15ba8666857ff"
+  },
+  "flatmap_measurements/Remple_etal_2006/documentation/validation.json": {
+    "before": "4c82fbfa1588865a19d74e6d6e258f3394e1a579e5fe319a579e362486e1f6a5",
+    "after": "86c79b6584081016f9f3eca4dc78fd642aa2e76f23dcf0d44198fbddb5a2cb1a"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07A_320_sensory/Masks.tif.zip": {
+    "before": "9822530aca693e5d11e296573dd55a36a81db652d78f704bad453dd27c273de6",
+    "after": "e6e819934c9e03834dd62b5c08cc6fbcf86c6dafbd0dd5f96ea125226161b6fb"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07A_320_sensory/RoiSet.zip": {
+    "before": "f42b977c59cbfa0dff20132f11da2d91aefda203e121f6ec0a377aed9d099276",
+    "after": "516a40eac1e32245b3f148d52b603b0d639f87f480312b6dd9e8e5d4cca5385a"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07A_320_sensory/rois.json": {
+    "before": "5bbada731d2fbf064014cb6c43a6b6b49a9b4d69829c024254fe6ea0cbb62b3c",
+    "after": "c7dc0f80ed6a54816efa54c96405d02056188a96a1ce114c4c4a19dfa0ca7bc7"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07A_320_sensory/source.tif": {
+    "before": "ca9300fad783701eaff5f2f3b3e11a7ac36153ed972c89760f2fa90982b4b4f7",
+    "after": "0d1774d6ae15a7ad79cbce7f116bcfb7a745441b8d55a48e987cc426465eda00"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07A_320_sensory/tracing.png": {
+    "before": "7552cc32daaba9d32b25dddc27ba8ca8a202d9c456b8d8ac2ce19d019c79dd77",
+    "after": "e685eb8964bdecc88cadab99360915301dec316093983568a125d88f19a32297"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07B_320_S1_subregions/Masks.tif.zip": {
+    "before": "028d0ff97e5fbc2a870df2fb7a467960de5786e1f3b7befd54c1ca633dc4528f",
+    "after": "91746b0d9502c80dac4417731037acfebb341457bca51c224cee91336d518e81"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07B_320_S1_subregions/RoiSet.zip": {
+    "before": "919d6f07f63345812b1128a8ea771ba4ea60abc0656effc87364115680d0b41c",
+    "after": "18b6856567eed15e4ac8553094e72baa31f479096f6219f3371ede9eb8c91726"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07B_320_S1_subregions/rois.json": {
+    "before": "523a8baad0befbceda5c477538a7e0a0facaf6534bcf1b0cb3fb7d814e0c4be8",
+    "after": "d7e89f12abea1260846b666f7e651c226c5af5569ca00d566047de2fe19d665b"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07B_320_S1_subregions/source.tif": {
+    "before": "81ce2354529d9c8d911462b5151baf4748f360fcf6fe79fc4b390bfd39c4bb97",
+    "after": "2d6bca30be24ea8663775c7c2dde87de503531d2c95cc70f4e27b2e62d630d1e"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig07B_320_S1_subregions/tracing.png": {
+    "before": "9dc2c36cea3c204cc0e57cead7d3edd30d8fd68ffb7943a7954cdcc870aebc28",
+    "after": "4739a0286ec96540a496c38bfd5fd6c40faa730759106e26b93b7de05a73c3c8"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08A_310R_S1/Masks.tif.zip": {
+    "before": "380e1c53c5cbac68730e77573754460c1e7f48d66ff803881d424024326979da",
+    "after": "79e51535722f54f7f8ddebefa88ef1ff98d540814da519f2e54a6daa12645160"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08A_310R_S1/RoiSet.zip": {
+    "before": "dbe1f497ddb104b75b3b0010baa3ec5381971f9882c2910402308a985f32ce67",
+    "after": "f4b1a51fead4d8e94ad67c10acec152c247be03fceb05a7aa7938f209f512c14"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08A_310R_S1/rois.json": {
+    "before": "bdb2a0782fa995d9b1fa30e4941bbe5ad419dcd0cb74dabf02f73fcaee521af5",
+    "after": "7cde0473b36a07682206b1f2766909f71d7be7eec534b320ea6a28e775fca23e"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08A_310R_S1/source.tif": {
+    "before": "31f36f25893a801b3fdb53d6dbc034d546330dfbf942f4d5575ab23f0aa4f9c7",
+    "after": "ee540e5353a02862addebe6b515abb053603b0a97329329020b91cb3abd1d7ee"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08A_310R_S1/tracing.png": {
+    "before": "5dd4e5168425d76c5f5fb430da681cf9fac28ccd67befcaa8985f4a8288bc9de",
+    "after": "bea4d37f01885548b3c72827a734f78ec34ffede91ade1f3be1658273db33641"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08C_320L_S1/Masks.tif.zip": {
+    "before": "acd9099ea6bd0b0c328716d877e12325b8b6d9e24c0300009ded56b3e850f3d2",
+    "after": "95edebd90d91509345093749b1693e00783d1f950e3d58cd22b96690a28ff398"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08C_320L_S1/RoiSet.zip": {
+    "before": "3b9978c1352b93be4d58c89eca06f2f532862c666e0b53879cbe20a84555da77",
+    "after": "a15f7c869987f5346f1d78f4060f492ee24bb65093f06f938f4a087aa700b294"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08C_320L_S1/rois.json": {
+    "before": "bc1eeb5e93b3a674dc224c6f680489515a0110ff423748e0cb1d80e07326cf1d",
+    "after": "e218b95babd7f8c670805e502e6284d36d597c78212a337889225138af73e76a"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08C_320L_S1/source.tif": {
+    "before": "51ac57f30a491e05e71feb84a0e218603f6855cfe62a04e00b3f3461720a8582",
+    "after": "21a36cf249ddf753eba8926b20fbe6df95b885a95d2914e04e222cc91afdf2c1"
+  },
+  "flatmap_measurements/Remple_etal_2006/figures/fig08C_320L_S1/tracing.png": {
+    "before": "16937e0325d4baf2d7ed5ff8eee4be6c8d56af97e1565d56c133921dbe89230a",
+    "after": "15475db39c079c061c561745f56a620de0721f790a026a586b4d5d1699b82a89"
+  },
+  "flatmap_measurements/Remple_etal_2006/review/gallery.html": {
+    "before": "2ad27b956a622da45726c2174a9822700f3a6e52994403ce2556dd5360c1b871",
+    "after": "85f6b48d82f49910bfbdb4a05feb00d34c2e9b2b707c4a5d809e39d26edf0f9b"
+  },
+  "flatmap_measurements/Rosa_etal_1993/README.md": {
+    "before": "d3e974ee358bb727b046f4574df6788b25f83f84443572a30f081b5c4bc33169",
+    "after": "729f7233b86225a701e90bc4766396030cf578defa825d4d569c73d330c0b830"
+  },
+  "flatmap_measurements/Rosa_etal_1993/data/field_area_summary.csv": {
+    "before": "14285852fdb6e181783445e746cd7798ac17a01cb28747856c3259724c1e8ba4",
+    "after": "60a49eb30eca8512944f2df8272b41a1165d9a743866a175a5fdae2ae3df9fee"
+  },
+  "flatmap_measurements/Rosa_etal_1993/data/measurements.csv": {
+    "before": "a19894e3b709c63dc0486ca23e0b0c653e55bbc6933eeda2a8302affe8db8d74",
+    "after": "9be732a6c58d7b9aff9ca26079b8ebd9034056faea24a51e49cc34d79c7cbe79"
+  },
+  "flatmap_measurements/Rosa_etal_1993/data/summary_case_selection.csv": {
+    "before": "7b68d3abe9e3911f6fa138e4c6572b3dd7b7e03fb2c68ab81aecf1efbfee8ec7",
+    "after": "4c4cddae8de4766b77ee3830ea2d82359e44e9c6171bc543acb2b857232c2d92"
+  },
+  "flatmap_measurements/Rosa_etal_1993/documentation/checksums.json": {
+    "before": "01d2a32a05930dd0df54cb54c188d7f3386bf0b32ac90073f975a17a89c9ddcb",
+    "after": "c14171895999bc608dcc7f5d275ad23649ae98ab0024fab21c6eb64f6a32f594"
+  },
+  "flatmap_measurements/Rosa_etal_1993/documentation/contour_precision.csv": {
+    "before": "f90d1cf7c412bf87b931fc046e9d080e91eaed80e93c2e4d815a237e3a61cb5c",
+    "after": "6641c23b354d51e7216cab3ff1ba7b137a467927fd4af53a17604eae7fe86a85"
+  },
+  "flatmap_measurements/Rosa_etal_1993/documentation/field_inventory.csv": {
+    "before": "3a3efe017f9dc729ddbdd6e9fa0051214200c016a040cfeeecd5bbffbcbcc3b5",
+    "after": "cc2aebc6c4371af85459299a982c1904a9cadbf36b3909b894e86712098193fd"
+  },
+  "flatmap_measurements/Rosa_etal_1993/documentation/geometry_review.json": {
+    "before": "ecb9e92a28838d3518eb4ee1ad8445ef5ba3368c6c4bb0aec384d0bcb481dff4",
+    "after": "bceb8939c69124b647af87c62fa6f632b0b0015398ad65ce7885f66b0b7943ee"
+  },
+  "flatmap_measurements/Rosa_etal_1993/documentation/imagej_measurements.tsv": {
+    "before": "36a9970ede184bfe8e8d04d68806464b96ec16386339a0696960b8c554768e9b",
+    "after": "29fc3d2726a24c293d584345ae880381f1dd34c4eea5d3c8e529f5619dc59e84"
+  },
+  "flatmap_measurements/Rosa_etal_1993/documentation/methods.md": {
+    "before": "fe59347f84d457f2860e7e810c75a6f8d34cbd3b80b2f0cf8e456e7173191589",
+    "after": "5bdc0a98ffd06c939194af125f9f16b4e9e42a6002182418919aff63f0ad4585"
+  },
+  "flatmap_measurements/Rosa_etal_1993/documentation/validation.json": {
+    "before": "ae85147b1009a52f8b0737e44703d5e2d548c8e172ee6067900cd09f762b7b5d",
+    "after": "04ce5001e4885149b3d8171e47ac88bbece04cb1aa62f43cd16cd4343b0663cc"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig03C_schematic/Masks.tif.zip": {
+    "before": "c2f3cc65d71702252de0bbd25b73266c55f7b94462648fe342a5fa8a1910f97b",
+    "after": "1d234c88960e49a5dc3e65722fd3996bd8f3678564b78abe3e464360aec5ea95"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig03C_schematic/RoiSet.zip": {
+    "before": "d4d9c22dc528581f3e4e107865caddc73dc5c9966cf70aea78d620986d692ae2",
+    "after": "add7e62f75d77e05a2a7e80c61bdd7d002ec0dc75e7751e1d8b2d0d4402281e2"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig03C_schematic/rois.json": {
+    "before": "8685620e394bec7161d261fa40af15e719cdd4b1ae9334c688734d2db3d6ba6c",
+    "after": "18b2d09e6b2bbda55969b0500248d4368f5f96a88b75bc1a0c74b7a70e1a953b"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig03C_schematic/source.tif": {
+    "before": "c48a9de42f07712c2747e9e5723cb68a0133dbd91212a98391aaf2f2be87bd2a",
+    "after": "a00ad49912e4b9eb417f3e08b400a8151cb4729f960db29d2da44db3f131e5ec"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig03C_schematic/tracing.png": {
+    "before": "a369720d824ea1bbac8a38457f9023defc2e8d5cb95c4a63b01fac6a26e8ea8b",
+    "after": "1cde5253db648c48704e986c14e9e30ca66c9db8dc80902de8ce949f8d204cb1"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig05A_case1/Masks.tif.zip": {
+    "before": "e8434548cf2386990ff64d83f36d035d36b6500628bd798d6583222723c44b25",
+    "after": "3534c5e5eec76c35abea4b6e6b5d279a375b7dc6c2626ef46a6b157c86606cd7"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig05A_case1/RoiSet.zip": {
+    "before": "347e89ddbd7fea7ed59372799feb0ba2de86941a0ffaaea5621f149e4dab54c5",
+    "after": "d363dcdee4cf064afbcdbd882168f73d9c9cd31557d2e9448898569c28b2cf56"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig05A_case1/rois.json": {
+    "before": "54729da842909b0ec505d512e3f1dd8d09b2d9a5f5e5986381f8ad83e90fda6d",
+    "after": "e56d3bbd059e334e7b8561822f1fc058334a589adcabd74dff837ba5d87beabe"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig05A_case1/source.tif": {
+    "before": "af490a861d15facdf5ee40aa2cd6a226d0d9229d97c30ca8bc7095b561808260",
+    "after": "024b86e67ea923c01af962af11f92678752e052891cb11626384b8bca3dfd07f"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig05A_case1/tracing.png": {
+    "before": "1655c2562ed85fc7e6865343883f326eb6cb76b3341dae7b3ea11c278c5e205e",
+    "after": "00c2c5508cc199f6607d85b027a8ab372c78186bb35cc690d9a5564a70d75e45"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig06A_case2/Masks.tif.zip": {
+    "before": "e71de9a64cf0ffa0d106811aebd4a893b342c4e1fb6fca22ab84646dc63b636a",
+    "after": "d127958c904439c8fa1893f87088ee29c00c346a8910824ed989df5319fbb56a"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig06A_case2/RoiSet.zip": {
+    "before": "7c6a4fbbde5fc3c4bed63c0aab70e85b244dbe93bd9341647377e2a2237c00fa",
+    "after": "9f729bc06ece689610d89f99fe3a0ebac3abd83d530ace722e01abb635306ba9"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig06A_case2/rois.json": {
+    "before": "17aec0bdf77a020266d54f1db01a2989c86988a2eea664ee098deac11691f49e",
+    "after": "bc4e7dc0108e6f50c2142e067873968580a833f5f6ed828167aba2df20c60ec2"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig06A_case2/source.tif": {
+    "before": "487f60215245343c76bad7c0cdae734f290de987339ef3817ec117b18c8bfc9e",
+    "after": "225224b16e317a71387db157abc07751f81d06b4d354ce28f4c6bdbbc15e54b0"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig06A_case2/tracing.png": {
+    "before": "ede55f634b16b86dd41387670f7e8db6d20147f1548dad51be63962a8a7f2ee8",
+    "after": "d8e6e2d8c33c83464a30905e80d798cb3b9a366e923dcb4eaf6485a9880c1985"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig07A_case3/Masks.tif.zip": {
+    "before": "1500a95b53e19dbce4e283b188c8fc2098121b5a8991d00fdac202c66186edc8",
+    "after": "723d441efb145e18b8d10dae9f6da440166f0f30ee53204e59c45f8cebbca64c"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig07A_case3/RoiSet.zip": {
+    "before": "b5dbaf43b6511e7d83b32c0742ba74a576a44a26966b30c7fb9546e088b77b3e",
+    "after": "a0dd2cd26f3fe84919941b630971b4124fe934cf32d96ea5079e177e98987252"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig07A_case3/rois.json": {
+    "before": "809b075a5ae38bb08b4628b5f1c8a3c4c92e515258444137aa7ab81a942ce91f",
+    "after": "f3e96437c54d7b7f4ef959d8cc11d0d16fee92374770ea27642d7b995f6d8721"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig07A_case3/source.tif": {
+    "before": "c9bfc17c131b5acabd8b8e30d91fe30df7cc77a8ef2339553db63a73c15a484f",
+    "after": "c0a4926b0e74da2bff81ba57e438c0b533eaee24d88edc83a8640ab52c490cae"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig07A_case3/tracing.png": {
+    "before": "78aa554ad9932e1a2415f83f7c0ed67512a9a4dab1c3ab085fd68ac46796a802",
+    "after": "331d46f1a69647b0b9be1862c6eaaed326d22537fdddbd05a52e25c9c2b637a0"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig08A_case4/Masks.tif.zip": {
+    "before": "5b38b295defbf78f9f9674a41cda2f74c6ae88cb796d4301f6f372e10730e9cf",
+    "after": "8849d814a2fa17ee25951fc95307aaa9aaa137ac5ae864bbecfe2f811711af8a"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig08A_case4/RoiSet.zip": {
+    "before": "b855db2a7309fc83f7845d08ee546fc5253027a8fc2fd972043e31c8bc43002f",
+    "after": "7b087e88421d420edc24e09722709ad1c67552c27a1c619451079c2d59e4baa6"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig08A_case4/rois.json": {
+    "before": "b8b86e3e54b21d5a01c36464540f99faf4e49cf159ff9f48b198f6494ebca9f3",
+    "after": "3957a3c092c47640b31d5f316215e79bc83b21cc69126b410d8558786125835d"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig08A_case4/source.tif": {
+    "before": "82f21aa6ebaa18d0e1db2aff3f6270849d3c38dc1994c2a9be651c80e9f647d0",
+    "after": "2d17cac54ffcfd2600d35ad8118d36501f7e3b412f6b6d4f00707bcdfb1f2a33"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig08A_case4/tracing.png": {
+    "before": "6a0689f3086be15bdda26fd2c4502fb1621858cff5dcb7e02f8cd547be38a0f8",
+    "after": "4fb6162df4374b928acf81a44cc227a402baa89425553889f30e5577eff69149"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig09A_case5/Masks.tif.zip": {
+    "before": "7de77fea323ad4b5948ebdd2958170bb7264668b4064159eec6b6e237ba543ed",
+    "after": "d225a021c742933bb40504767ad9e5b17d4ce9b76b07b00e657359b969a1fff5"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig09A_case5/RoiSet.zip": {
+    "before": "24fcccc3457a9c2082cb50e41565504fb30fc0cb20dcc1683238b72ccf065b64",
+    "after": "8c08d2062c4c414165e882d6d6432b1f7fd9a4bbd31a75bd9d310eb41842f70a"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig09A_case5/rois.json": {
+    "before": "c43cf3fcb1a0fb4d11ca6a264e785f20805fc01c18b4c9a3a7d2ca68e9402a15",
+    "after": "6e36bdd34f926c8acbe2de5d81688324f9455f557c362ad47f36250365a09565"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig09A_case5/source.tif": {
+    "before": "be396b4e835e488d07b9fea06e47f27fe80f39e06559323cda72bc3ab7305392",
+    "after": "fea28f1d18c9f3afb9dc04e4a03332db5134fbb7fe6ed684922c5e501ddc9b99"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig09A_case5/tracing.png": {
+    "before": "c164d5d1f29795b337d16d652a192dd3c0c24bf3c5148f9017339d73595a4660",
+    "after": "e34586919c95cc7940bf3e8c0e3a603064ad292ed007ec398c89759c3cd50a2f"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig10A_case6/Masks.tif.zip": {
+    "before": "3355db420e1750dc3f3d0c044755f79127613bde1ad2c6af984823c6ca1559ce",
+    "after": "702fcc6d6609e8ea13507a4d681354c779dd4ca9e6cfe1615dedad48d23c26cf"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig10A_case6/RoiSet.zip": {
+    "before": "af10b1e672281f16f2534ce3ee6d2c433c592d9a1782e603cbed75b31a2a5470",
+    "after": "258523afa1ad62430c657bad6f9bd3e431986f476333b1dd1cccc61fe6838cc9"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig10A_case6/rois.json": {
+    "before": "0d4406d311f29eff04ec8e322ccf061a5b4e3cddd9fc49b7a68a12a2e03cf756",
+    "after": "8cde9439bfa8e253487e56d12714290ccc97e6f93846aa7295abb4a91009f20a"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig10A_case6/source.tif": {
+    "before": "e376023a1113693d815987e8d412d64c194b19306b764fe79ec83a139e5b38bb",
+    "after": "3d820c0eb11f67d8afb351cd7adaf55d02a97882abdfed79df03ef5cd98e29a1"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig10A_case6/tracing.png": {
+    "before": "94a5f5252f8bb9f224c6d33d42e42ecb4c1f54fe194a1fff724bf00f5022abb9",
+    "after": "2254ada7e952c5627fdbf959701bbe4fc92c555e74f55838d7bdd7aac854fd40"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig11_schematic/Masks.tif.zip": {
+    "before": "addaa9e3ed31a002f2fcb030c2e8a78b5ada543bf646d0fa0f43ec8390847546",
+    "after": "39d52f632ca590e68056b2c1d87b4d9dcbb4adb3f21ad21af4da891a1c417aef"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig11_schematic/RoiSet.zip": {
+    "before": "c48c79bdcf7577f599b77d6775274b27ac414bfcdaecd9a54fe7f718736726f0",
+    "after": "a97f8b83760480b53a1ca1ad47e8f1d7c886e01ba3d43096e4134805399ab450"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig11_schematic/rois.json": {
+    "before": "a08e522d5b4ceb66b4bcb303eb48783bbb7158471987c60c3fa9a13e04984695",
+    "after": "32cf8403d676cb816e44ab3bb662e492e881ec4486014a9ebc6a5dcc36f9c3aa"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig11_schematic/source.tif": {
+    "before": "b6a98e0084370b17bfc76fe43b54150a07a4b6b1c9556fa1383cb52cd9c3977c",
+    "after": "690008c40310736f7abfe7942a1f47532fb52c7e1f55936a1e60f7c801ec393e"
+  },
+  "flatmap_measurements/Rosa_etal_1993/figures/fig11_schematic/tracing.png": {
+    "before": "a363cd0b6563fcee3a95562dd371914cd2ba4be3cb9887766a22b5b5586f9b45",
+    "after": "09051e9025b335dd17fba1e9faa7ce977e7595b316b7b00edcc3591131bdc08e"
+  },
+  "flatmap_measurements/Rosa_etal_1993/review/gallery.html": {
+    "before": "7a52af30eceeaf24b3c179ce6193e19d843d24eed5ac52c233c28fdfdea03fdd",
+    "after": "ec2d10c4c2cc27082a603883369267b29a69baa51eed1576c6f80af25da70a9d"
+  },
+  "flatmap_measurements/Rosa_etal_1993/review/precision_review.html": {
+    "before": "f6097c6349b362e578aa2137780ef18d03776a55009648b236b74a0ead4f1be5",
+    "after": "64058f7f27ee3e690465dced8d3eda801341e826ce7a0d0b956bca35f69263e0"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/data/measurements.csv": {
+    "before": "b6d3d167831ce84319b1d3a92b13eb42e68fdfa0c43a296b6f10deff4361b3c2",
+    "after": "38b2be4517144eb0f1a43579963c5398cf30588824185022bb6e8d0406d2095e"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/documentation/checksums.json": {
+    "before": "5b4d00d86e7fc20e7cd0613b8065013398f2dd668a4c8281747bae9c149bb3e8",
+    "after": "b6227e91bbb268c926d3a55a79781626295b5df54ef80dddd68afa59d63e5308"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/documentation/contour_precision.csv": {
+    "before": "35501ead2bbf5bc9d8260cd2546679ea545a38faf0122999763ef3f71f8d11b9",
+    "after": "4e5d3e84c984b6bcede8183d2a8cdc1c4721ef9f78d404ea17bdaea5dc810a07"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/documentation/imagej_measurements.tsv": {
+    "before": "414786ff3471302d3acf1cff1ed946db8ab0da6c468edcc882788920a6518ef3",
+    "after": "954e5df9aff112c763343cdc91f9baa50cdcd4e5bd251843a957f23f59e104f9"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/documentation/methods.md": {
+    "before": "35e5829f64048554833db848d65f4dcc7b00505945cee24de17e90f1b2b364e6",
+    "after": "6de454584d4e398d167779cfb6e02a618feddfee5f65730861a02d816fae7d2d"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/documentation/validation.json": {
+    "before": "373953512ecd967c99a05c121bc392938d1d7c134f9672570db9d671d108782c",
+    "after": "f998d177cd6d26cc7c1569037c2e78c69bf4f4e96e169f01b9c2e49280ff14f0"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig04/Masks.tif.zip": {
+    "before": "942c76109cf9b664baa7a5a0ec887aedb89c220833c370a6807953c00b8bf320",
+    "after": "79bc7ea8f890945a2be64d250a76758656e7a90dcd20a1ebdc11e3cee9539c11"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig04/RoiSet.zip": {
+    "before": "058031519cd4a2c937bbf6259b902469382b446f74d3232f3b2910b94aca8efd",
+    "after": "931e788cef05e4db98e36984c6bdb95610d26d0ffa4094869ffee43bbf568dcd"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig04/rois.json": {
+    "before": "932b0d56032bc58dc39fd9b346f0c2fd45f4403d8390404539aa4b178f20c7e9",
+    "after": "11cdae550b385d9efb4ba80aa006fd5447fed7ec67c631c07de6127cff08b50c"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig04/source.tif": {
+    "before": "040e7e73cf6f76bbce19136f7bf323839742c5af94b7878e3c34bf5920c03a16",
+    "after": "1f0cbbbbf852d3bb6458598e83facdc7156ca14d9c5b7a2d9bfa7d363035160c"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig04/tracing.png": {
+    "before": "8c553fd3a7c4d72cf25c06b36f434ac99eb62af6267fe19cfcb1ebc5534ec97e",
+    "after": "0b8f9636ca9fc1cb7eaad97604dd4bf1837265653cdf397868fa4148a5e89494"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig06/Masks.tif.zip": {
+    "before": "4d9524b1c98ded2b32023236d605950f42b88b31906d3b8a249d5c9b9edd2c92",
+    "after": "dceefa0b9f8df56e9c665c6ecda51f817c5761519ce0aa29f16e4b76d6951f94"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig06/RoiSet.zip": {
+    "before": "f6dc2ed04589d8900bc16062b601c023df165b77d4922ad5bbe54d29e3daa671",
+    "after": "2285ae1aed58992641ed12a179147c0d1bf45550095a17850c46d2ddd0aa5d7b"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig06/rois.json": {
+    "before": "986505a7dea7f42d02a3ea16f79a2408a8e7a45e8b1fa60c44065e6175c19702",
+    "after": "12eb14f0135f15b12656e12f6750b616bc384cbac67584f9d1e03507f99fd1bf"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig06/source.tif": {
+    "before": "c96af887fe3995187769553db726fd28e916e669434a061e92717f3e767974e8",
+    "after": "93805e796a2b59a26a73a4f4611a2019e7bed4b629ca50e6f8cd860336fdc9b6"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig06/tracing.png": {
+    "before": "06fea900bbee124e8d7769bcaa8722b6df120287998375bb4b278b4402700e84",
+    "after": "c6ca3a7450fa374954c7aebc597ec4779751f2c8a2b2308fda8febb9f7961b88"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig11/Masks.tif.zip": {
+    "before": "dd90fbda258fc0d2fc313dc2b4e6ed45228d8d6558a709505437337c49333d81",
+    "after": "2aeda84924e6a30f04d4fa2c30c607620408b6d5bfeb8e9bbf6a2b1ddb671639"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig11/RoiSet.zip": {
+    "before": "5a8beba0d8c3fabc4b0d52e37f090fd940ace663f703bc104a610715c3ec5b3c",
+    "after": "f61373d342e322294ad526341d2332dbccf3410c4979b85698b4d1865fa966d1"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig11/rois.json": {
+    "before": "70a639be2d0c44870e7d514462f025cb1beb2d36a09f5380e576cf14499994e1",
+    "after": "ae1d12eabb7a17cd98463bc03491de4d8fa3ee877822808938ae9d31022bfc77"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig11/source.tif": {
+    "before": "18999ff3d6e56d4ba9414025eaf510734519e53c85b07045a0defe94232145e6",
+    "after": "7ed5b100e5984f2815718617594cc58500470e4af9a26e0f4755371e44579e6f"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/figures/fig11/tracing.png": {
+    "before": "ba53492b059681b0b2045266ea8e393f5120d2631ae71af250a7833b8be3f1a7",
+    "after": "fc9548465915a2ad4c70ce533c4fbfe96a9880518cbbed3d4ad950391184dfff"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/review/gallery.html": {
+    "before": "1706e27acfede3ade8b639d3c1c03d7418dc670970ec6e8f6930b86fe69822d4",
+    "after": "f81afac2202c24e5564e201c3cd2ce87c741b5c517d285cf3fdfc42f0bbc5124"
+  },
+  "flatmap_measurements/Slutsky_etal_2000/review/precision_review.html": {
+    "before": "7361e349af5230538f448a8ff2835e46fa5fcb53c67492a113c2118309b54c7b",
+    "after": "e59d546db3dcd67a486d097987ac7fc53116986b452f9034f61ba385f49c4975"
+  },
+  "flatmap_measurements/review_2026-12-19/README.md": {
+    "before": null,
+    "after": "d4919fb566825e84d8f6c6eb5126f3ac50c48eb88ed2430db78915c16a1edf5c"
+  },
+  "flatmap_measurements/review_2026-12-19/area_changes.csv": {
+    "before": null,
+    "after": "c7c0e78bc8468107647b2344650b6a6721e1d438231868387afebe08e9a980db"
+  },
+  "flatmap_measurements/review_2026-12-19/figure_inventory.csv": {
+    "before": null,
+    "after": "d3acf38b876b582415a68f5e85b8dad832fc0f95b3e09c5471d85546d1d9db69"
+  },
+  "flatmap_measurements/review_2026-12-19/imagej_readback.csv": {
+    "before": null,
+    "after": "865c1736d1046e51ee53ff738ef28465eb9720474fd1622aabb3d9412859644c"
+  },
+  "flatmap_measurements/review_2026-12-19/index.html": {
+    "before": null,
+    "after": "86c324ba5c615a724c4cf5567507c64cff5dca129ae80eb5336d0767a89598cd"
+  },
+  "flatmap_measurements/review_2026-12-19/jobs.tsv": {
+    "before": null,
+    "after": "53e036a316e92810a9e486c3121a6ff579287ee5729a013d4bd5961ffd6a49b5"
+  },
+  "flatmap_measurements/review_2026-12-19/line_screen.csv": {
+    "before": null,
+    "after": "ad45b71458a447d5201b22fec09b70e92781a7c4229cd4e2aa721726d5f9ffaf"
+  },
+  "flatmap_measurements/review_2026-12-19/line_screen_before.csv": {
+    "before": null,
+    "after": "304bf4f2392a65abab4b71def01745ea1095fbc756c4459acc0221cbf602ce1f"
+  },
+  "flatmap_measurements/review_2026-12-19/long_gaps.csv": {
+    "before": null,
+    "after": "8228835d5c3d9629963792002145b6c714a0fb7eaab31fab9e650f73d521e8a9"
+  },
+  "flatmap_measurements/review_2026-12-19/long_gaps.jpg": {
+    "before": null,
+    "after": "e4055049992cc84dcf0f67139d791766c4aea57a7ecee35d79c67123032a667f"
+  },
+  "flatmap_measurements/review_2026-12-19/number_check.csv": {
+    "before": null,
+    "after": "3a9a20d0771dfb6efeaa067d9d11e5be804b4f885ee1bace511f3711f6ed2216"
+  },
+  "flatmap_measurements/review_2026-12-19/overlap.csv": {
+    "before": null,
+    "after": "b8b85db81b66a21488a571402866ca3cb3aa60d3bb7cc495c0942df69497866b"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/README.md": {
+    "before": null,
+    "after": "a3c40a0410456738c46203980fe4966e50a0569f2619257658d78368a23017cd"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p0.jpg": {
+    "before": null,
+    "after": "ca99b928f4c7c9b6dec0168472cc75c4e6ba8d92d8ab85de368b580c848a6932"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p1.jpg": {
+    "before": null,
+    "after": "d071aeee39e5fd140c57a5aefb604ba7abd029b84c4fe6e3713e6795aacfa2bb"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p10.jpg": {
+    "before": null,
+    "after": "d813aa66f47b86e40a5a6c5d22b786cb1e185ee4295daa31d3445d022e5e4a95"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p2.jpg": {
+    "before": null,
+    "after": "5ed0034e613a00e6922efb9dc79774b27b91c1df50cf39758cf6d5d3bd78c510"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p3.jpg": {
+    "before": null,
+    "after": "4a3517a57bf52b7b0135b2762b367b6652567553b285b5f2907af236c00f78a5"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p4.jpg": {
+    "before": null,
+    "after": "b374c1938d36cdfa3377b21a63c52e042e512dfb74969702a76f2d7c6ff47cf3"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p5.jpg": {
+    "before": null,
+    "after": "63852481805639a24d86513c650496ba8ab9fdf9f216c601d79839c0924dc9a0"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p6.jpg": {
+    "before": null,
+    "after": "c3cf94e9bbe6bfe9928c45e75eb6f2776a3246b739468fc444b6cfe8c3de7e3a"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p7.jpg": {
+    "before": null,
+    "after": "e8c277aae71c77dcde605c74b4b4e4fd5f6cda435c59472d110801bde41558d0"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p8.jpg": {
+    "before": null,
+    "after": "cc2ed2b68753679273161a49172cb5224aaf61fffaf90245db384e72017bd70f"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/p9.jpg": {
+    "before": null,
+    "after": "5f4cb77437f9fbcadf5e8194025068bf6f79ec87163b54d98106e7565940ef6e"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v0.jpg": {
+    "before": null,
+    "after": "6f3ce9adcf2b02bf350a19d0c1579a8d410410d1dfc9ddcd95bd18a21bfed6b2"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v1.jpg": {
+    "before": null,
+    "after": "d949f2417176cd621e6fa89fc3a512411f5c52397aed764f15a75e929d9a63e1"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v10.jpg": {
+    "before": null,
+    "after": "2a17ce389b089203f88983ccf0c990ccdc05f33e4e4ce1326539271796bde1d9"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v11.jpg": {
+    "before": null,
+    "after": "fe09eb246a052af4b9b3c37649d295052da39d383afe61662ce799957f3c5af5"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v12.jpg": {
+    "before": null,
+    "after": "4ce72d439080ec521b80faed921f758b9c3224a905501f87750ac51b29a024ab"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v13.jpg": {
+    "before": null,
+    "after": "152a180e26a3cc7d79ae17b34660db0d47f3451f617dd7e8f60842f2e3697cc4"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v2.jpg": {
+    "before": null,
+    "after": "4b48a9cbffb2285c5ecfcbbc87f58ebe6ce31efe20cb6746c323fdd2a350d5df"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v3.jpg": {
+    "before": null,
+    "after": "0e619f8f968487a0c84985e351a568920aa84c7fdd771a4154c4d3be6842bf3f"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v4.jpg": {
+    "before": null,
+    "after": "3687dd0b62d754db7e9c7c3b4465b63f9e6464a0fee71a582c6353770dd505be"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v5.jpg": {
+    "before": null,
+    "after": "621d1a08b234f9524ec3152d87210ba2a32c620a542483b4776489e2255cc1ca"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v6.jpg": {
+    "before": null,
+    "after": "3d5217e771db177fc69f9d901aef6989cb7cfd5cc77749e056980c70f926ba4a"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v7.jpg": {
+    "before": null,
+    "after": "dc22a1bfaf3464a618b0336962f3876c73e5440f94bef285df9e20cd1ebc06db"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v8.jpg": {
+    "before": null,
+    "after": "702518f64ff43a7af5be2bdeb83a6dd3267dbf3d39e75434de5071570ae5bf2e"
+  },
+  "flatmap_measurements/review_2026-12-19/overview/v9.jpg": {
+    "before": null,
+    "after": "800fb788db7d09dccf5b23d4191398493a9ee38db588043fe6fc0b8eac88727d"
+  },
+  "flatmap_measurements/review_2026-12-19/papers.csv": {
+    "before": null,
+    "after": "46efc8a366523704650dff38bbbf215ce6c5fe872ec8d41021dfb0070c232a13"
+  },
+  "flatmap_measurements/review_2026-12-19/pdf_pages.csv": {
+    "before": null,
+    "after": "95ae9da0ef2f55bb2eb5f2825efb6db9987079386b5e618fe2df036fdfb8d751"
+  },
+  "flatmap_measurements/review_2026-12-19/raster_changes.csv": {
+    "before": null,
+    "after": "77128ce0f8ccbef6fd86310d7e447961b01f6a8ab19fb94aa1993306e9b6aa6f"
+  },
+  "flatmap_measurements/review_2026-12-19/remaining_review.csv": {
+    "before": null,
+    "after": "872b6fd2566500ec62011e6798e3c33151bd8a4f755400423af6dfb7265487a4"
+  },
+  "flatmap_measurements/review_2026-12-19/retired.csv": {
+    "before": null,
+    "after": "05d28c3f36a08b6522a56926b8fb1d0ffaac74235c93d1564cf1e513e3bd8a72"
+  },
+  "flatmap_measurements/review_2026-12-19/revised_1.jpg": {
+    "before": null,
+    "after": "3af281004224a4863fcfc614ad6b95179e209e3dd7bb99b2c46a14cb024671f7"
+  },
+  "flatmap_measurements/review_2026-12-19/revised_2.jpg": {
+    "before": null,
+    "after": "e49343bff8db3385443c1e7aa38cb50fb92dab506aa3eb15c2460a714d12ce09"
+  },
+  "flatmap_measurements/review_2026-12-19/scripts/VerifyArchives.java": {
+    "before": null,
+    "after": "f73e8530b4c5639e794622be09ee95c57d477303cf24182fb13052a846f3676a"
+  },
+  "flatmap_measurements/review_2026-12-19/scripts/pages.py": {
+    "before": null,
+    "after": "8b4c8ad1ca7c706c3f0be1305f02e16893969b4b02f1e16c96598d96f034239c"
+  },
+  "flatmap_measurements/review_2026-12-19/scripts/screen.py": {
+    "before": null,
+    "after": "4797ada382a111e1d9b0d238d3e352cc24ddb7a485250a75f60b1d663b1cbb3f"
+  },
+  "flatmap_measurements/review_2026-12-19/scripts/verify_all.py": {
+    "before": null,
+    "after": "e59704f6509ccdbafa54e65a64af640eff5ff7ede784cfb980ac06bc885ee80b"
+  },
+  "flatmap_measurements/review_2026-12-19/technical_verification.csv": {
+    "before": null,
+    "after": "75bcdc69001789b558ef8724f53f3c3c578da74ecff36b9d48380f6a056766be"
+  },
+  "flatmap_measurements/review_2026-12-19/unmeasured.csv": {
+    "before": null,
+    "after": "b5872f12ec895d7dc5bf06a981962b579f7caeba2af46f3db42c02f44d33ec22"
+  },
+  "flatmap_measurements/review_2026-12-19/views.csv": {
+    "before": null,
+    "after": "561a6def94eb1b4e81a295257ff4b51eafcd0b224ecd80b9be37235bf0e1e7d2"
+  },
+  "surface_area_analysis/data/01_all_measurements.csv": {
+    "before": "a504a14227ee7010c145e8f1511d63d0f2db5377afb62c36242f21e95e7dc40e",
+    "after": "8d1b15f39470af3d93e52f675129c1fc3dd55363b0d434a0476a53912e71394f"
+  },
+  "surface_area_analysis/data/01_paper_ledger.csv": {
+    "before": "80c7e54703616759a4ad84c95f71de81fdfaaa96f93fb0ab8bb5c09308983ff6",
+    "after": "9faf25870ac45e3a165e51d6ff8564378eb9c3376200ded3b9ab11a754878be1"
+  },
+  "surface_area_analysis/data/02_excluded_rows.csv": {
+    "before": "7f4aec9d0c1c6bb28a80b86c904c8ca2d2b9df5e5c35777fb38491881792393a",
+    "after": "a3e3da350099e02ce5498a50f3d0e4903bddb794dccb4db61a1c4f0a44e63fb0"
+  },
+  "surface_area_analysis/data/02_flag_counts.csv": {
+    "before": "547c2cb43c8b369a1bd01b7d26af06070135c022881fc72f27ca1de73db4e6de",
+    "after": "cfd7a696e0e8a8a0074d4d919706d752fc3c15b357777866a198506c68592108"
+  },
+  "surface_area_analysis/data/02_measurements_flagged.csv": {
+    "before": "429f36d98f3fad48a70f65ad179698018cf0e5262a2c6339a11dbf69e142e574",
+    "after": "864ee88a9a0cb456734f4a5350cea445d319d7babc1e628c9e3049e5864acce3"
+  },
+  "surface_area_analysis/data/03_multi_view_regions.csv": {
+    "before": "dfdcb1ac01c85665e2015532ac36d82b1689159b5422837ca8084524998ecd58",
+    "after": "b944c77d6a1bcb426f913e5c973a509afddc97f60fe698e70d7d77ba4c1987c0"
+  },
+  "surface_area_analysis/data/03_specimen_region_means.csv": {
+    "before": "182b86e0c609af781fb3a74f02f4682a0e05435dc5105aad23dba3ec7f1b6462",
+    "after": "03b49a5f2b32a1b35e3dfff5a5f3201b745566a18e08d36a91c70aecc3f47910"
+  },
+  "surface_area_analysis/data/04_plausibility_flags_long.csv": {
+    "before": "db88866da5fce6831c99e6d9f87896753f5e3fb43f51a14b4a7d77ed8d0a0e77",
+    "after": "d07336f8e3266a90e3fc98969c5b9df3e70deac8601cc66aa15ca98cd803f844"
+  },
+  "surface_area_analysis/data/04_specimen_region_means_flagged.csv": {
+    "before": "f6b82e8d81ff4dc6c040bdd14b0bd615f233195a2159c58091f6a5ec401204a2",
+    "after": "908398698dbdae0dbe9338fde96675dca0151dbaa4b3afaf922fe2a12b599efa"
+  },
+  "surface_area_analysis/data/04_view_scale_factor_check.csv": {
+    "before": "e74b7f5021e686c85fb30628eaa965bf15f8a5d1a57bb593485847426758eb5e",
+    "after": "8363fd119b77f8f143e8f617d695601f8f39b8bce11247028e158afe36b813f4"
+  },
+  "surface_area_analysis/data/05_species_region_summary.csv": {
+    "before": "1b28e4301a415521df977445f4a5d3b1f98410c0cb39eb5c390fa7636d44de00",
+    "after": "73724fe06b1674e63498d4c045a13dd91d3c7030149d966ba6104a25b0da5dc2"
+  },
+  "surface_area_analysis/data/05_species_regiongroup_summary.csv": {
+    "before": "d7473583b23c0251421334ce46b287e538a98fa085025186cb809105ee9143e3",
+    "after": "ab82fc7369205a6f77c06cb37de65decdec06e532ab65e959e8d93507911a489"
+  },
+  "surface_area_analysis/figures/regiongroup_across_species.png": {
+    "before": "91cf6f3c102a2432679f7ccd5512448a270e7d042657cdc13ef63ed1e4cea990",
+    "after": "a235c76cf984dee045e13c212cd3941644b382a40a83a2da195f09571b021dbb"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Aotus_trivirgatus.png": {
+    "before": "8e166b4d226f73b94e89aa8641bde02c039f4b2b95049281c902b4cd99ba2bc3",
+    "after": "28a58b86c4662aba250572204ba80f4116e744f9d2a2c515c1dd42a989efe7bb"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Callithrix_jacchus.png": {
+    "before": "8c544a8cac8748cea056955e241dd5accb024df1b9f5874fd7ea76aee2788a7f",
+    "after": "ff3299499306166e886097b497766823971d0106ea25a0dc85c123a66b873427"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Cebus_apella_source_taxonomy_.png": {
+    "before": "5e3a7c39d1ff5cac0755fba6a4b929b84cb992527b72c56fa494744266ec843f",
+    "after": "488db2877cc2c942c07949c747a55f5efb8ade6840dc5c6a6c419f4cb4116962"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Dactylopsila_trivirgata.png": {
+    "before": "fc188a012e784bc19f4d0e504c00f868e2aa33132722be2354b7e15ef06f6884",
+    "after": "6da1d7e4f8a20c678d59ac2f628a3d2b0e57b428a415d9bfd968ca0e57faf6f2"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Dasyurus_hallucatus.png": {
+    "before": "206a937678724a4f318059ec54e25d044158f155668de8994efeee74b24b3f15",
+    "after": "c351707a79cb6c157a21cd50f957921c65be235ee592414aad3e03b6c35f6297"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Didelphis_virginiana.png": {
+    "before": "a9240a1cbb335eca11878dbe3e36f24edcc0873de717e0c20408ebaa4957357c",
+    "after": "50805ee885918b96cc309c06e1fe94c972b927262f2419742073d3681fb87fb4"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Heterocephalus_glaber.png": {
+    "before": "768905345b1324f109d8594f75cf6fee7bc074b8bbbe9cb94afed7ae5a1354b2",
+    "after": "d4c74856d29b221ad78c9bd305c9c7c46dda05f58aeab79484054b1463dd1a8f"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Miopithecus_talapoin.png": {
+    "before": "6c9daf166a34027a5b47a93e8b681e54e1c885c5ccb0c59f3eda351f39ba002d",
+    "after": "099b1d06d25e57b6121c6c484d3e2f34f6918d1857770147e045b9371afcccdd"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Monodelphis_domestica.png": {
+    "before": "2cc8a5604dd4ef4a18aeb253e69852d5ee5dd8544426513188dbfc25c6c53ab8",
+    "after": "69c68cf5dac835b0895e9ebee097aeba3b1b9655af61fd074961770b881db275"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Pteropus_poliocephalus.png": {
+    "before": "3418f86b95d48692798f30f1b4d84385574c3c2c1bbeca576b017ffb4ebb2de4",
+    "after": "a3480922d3f9f6e02504dbe788467113f2efbb988a0c7ec9e123ac30767169b9"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Saguinus_fuscicollis.png": {
+    "before": "b2708190f5176a56bef6b481471813c51f8bc361bb396abfb01cfce7509ca486",
+    "after": "1b5e58d6e78a6c9a885b9d1b19b0e3d9e0af2640c978757b7b5a647e2b4211ea"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Saimiri_sciureus.png": {
+    "before": "83eac774a44ebb77d838003960963c161834954f0cc10736c0a065bd33e67586",
+    "after": "14fb3e1aa0f20a61ece38d0de005b6b33b8d7a7af58fb2127e93723f2f54d163"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Sciurus_carolinensis.png": {
+    "before": "e65bf36e7bcf19e2271db18569f0c5ff2b249d5680d9ef64dec3d757b6ea49c9",
+    "after": "7ab27b41443c36bd98b707b78039001e70b9998f14f9fc99c08f57ce8ca6f373"
+  },
+  "surface_area_analysis/figures/species_region_dotplot_Tupaia_belangeri.png": {
+    "before": "c71d8b7f9d3deeb7a56e095bd91ba5b26c1e4732b81edb3829834aa8dd91ab98",
+    "after": "bc79211e266f19a3949aaef3bf19f67952511871b009dec949ce474b040ab4d5"
+  },
+  "surface_area_analysis/reports/analysis_report.md": {
+    "before": "f3070e7e2a3be0bd083686fe85fed941e019cf1bd8eec6cbbc40a35f1e717ba1",
+    "after": "62b10d5c17bb64c0446de87e48d472c22db8537edbeeb3aa7875bc758277dd19"
+  }
+}

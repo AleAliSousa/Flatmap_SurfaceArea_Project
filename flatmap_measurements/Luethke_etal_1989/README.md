@@ -1,3 +1,7 @@
+**19 December 2026 update** · [Review the current contours](../review_2026-12-19/index.html) · [Area changes](../review_2026-12-19/area_changes.csv)
+
+This dataset now has 41 regional masks across 18 traced views. This review revised 3 existing contours and added 0 regions. Current per-view JSON and CSV files supersede earlier counts and historical previews below.
+
 <!-- full-dataset-recheck-2026-10-16 -->
 # Luethke_etal_1989 · current recheck
 

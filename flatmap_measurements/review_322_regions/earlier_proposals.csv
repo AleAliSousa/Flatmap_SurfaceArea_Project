@@ -1,0 +1,14 @@
+rank,row_id,prior_review,decision,original_mm2,previous_proposal_mm2,current_proposal_mm2,pixels_different_from_previous_proposal
+295,Krubitzer_etal_1995::fig23::A,review_measurement_precision,Earlier proposal,6.494309580449827,5.7620296280276815,5.7620296280276815,0
+186,Krubitzer_Kaas_1990::fig21::MT,review_115_regions,Further correction,11.979458715653616,11.26814081047666,10.850200974963414,272
+248,Krubitzer_Kaas_1993::fig18::DM,review_measurement_precision,Earlier proposal,77.63510204081632,81.02571428571429,81.02571428571429,0
+420,Huffman_etal_1999::fig12::SII/PV,review_measurement_precision,Further correction,22.242732558139533,22.12889568685776,22.963079705246077,6197
+310,Lyon_etal_1998::fig14_A::A,review_measurement_precision,Earlier proposal,9.98238062442608,10.303719008264464,10.303719008264464,0
+324,Krubitzer_Kaas_1993::fig14::17,review_measurement_precision,Earlier proposal,226.2238321799308,219.30406574394462,219.30406574394462,0
+241,Beck_etal_1996::fig16::SR,review_measurement_precision,Earlier proposal,8.195317636423404,8.332398504273502,8.332398504273502,0
+296,Huffman_etal_1999::fig08B::SII/PV,review_measurement_precision,Earlier proposal,3.3976991166331514,3.370497881355932,3.370497881355932,0
+426,Beck_etal_1996::fig16::S1,review_measurement_precision,Earlier proposal,26.75448923405654,26.62116822813938,26.62116822813938,0
+455,Lyon_etal_1998::fig08_B::V1,review_measurement_precision,Earlier proposal,85.91542091836733,85.69645408163265,85.69645408163265,0
+418,Krubitzer_etal_1993::fig19::17,review_measurement_precision,Earlier proposal,156.62175000000002,156.35305,156.35305,0
+445,Lyon_etal_1998::fig11_A::V1,review_measurement_precision,Earlier proposal,61.82950367647059,61.76674686418684,61.76674686418684,0
+359,Huffman_etal_1999::fig05::C,review_measurement_precision,Earlier proposal,6.894586776859503,6.88895144628099,6.88895144628099,0

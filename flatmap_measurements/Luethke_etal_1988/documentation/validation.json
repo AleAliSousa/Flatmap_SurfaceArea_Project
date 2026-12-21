@@ -1,13 +1,127 @@
 {
-  "processed_views": 14,
-  "measured_fields": 102,
-  "unmeasured_fields": 97,
+  "processed_views": 16,
+  "measured_fields": 124,
+  "unmeasured_fields": 109,
   "overlaps": [
+    {
+      "map_id": "fig01main",
+      "field_a": "M",
+      "field_b": "S-I",
+      "overlap_pixels": 85
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "UZ",
+      "field_b": "S-I",
+      "overlap_pixels": 21
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "S-I",
+      "field_b": "S-II",
+      "overlap_pixels": 33
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "S-I",
+      "field_b": "PV",
+      "overlap_pixels": 33
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "S-II",
+      "field_b": "PV",
+      "overlap_pixels": 15
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "PV",
+      "field_b": "R",
+      "overlap_pixels": 17
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "R",
+      "field_b": "TArv + TAcv",
+      "overlap_pixels": 5
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "R",
+      "field_b": "A-I",
+      "overlap_pixels": 6
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "R",
+      "field_b": "TAi",
+      "overlap_pixels": 27
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "TArv + TAcv",
+      "field_b": "TAi",
+      "overlap_pixels": 23
+    },
+    {
+      "map_id": "fig01main",
+      "field_a": "A-I",
+      "field_b": "TAi",
+      "overlap_pixels": 15
+    },
     {
       "map_id": "fig02inset",
       "field_a": "A-I",
       "field_b": "R",
       "overlap_pixels": 38
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "M",
+      "field_b": "S-I",
+      "overlap_pixels": 64
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "UZ",
+      "field_b": "S-I",
+      "overlap_pixels": 14
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "S-I",
+      "field_b": "S-II",
+      "overlap_pixels": 23
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "S-I",
+      "field_b": "PV",
+      "overlap_pixels": 31
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "PV",
+      "field_b": "R",
+      "overlap_pixels": 12
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "R",
+      "field_b": "TArv + TAcv",
+      "overlap_pixels": 25
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "TArv + TAcv",
+      "field_b": "TAi",
+      "overlap_pixels": 41
+    },
+    {
+      "map_id": "fig02main",
+      "field_a": "17",
+      "field_b": "18",
+      "overlap_pixels": 114
     },
     {
       "map_id": "fig03",

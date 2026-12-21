@@ -1,3 +1,9 @@
+## 19 December 2026 recheck
+
+[Source and corrected contours](../../review_2026-12-19/index.html) · [Change table](../../review_2026-12-19/area_changes.csv)
+
+The current ROI definitions, measurement rows and per-field notes supersede older counts and historical previews.
+
 <!-- missing-region-actions-2026-10-20 -->
 [20 October correction and field-specific decisions](missing_region_actions_2026-10-20.md) supersede earlier generic exclusions for the affected views.
 
@@ -8,7 +14,7 @@ The [full-dataset recheck note](full_dataset_recheck.md) and current canonical J
 
 # Krubitzer_1995 — methods and source limits
 
-All seven numbered figures are assessed. Ten photographic panels (Figures 3A–F and4A–D) are preserved with explicit not-measurable rows. The supplied scan is saturated: black fills merge and complete individual field perimeters cannot be reproduced defensibly. Zero measured ROIs means no measured observations, not zero anatomical area. A clearer source would be required to recover these boundaries. Figure1/2 review cartoons, modules, projected connectivity and developmental networks are excluded. Unnumbered Box1 phylogeny and Box3 explanatory map/photo add no independent measurable case. No field was created by thresholding a saturated black blob.
+All seven numbered figures and both views in Box 3 are inventoried. Figures 1 and 2 include comparative illustrations. The December recheck added two combined sensory territories on the echidna, three occipitotemporal subdivisions on the squirrel and the VI and AI drawings in Box 3B. These are drawing areas only. No animal, hemisphere total or separate component was inferred from a combined fill. The left panel in Box 3A is a projection. Ten photographs in Figures 3A–F and 4A–D retain source views with missing field areas because saturated fills merge. The quoll, the unresolved MT complex, modules, network diagrams and phylogeny provide no additional closed and separately identifiable fields.
 
 Canonical geometry is in `figures/<map_id>/rois.json`, in crop coordinates at 4 pixels per PDF point. No image is stretched. Dense contours follow the source ink; closed white compartments and filled silhouettes are used only after visual inspection. Internal labels, recording sites and tracer deposits stay inside their anatomical envelopes. Short symbol-obscured continuations are recorded per ROI; open total fields remain NA. Source resolution and anatomical interpretation limit accuracy despite dense vertices. All manual measurements remain provisional pending anatomical review.
 

@@ -1,37 +1,49 @@
 {
   "processed_views": 4,
-  "measured_fields": 28,
-  "unmeasured_fields": 42,
+  "measured_fields": 36,
+  "unmeasured_fields": 37,
   "overlaps": [
     {
       "map_id": "fig06A_CJ64",
       "field_a": "M1_dorsal_projection",
       "field_b": "M1_face_dorsal_component",
-      "overlap_pixels": 10795
+      "overlap_pixels": 11459
     },
     {
       "map_id": "fig06B_CJ60",
       "field_a": "M1_dorsal_projection",
       "field_b": "M1_face_dorsal_component",
-      "overlap_pixels": 11988
+      "overlap_pixels": 11672
     },
     {
       "map_id": "fig06C_CJ61",
       "field_a": "M1_dorsal_projection",
       "field_b": "M1_face_dorsal_component",
-      "overlap_pixels": 4611
+      "overlap_pixels": 3960
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
       "field_a": "V1",
       "field_b": "V2",
-      "overlap_pixels": 280
+      "overlap_pixels": 25
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
       "field_a": "V2",
       "field_b": "DM",
-      "overlap_pixels": 55
+      "overlap_pixels": 57
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "V2",
+      "field_b": "19m",
+      "overlap_pixels": 33
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "V2",
+      "field_b": "DA+DI",
+      "overlap_pixels": 11
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
@@ -47,45 +59,57 @@
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "M1_dorsal_component",
+      "field_b": "6M",
+      "overlap_pixels": 46
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
       "field_a": "3a",
       "field_b": "3b",
       "overlap_pixels": 62
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
-      "field_a": "A1",
-      "field_b": "CM",
-      "overlap_pixels": 4
-    },
-    {
-      "map_id": "fig09A_CJ58R_flatmap",
-      "field_a": "TF",
-      "field_b": "TH",
+      "field_a": "MT",
+      "field_b": "MTc+MST",
       "overlap_pixels": 21
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
       "field_a": "TF",
-      "field_b": "36",
-      "overlap_pixels": 6
+      "field_b": "TH",
+      "overlap_pixels": 29
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
-      "field_a": "TH",
-      "field_b": "ER",
-      "overlap_pixels": 10
+      "field_a": "TF",
+      "field_b": "ITc",
+      "overlap_pixels": 15
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
-      "field_a": "TH",
-      "field_b": "36",
-      "overlap_pixels": 7
+      "field_a": "TF",
+      "field_b": "VLA",
+      "overlap_pixels": 28
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "FST",
+      "field_b": "MTc+MST",
+      "overlap_pixels": 15
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
       "field_a": "DM",
-      "field_b": "DA",
-      "overlap_pixels": 14
+      "field_b": "19m",
+      "overlap_pixels": 17
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "DM",
+      "field_b": "DA+DI",
+      "overlap_pixels": 72
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
@@ -101,6 +125,12 @@
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "6Dc",
+      "field_b": "6M",
+      "overlap_pixels": 10
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
       "field_a": "6Dr",
       "field_b": "8Ad",
       "overlap_pixels": 24
@@ -113,12 +143,126 @@
     },
     {
       "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "6Dr",
+      "field_b": "8B",
+      "overlap_pixels": 4
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
       "field_a": "8Ad",
       "field_b": "8Av",
       "overlap_pixels": 11
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "8Ad",
+      "field_b": "8B",
+      "overlap_pixels": 11
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "8Ad",
+      "field_b": "9",
+      "overlap_pixels": 14
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "8Ad",
+      "field_b": "46",
+      "overlap_pixels": 3
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "8Av",
+      "field_b": "46",
+      "overlap_pixels": 16
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "pro",
+      "field_b": "29",
+      "overlap_pixels": 39
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "MTc+MST",
+      "field_b": "ITc",
+      "overlap_pixels": 7
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "MTc+MST",
+      "field_b": "VLA",
+      "overlap_pixels": 28
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "ITc",
+      "field_b": "VLA",
+      "overlap_pixels": 56
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "14",
+      "field_b": "25",
+      "overlap_pixels": 4
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "14",
+      "field_b": "32",
+      "overlap_pixels": 8
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "14",
+      "field_b": "10",
+      "overlap_pixels": 5
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "25",
+      "field_b": "32",
+      "overlap_pixels": 9
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "32",
+      "field_b": "9",
+      "overlap_pixels": 17
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "32",
+      "field_b": "10",
+      "overlap_pixels": 4
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "6M",
+      "field_b": "8B",
+      "overlap_pixels": 16
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "8B",
+      "field_b": "9",
+      "overlap_pixels": 11
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "9",
+      "field_b": "10",
+      "overlap_pixels": 5
+    },
+    {
+      "map_id": "fig09A_CJ58R_flatmap",
+      "field_a": "9",
+      "field_b": "46",
+      "overlap_pixels": 17
     }
   ],
   "native_imagej_roundtrip": "passed",
-  "anatomical_review": "mixed provisional/rejected: seven gray-band-center estimates; 21 older outlines rejected; none accepted for analysis",
+  "anatomical_review": "Provisional pixel-only observations excluded from analysis. See individual review.",
   "reference_comparison": "not_run; core workflow does not require reference data"
 }

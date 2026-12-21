@@ -133,7 +133,7 @@
       "map_id": "fig08",
       "field_a": "S2",
       "field_b": "PV",
-      "overlap_pixels": 116,
+      "overlap_pixels": 106,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -141,7 +141,7 @@
       "map_id": "fig09",
       "field_a": "S2",
       "field_b": "PV",
-      "overlap_pixels": 109,
+      "overlap_pixels": 104,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },

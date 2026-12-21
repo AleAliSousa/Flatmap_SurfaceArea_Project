@@ -1,7 +1,6 @@
 {
   "source/paper.pdf": "c784961b19558203c27917fc991ae832ecbad06062664c5c511808a8ac2c2003",
   "source/manifest.json": "2d4358ecd8e70d12144f3e4ad556986b453028e2da94710a03a396a584984fe7",
-  "figures/.DS_Store": "eb67b56122c06dbada400ade7d21fbe29041a6be5ad13107396128e2e767e02b",
   "figures/fig06/Masks.tif.zip": "82ea3e36ef91578c7085f98c745dc8a775e1ef36927de4f31d26235798c9c90b",
   "figures/fig06/RoiSet.zip": "e27a447f172d5dd844b2f548b010f759daa24607b1c0b07b755f789d6554d793",
   "figures/fig06/rois.json": "cf23e7d722fd245099cedae9dab8225552d99e82f5f395006db0be113d916d4c",

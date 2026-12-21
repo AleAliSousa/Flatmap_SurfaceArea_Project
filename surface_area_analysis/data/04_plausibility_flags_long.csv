@@ -37,10 +37,10 @@ Krubitzer_Kaas_1993,Callithrix jacchus,89-78,R,R,2.364583333333333,flag_insuffic
 Krubitzer_Kaas_1993,Callithrix jacchus,89-78,SII,S2,5.128255208333333,flag_borderline_species_region
 Rosa_etal_1993,Cebus apella (source taxonomy),case 1,V1,V1 (area 17),787.7541057003505,flag_no_denominator
 Rosa_etal_1993,Cebus apella (source taxonomy),case 2,V1,V1 (area 17),742.911376953125,flag_no_denominator
-Rosa_etal_1993,Cebus apella (source taxonomy),case 3,V1,V1 (area 17),826.5204394327833,flag_no_denominator
+Rosa_etal_1993,Cebus apella (source taxonomy),case 3,V1,V1 (area 17),822.8619211664798,flag_no_denominator
 Rosa_etal_1993,Cebus apella (source taxonomy),case 4,V1,V1 (area 17),911.157829378858,flag_no_denominator
-Rosa_etal_1993,Cebus apella (source taxonomy),case 5,V1,V1 (area 17),794.511596699247,flag_no_denominator
-Rosa_etal_1993,Cebus apella (source taxonomy),case 6,V1,V1 (area 17),693.1613901695418,flag_no_denominator
+Rosa_etal_1993,Cebus apella (source taxonomy),case 5,V1,V1 (area 17),800.354510495113,flag_no_denominator
+Rosa_etal_1993,Cebus apella (source taxonomy),case 6,V1,V1 (area 17),688.5594047441998,flag_no_denominator
 Preuss_Kaas_1996,Cheirogaleus medius,single adult female,Aud (auditory complex),Aud (auditory complex),9.856610516107269,flag_insufficient_comparison
 Preuss_Kaas_1996,Cheirogaleus medius,single adult female,Aud (auditory complex),Aud (auditory complex),9.856610516107269,flag_no_denominator
 Preuss_Kaas_1996,Cheirogaleus medius,single adult female,V1,V1 (area 17),60.8739221411705,flag_insufficient_comparison
@@ -59,8 +59,8 @@ Huffman_etal_1999,Dasyurus hallucatus,NQ5,A,A,4.67999433106576,flag_insufficient
 Huffman_etal_1999,Dasyurus hallucatus,NQ5,A,A,4.67999433106576,flag_no_denominator
 Huffman_etal_1999,Dasyurus hallucatus,NQ5,C,C,2.6933191609977327,flag_insufficient_comparison
 Huffman_etal_1999,Dasyurus hallucatus,NQ5,C,C,2.6933191609977327,flag_no_denominator
-Huffman_etal_1999,Dasyurus hallucatus,NQ5,SII/PV,SII/PV,3.241311749895347,flag_insufficient_comparison
-Huffman_etal_1999,Dasyurus hallucatus,NQ5,SII/PV,SII/PV,3.241311749895347,flag_no_denominator
+Huffman_etal_1999,Dasyurus hallucatus,NQ5,SII/PV,SII/PV,3.247567526453367,flag_insufficient_comparison
+Huffman_etal_1999,Dasyurus hallucatus,NQ5,SII/PV,SII/PV,3.247567526453367,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,92-44,PV,PV,9.966853907505675,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,92-44,S1,S1 / 3b,29.830622552509787,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,92-44,S2,S2,16.309090201139195,flag_no_denominator
@@ -94,13 +94,13 @@ Beck_etal_1996,Didelphis virginiana,92-79,V2,V2 (area 18),21.58433828476787,flag
 Beck_etal_1996,Didelphis virginiana,93-06,PV,PV,7.859274875400498,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,93-06,S1,S1 / 3b,29.266843182627262,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,93-06,S2,S2,18.1500088999644,flag_no_denominator
-Beck_etal_1996,Didelphis virginiana,93-59,PV,PV,8.921735762716457,flag_within_specimen_discordant
-Beck_etal_1996,Didelphis virginiana,93-59,PV,PV,8.921735762716457,flag_no_denominator
+Beck_etal_1996,Didelphis virginiana,93-59,PV,PV,9.037000159018529,flag_within_specimen_discordant
+Beck_etal_1996,Didelphis virginiana,93-59,PV,PV,9.037000159018529,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,93-59,S1,S1 / 3b,24.31311686610184,flag_no_denominator
-Beck_etal_1996,Didelphis virginiana,93-59,S2,S2,16.111744593565412,flag_no_denominator
-Beck_etal_1996,Didelphis virginiana,93-82,PV,PV,5.308187820691765,flag_no_denominator
+Beck_etal_1996,Didelphis virginiana,93-59,S2,S2,16.034377232609,flag_no_denominator
+Beck_etal_1996,Didelphis virginiana,93-82,PV,PV,5.695514828377219,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,93-82,S1,S1 / 3b,11.042361778321249,flag_no_denominator
-Beck_etal_1996,Didelphis virginiana,93-82,S2,S2,13.350999318617207,flag_no_denominator
+Beck_etal_1996,Didelphis virginiana,93-82,S2,S2,13.089069694350481,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,93-88,Aud,Aud,8.228385930309006,flag_insufficient_comparison
 Beck_etal_1996,Didelphis virginiana,93-88,Aud,Aud,8.228385930309006,flag_no_denominator
 Beck_etal_1996,Didelphis virginiana,93-88,CT,CT,7.395114234056541,flag_insufficient_comparison
@@ -243,8 +243,8 @@ Krubitzer_etal_1993,Pteropus poliocephalus,212,VS,VS,5.034723769213633,flag_no_d
 Luethke_etal_1989,Saguinus fuscicollis,87-22,MT,MT,14.467010303131296,flag_mixed_hemispheres
 Luethke_etal_1989,Saguinus fuscicollis,87-22,MT,MT,14.467010303131296,flag_insufficient_comparison
 Luethke_etal_1989,Saguinus fuscicollis,87-22,MT,MT,14.467010303131296,flag_no_denominator
-Luethke_etal_1989,Saguinus fuscicollis,87-44,A-I,A1,17.725855555555558,flag_insufficient_comparison
-Luethke_etal_1989,Saguinus fuscicollis,87-44,A-I,A1,17.725855555555558,flag_no_denominator
+Luethke_etal_1989,Saguinus fuscicollis,87-44,A-I,A1,17.056388888888893,flag_insufficient_comparison
+Luethke_etal_1989,Saguinus fuscicollis,87-44,A-I,A1,17.056388888888893,flag_no_denominator
 Luethke_etal_1989,Saguinus fuscicollis,87-45,MT,MT,16.68797258979206,flag_insufficient_comparison
 Luethke_etal_1989,Saguinus fuscicollis,87-45,MT,MT,16.68797258979206,flag_no_denominator
 Krubitzer_Kaas_1990,Saimiri sciureus,87-16,Motor & Premotor,Motor & Premotor,88.24483333713697,flag_insufficient_comparison
@@ -274,55 +274,61 @@ Krubitzer_Kaas_1990,Saimiri sciureus,87-25,PV/IG,PV/IG,9.123163032302587,flag_sp
 Krubitzer_Kaas_1990,Saimiri sciureus,87-25,SII,S2,7.7979240832890575,flag_specimen_scale_offset
 Krubitzer_Kaas_1990,Saimiri sciureus,87-25,Neocortex outline,Neocortex outline,2135.0067561959454,flag_specimen_scale_offset
 Krubitzer_Kaas_1990,Saimiri sciureus,87-25,Neocortex outline,Neocortex outline,2135.0067561959454,flag_borderline_species_region
-Krubitzer_Kaas_1993,Saimiri sciureus,92-8,17,V1 (area 17),2201.7957063711906,flag_specimen_scale_offset
-Krubitzer_Kaas_1993,Saimiri sciureus,92-8,17,V1 (area 17),2201.7957063711906,flag_outlier_species_region
+Krubitzer_Kaas_1993,Saimiri sciureus,92-8,17,V1 (area 17),2233.66135734072,flag_specimen_scale_offset
+Krubitzer_Kaas_1993,Saimiri sciureus,92-8,17,V1 (area 17),2233.66135734072,flag_outlier_species_region
 Krubitzer_Kaas_1993,Saimiri sciureus,92-8,DM,DM,112.13088642659278,flag_specimen_scale_offset
 Krubitzer_Kaas_1993,Saimiri sciureus,92-8,DM,DM,112.13088642659278,flag_outlier_species_region
 Krubitzer_Kaas_1993,Saimiri sciureus,92-8,MT,MT,129.78116343490302,flag_specimen_scale_offset
 Krubitzer_Kaas_1993,Saimiri sciureus,92-8,MT,MT,129.78116343490302,flag_outlier_species_region
 Krubitzer_Kaas_1993,Saimiri sciureus,92-8,Neocortex outline,Neocortex outline,5989.430055401661,flag_specimen_scale_offset
 Krubitzer_Kaas_1993,Saimiri sciureus,92-8,Neocortex outline,Neocortex outline,5989.430055401661,flag_borderline_species_region
-Luethke_etal_1988,Sciurus carolinensis,85-15,17,V1 (area 17),13.905133136094676,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-15,17,V1 (area 17),13.905133136094676,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-15,M,M,16.431538461538462,flag_insufficient_comparison
+Luethke_etal_1988,Sciurus carolinensis,85-15,M,M,16.431538461538462,flag_borderline_species_region
 Luethke_etal_1988,Sciurus carolinensis,85-15,M,M,16.431538461538462,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-15,R,R,2.170340236686391,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-15,S-II,S2,3.579985207100592,flag_insufficient_comparison
+Luethke_etal_1988,Sciurus carolinensis,85-15,S-II,S2,3.579985207100592,flag_borderline_species_region
 Luethke_etal_1988,Sciurus carolinensis,85-15,S-II,S2,3.579985207100592,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-15,TAi,TAi,3.4359023668639055,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-15,TAi,TAi,3.4359023668639055,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-15,TArv + TAcv,TArv + TAcv,5.045059171597634,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-15,TArv + TAcv,TArv + TAcv,5.045059171597634,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-15,TP,TP,14.942396449704145,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-15,TP,TP,14.942396449704145,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-15,UZ,UZ,1.673328402366864,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-15,UZ,UZ,1.673328402366864,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-21,17,V1 (area 17),25.42848664688428,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-21,A-I,A1,3.02740445017523,flag_partial_views_larger
 Luethke_etal_1988,Sciurus carolinensis,85-21,A-I,A1,3.02740445017523,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-21,A-I,A1,3.02740445017523,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-21,M,M,30.980823442136508,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-21,S-II,S2,6.305637982195848,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-21,TArv + TAcv,TArv + TAcv,4.633902077151337,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-21,TP,TP,16.87347922848665,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-21,UZ,UZ,2.087648367952523,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-43,17,V1 (area 17),41.56591695501731,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-43,18,V2 (area 18),24.255103806228377,flag_insufficient_comparison
+Luethke_etal_1988,Sciurus carolinensis,85-43,18,V2 (area 18),24.255103806228377,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-43,M,M,29.865138408304503,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-43,R,R,4.687104,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-90,17,V1 (area 17),36.5521987534626,flag_insufficient_comparison
+Luethke_etal_1988,Sciurus carolinensis,85-43,S-II,S2,6.390181660899655,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-43,TArv + TAcv,TArv + TAcv,9.457785467128028,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-43,TP,TP,18.317776816609,flag_no_denominator
+Luethke_etal_1988,Sciurus carolinensis,85-43,UZ,UZ,1.7820934256055363,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-90,17,V1 (area 17),36.5521987534626,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-90,18,V2 (area 18),15.648848684210524,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,18,V2 (area 18),15.648848684210524,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-90,A-I,A1,4.832190852006884,flag_within_specimen_discordant
 Luethke_etal_1988,Sciurus carolinensis,85-90,A-I,A1,4.832190852006884,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,A-I,A1,4.832190852006884,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-90,M,M,37.71710526315789,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,M,M,37.71710526315789,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-90,PV,PV,7.557306094182825,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,PV,PV,7.557306094182825,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-90,R,R,3.0356215373961213,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-90,S-I,S1 / 3b,54.638547437673125,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,S-I,S1 / 3b,54.638547437673125,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-90,S-II,S2,6.211997922437672,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,S-II,S2,6.211997922437672,flag_no_denominator
 Luethke_etal_1988,Sciurus carolinensis,85-90,TAi,TAi,3.16161703601108,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,TAi,TAi,3.16161703601108,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-90,TArv + TAcv,TArv + TAcv,6.432998614958448,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,TArv + TAcv,TArv + TAcv,6.432998614958448,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-90,TP,TP,30.90252770083102,flag_insufficient_comparison
+Luethke_etal_1988,Sciurus carolinensis,85-90,TP,TP,30.90252770083102,flag_borderline_species_region
 Luethke_etal_1988,Sciurus carolinensis,85-90,TP,TP,30.90252770083102,flag_no_denominator
-Luethke_etal_1988,Sciurus carolinensis,85-90,UZ,UZ,2.041291551246537,flag_insufficient_comparison
 Luethke_etal_1988,Sciurus carolinensis,85-90,UZ,UZ,2.041291551246537,flag_no_denominator
 Slutsky_etal_2000,Spermophilus beecheyii,96-1,SII,S2,4.296448052392188,flag_insufficient_comparison
 Slutsky_etal_2000,Spermophilus beecheyii,96-1,SII,S2,4.296448052392188,flag_no_denominator
@@ -332,17 +338,16 @@ Krubitzer_etal_1995,Tachyglossus aculeatus,E10,A,A,13.150549458427111,flag_no_de
 Krubitzer_etal_1995,Tachyglossus aculeatus,E11,A,A,12.120128232996084,flag_no_denominator
 Krubitzer_etal_1995,Tachyglossus aculeatus,E2,A,A,6.494309580449827,flag_borderline_species_region
 Krubitzer_etal_1995,Tachyglossus aculeatus,E2,A,A,6.494309580449827,flag_no_denominator
-Lyon_etal_1998,Tupaia belangeri,96-12,S,S,32.90405619957604,flag_mixed_hemispheres
-Lyon_etal_1998,Tupaia belangeri,96-12,S,S,32.90405619957604,flag_insufficient_comparison
-Lyon_etal_1998,Tupaia belangeri,96-12,S,S,32.90405619957604,flag_no_denominator
+Lyon_etal_1998,Tupaia belangeri,96-12,S,S,33.31047839345359,flag_mixed_hemispheres
+Lyon_etal_1998,Tupaia belangeri,96-12,S,S,33.31047839345359,flag_insufficient_comparison
+Lyon_etal_1998,Tupaia belangeri,96-12,S,S,33.31047839345359,flag_no_denominator
 Lyon_etal_1998,Tupaia belangeri,96-12,V1,V1 (area 17),85.91542091836733,flag_no_denominator
 Lyon_etal_1998,Tupaia belangeri,96-43,A,A,22.688395182291664,flag_no_denominator
-Lyon_etal_1998,Tupaia belangeri,96-43,S,S,27.65912214878292,flag_insufficient_comparison
-Lyon_etal_1998,Tupaia belangeri,96-43,S,S,27.65912214878292,flag_no_denominator
-Lyon_etal_1998,Tupaia belangeri,96-43,V1,V1 (area 17),75.42382573146446,flag_within_specimen_discordant
-Lyon_etal_1998,Tupaia belangeri,96-43,V1,V1 (area 17),75.42382573146446,flag_no_denominator
-Lyon_etal_1998,Tupaia belangeri,96-43,V2,V2 (area 18),23.248616536458332,flag_insufficient_comparison
-Lyon_etal_1998,Tupaia belangeri,96-43,V2,V2 (area 18),23.248616536458332,flag_no_denominator
+Lyon_etal_1998,Tupaia belangeri,96-43,S,S,27.471649275519034,flag_insufficient_comparison
+Lyon_etal_1998,Tupaia belangeri,96-43,S,S,27.471649275519034,flag_no_denominator
+Lyon_etal_1998,Tupaia belangeri,96-43,V1,V1 (area 17),74.49200878267973,flag_no_denominator
+Lyon_etal_1998,Tupaia belangeri,96-43,V2,V2 (area 18),25.110487196180554,flag_insufficient_comparison
+Lyon_etal_1998,Tupaia belangeri,96-43,V2,V2 (area 18),25.110487196180554,flag_no_denominator
 Lyon_etal_1998,Tupaia belangeri,96-56,A,A,7.299502906592681,flag_no_denominator
 Lyon_etal_1998,Tupaia belangeri,96-56,TI,TI,4.165244741281776,flag_no_denominator
 Lyon_etal_1998,Tupaia belangeri,96-66,TI,TI,4.4903409068161535,flag_no_denominator

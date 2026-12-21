@@ -1,0 +1,2 @@
+paper,view,pdf_page,figure,label,specimen,prior_member,prior_mask_pixels,previous_area_mm2,revised_area_mm2,reason
+Frost_etal_2000,fig02_9211_sensory,6,2,S1_snout,9211,00_S1_snout.roi,10092,NA,NA,The inferior ends of the snout boundary are open. Removed the obsolete horizontal closure from the active archives. The measurement was already missing.

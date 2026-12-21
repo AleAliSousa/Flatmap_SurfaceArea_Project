@@ -501,7 +501,7 @@
       "map_id": "fig02",
       "field_a": "PITd",
       "field_b": "PITv",
-      "overlap_pixels": 34,
+      "overlap_pixels": 35,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -509,7 +509,7 @@
       "map_id": "fig02",
       "field_a": "PITd",
       "field_b": "CITd",
-      "overlap_pixels": 188,
+      "overlap_pixels": 128,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -541,7 +541,7 @@
       "map_id": "fig02",
       "field_a": "PITd",
       "field_b": "VOT",
-      "overlap_pixels": 27,
+      "overlap_pixels": 26,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -557,7 +557,7 @@
       "map_id": "fig02",
       "field_a": "PITv",
       "field_b": "CITv",
-      "overlap_pixels": 68,
+      "overlap_pixels": 53,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -565,7 +565,7 @@
       "map_id": "fig02",
       "field_a": "PITv",
       "field_b": "TF",
-      "overlap_pixels": 78,
+      "overlap_pixels": 77,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -573,7 +573,7 @@
       "map_id": "fig02",
       "field_a": "PITv",
       "field_b": "VOT",
-      "overlap_pixels": 125,
+      "overlap_pixels": 82,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -581,7 +581,7 @@
       "map_id": "fig02",
       "field_a": "CITd",
       "field_b": "CITv",
-      "overlap_pixels": 21,
+      "overlap_pixels": 25,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -613,7 +613,7 @@
       "map_id": "fig02",
       "field_a": "CITv",
       "field_b": "TF",
-      "overlap_pixels": 137,
+      "overlap_pixels": 131,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -677,7 +677,7 @@
       "map_id": "fig02",
       "field_a": "TF",
       "field_b": "VOT",
-      "overlap_pixels": 40,
+      "overlap_pixels": 56,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -1043,6 +1043,14 @@
     },
     {
       "map_id": "fig02",
+      "field_a": "ER posterior",
+      "field_b": "Subicular strip 2",
+      "overlap_pixels": 3,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig02",
       "field_a": "V1",
       "field_b": "V2",
       "overlap_pixels": 22,
@@ -1107,9 +1115,17 @@
     },
     {
       "map_id": "fig02",
+      "field_a": "TH",
+      "field_b": "Subicular strip 1",
+      "overlap_pixels": 27,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig02",
       "field_a": "VOT",
       "field_b": "V4",
-      "overlap_pixels": 182,
+      "overlap_pixels": 187,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -1134,6 +1150,38 @@
       "field_a": "V2",
       "field_b": "VP",
       "overlap_pixels": 172,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig02",
+      "field_a": "CA1",
+      "field_b": "CA3",
+      "overlap_pixels": 81,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig02",
+      "field_a": "CA1",
+      "field_b": "Subicular strip 3",
+      "overlap_pixels": 40,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig02",
+      "field_a": "Subicular strip 1",
+      "field_b": "Subicular strip 2",
+      "overlap_pixels": 19,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig02",
+      "field_a": "Subicular strip 2",
+      "field_b": "Subicular strip 3",
+      "overlap_pixels": 24,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     }

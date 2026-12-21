@@ -45,7 +45,7 @@
       "map_id": "fig05_panel4",
       "field_a": "A-I",
       "field_b": "R",
-      "overlap_pixels": 73,
+      "overlap_pixels": 60,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },

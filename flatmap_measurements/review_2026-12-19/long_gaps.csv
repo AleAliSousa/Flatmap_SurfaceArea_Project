@@ -1,0 +1,15 @@
+index,paper,view,label,longest_run_native_px,interpretation
+1,Beck_Kaas_1998,fig04,DM estimated envelope,160.5,DM is an inferred envelope behind a large injection. The visible oval is the injection. A unique field border cannot be recovered here.
+2,Beck_Kaas_1998,fig07,DM estimated envelope,165.9,DM is an inferred envelope behind a large injection. The visible oval is the injection. A unique field border cannot be recovered here.
+3,Burman_etal_2008,fig06C_CJ61,M1_dorsal_projection,109.0,Straight clipping at the panel limit. The visible projection has no medial continuation in this panel.
+4,Burman_etal_2008,fig09A_CJ58R_flatmap,ER,146.3,Rejected outline with no reproducible closure in the scan.
+5,Catania_etal_1999,fig11B_scinereus_V1,V1,104.2,A diffuse stain transition defines the edge of the V1 oval. There is no printed boundary line.
+6,Felleman_VanEssen_1991,fig02,TF,113.8,Low contrast at the gray transition. The composite uses the source color reference to resolve identity. Exact placement is uncertain.
+7,Felleman_VanEssen_1991,fig02,TH,116.9,Low contrast at the gray transition. The composite uses the source color reference to resolve identity. Exact placement is uncertain.
+8,Felleman_VanEssen_1991,fig02,V4,126.0,Low contrast at the gray transition. The composite uses the source color reference to resolve identity. Exact placement is uncertain.
+9,Halley_etal_2025,fig04B_K22_03,PM_M1_sampled_extent,116.8,Clipped sampling window in a partial map. No complete M1 perimeter.
+10,Krubitzer_Kaas_1990,fig06B,17,111.7,Frame of a visible patch or closure across open strip ends. No new complete-field measurement.
+11,Krubitzer_Kaas_1990,fig10A,18,146.0,Frame of a visible patch or closure across open strip ends. No new complete-field measurement.
+12,Krubitzer_Kaas_1990,fig10B,18,250.0,Frame of a visible patch or closure across open strip ends. No new complete-field measurement.
+13,Krubitzer_Kaas_1990,fig11A,18,122.3,Frame of a visible patch or closure across open strip ends. No new complete-field measurement.
+14,Neafsey_etal_1986,fig08A_vibrissae,vibrissae,129.5,The tracing follows the center of the broad printed stroke. The stroke edges are farther than five pixels from its center.

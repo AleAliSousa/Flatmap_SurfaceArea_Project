@@ -1,4 +1,8 @@
 map_id,label,extent,vertices,source_render_pixels_per_pdf_point,source_visual_check,tracing_method,anatomical_certification
+box03B_marmoset,AI,complete,124,4,enlarged perimeter reviewed; short symbol continuations documented,source-guided dense tracing,pending
+box03B_marmoset,VI,approximate,642,4,enlarged perimeter reviewed; short symbol continuations documented,source-guided dense tracing,pending
+fig01_echidna,S + V,approximate,218,4,enlarged perimeter reviewed; short symbol continuations documented,source-guided dense tracing,pending
+fig01_echidna,A + S,approximate,222,4,enlarged perimeter reviewed; short symbol continuations documented,source-guided dense tracing,pending
 fig01_flying_fox,MT,complete,31,4,enlarged perimeter reviewed; short symbol continuations documented,Manually positioned source-envelope vertices with sub-stroke interpolation at occluding text,pending
 fig01_macaque,FST,complete,35,4,enlarged perimeter reviewed; short symbol continuations documented,source-perimeter extraction with annotation repair and local stroke-scale smoothing,pending
 fig01_macaque,R,complete,17,4,enlarged perimeter reviewed; short symbol continuations documented,source-perimeter extraction with annotation repair and local stroke-scale smoothing,pending
@@ -25,6 +29,9 @@ fig01_marmoset,DLr + DLc,complete,57,4,enlarged perimeter reviewed; short symbol
 fig01_squirrel,AUD,complete,29,4,enlarged perimeter reviewed; short symbol continuations documented,Manually positioned source-envelope vertices with sub-stroke interpolation at occluding text,pending
 fig01_squirrel,R,complete,27,4,enlarged perimeter reviewed; short symbol continuations documented,Manually positioned source-envelope vertices with sub-stroke interpolation at occluding text,pending
 fig01_squirrel,TP,complete,51,4,enlarged perimeter reviewed; short symbol continuations documented,"Dense closed source compartment contour, visually reviewed",pending
+fig01_squirrel,OTc,approximate,118,4,enlarged perimeter reviewed; short symbol continuations documented,source-guided dense tracing,pending
+fig01_squirrel,OTm,approximate,148,4,enlarged perimeter reviewed; short symbol continuations documented,source-guided dense tracing,pending
+fig01_squirrel,OTr,approximate,138,4,enlarged perimeter reviewed; short symbol continuations documented,source-guided dense tracing,pending
 fig02_ghost_bat,SII,complete,27,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
 fig02_ghost_bat,V,complete,37,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
 fig02_platypus,M bill,complete,54,4,enlarged perimeter reviewed; short symbol continuations documented,"Dense closed source compartment contour, visually reviewed",pending

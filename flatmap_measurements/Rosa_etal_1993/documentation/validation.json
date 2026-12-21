@@ -1,13 +1,19 @@
 {
   "processed_views": 8,
-  "measured_fields": 107,
-  "unmeasured_fields": 124,
+  "measured_fields": 127,
+  "unmeasured_fields": 110,
   "overlaps": [
     {
       "map_id": "fig03C_schematic",
       "field_a": "V1",
       "field_b": "V2",
-      "overlap_pixels": 261
+      "overlap_pixels": 13
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 48
     },
     {
       "map_id": "fig05A_case1",
@@ -20,6 +26,18 @@
       "field_a": "PIP",
       "field_b": "VIP",
       "overlap_pixels": 5
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 63
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "PIP",
+      "field_b": "DI",
+      "overlap_pixels": 27
     },
     {
       "map_id": "fig05A_case1",
@@ -41,9 +59,21 @@
     },
     {
       "map_id": "fig05A_case1",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 644
+    },
+    {
+      "map_id": "fig05A_case1",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 27
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 13
     },
     {
       "map_id": "fig05A_case1",
@@ -52,10 +82,46 @@
       "overlap_pixels": 1
     },
     {
+      "map_id": "fig05A_case1",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 67
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 62
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 231
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "V1",
+      "field_b": "V2",
+      "overlap_pixels": 20
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 33
+    },
+    {
       "map_id": "fig06A_case2",
       "field_a": "PIP",
       "field_b": "LIP_combined",
       "overlap_pixels": 6
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 120
     },
     {
       "map_id": "fig06A_case2",
@@ -83,9 +149,27 @@
     },
     {
       "map_id": "fig06A_case2",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 561
+    },
+    {
+      "map_id": "fig06A_case2",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 26
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "LIP_combined",
+      "field_b": "V3+DM",
+      "overlap_pixels": 16
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 20
     },
     {
       "map_id": "fig06A_case2",
@@ -94,10 +178,46 @@
       "overlap_pixels": 12
     },
     {
+      "map_id": "fig06A_case2",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 86
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 58
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 146
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "V1",
+      "field_b": "V2",
+      "overlap_pixels": 6
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 64
+    },
+    {
       "map_id": "fig07A_case3",
       "field_a": "PIP",
       "field_b": "LIP_combined",
-      "overlap_pixels": 11
+      "overlap_pixels": 16
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 18
     },
     {
       "map_id": "fig07A_case3",
@@ -125,9 +245,21 @@
     },
     {
       "map_id": "fig07A_case3",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 532
+    },
+    {
+      "map_id": "fig07A_case3",
       "field_a": "LIP_combined",
       "field_b": "VIP",
-      "overlap_pixels": 9
+      "overlap_pixels": 12
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 15
     },
     {
       "map_id": "fig07A_case3",
@@ -136,16 +268,58 @@
       "overlap_pixels": 3
     },
     {
+      "map_id": "fig07A_case3",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 106
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 55
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 191
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "DI",
+      "field_b": "V4",
+      "overlap_pixels": 1
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 92
+    },
+    {
       "map_id": "fig08A_case4",
       "field_a": "PIP",
       "field_b": "LIP_combined",
-      "overlap_pixels": 15
+      "overlap_pixels": 8
     },
     {
       "map_id": "fig08A_case4",
       "field_a": "PIP",
       "field_b": "VIP",
-      "overlap_pixels": 2
+      "overlap_pixels": 1
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 69
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "PIP",
+      "field_b": "DI",
+      "overlap_pixels": 15
     },
     {
       "map_id": "fig08A_case4",
@@ -173,15 +347,63 @@
     },
     {
       "map_id": "fig08A_case4",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 506
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V2",
+      "field_b": "POm",
+      "overlap_pixels": 44
+    },
+    {
+      "map_id": "fig08A_case4",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 10
     },
     {
       "map_id": "fig08A_case4",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 21
+    },
+    {
+      "map_id": "fig08A_case4",
       "field_a": "MST_combined",
       "field_b": "V4t",
       "overlap_pixels": 2
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 69
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 51
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 189
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V3+DM",
+      "field_b": "POm",
+      "overlap_pixels": 4
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 60
     },
     {
       "map_id": "fig09A_case5",
@@ -194,6 +416,18 @@
       "field_a": "PIP",
       "field_b": "VIP",
       "overlap_pixels": 1
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 80
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "PIP",
+      "field_b": "DI",
+      "overlap_pixels": 14
     },
     {
       "map_id": "fig09A_case5",
@@ -221,15 +455,63 @@
     },
     {
       "map_id": "fig09A_case5",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 414
+    },
+    {
+      "map_id": "fig09A_case5",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 30
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 11
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 68
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 44
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 188
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 68
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "PO",
+      "field_b": "POd",
+      "overlap_pixels": 12
     },
     {
       "map_id": "fig10A_case6",
       "field_a": "PIP",
       "field_b": "VIP",
       "overlap_pixels": 6
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "PIP",
+      "field_b": "POd",
+      "overlap_pixels": 23
     },
     {
       "map_id": "fig10A_case6",
@@ -257,12 +539,45 @@
     },
     {
       "map_id": "fig10A_case6",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 632
+    },
+    {
+      "map_id": "fig10A_case6",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 10
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 16
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 59
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 167
     }
   ],
   "native_imagej_roundtrip": "passed",
   "anatomical_review": "provisional; pending user review",
-  "reference_comparison": "not_run; core workflow does not require reference data"
+  "reference_comparison": "not_run; core workflow does not require reference data",
+  "geometry_overlap_audit": "passed; no undeclared interior overlaps; explicitly declared parent/subregion pairs are non-additive",
+  "not_yet_digitized_fields": 0,
+  "pending_anatomical_review_fields": 21,
+  "fully_digitized": false,
+  "all_numbered_figures_assessed": true,
+  "numbered_figures_assessed": 12,
+  "assessment_status": "defensible contours measured; unresolved anatomical boundaries remain NA",
+  "whole_neocortex_summary": "unavailable; no independently established complete-neocortex view",
+  "source_visual_review": "completed; anatomical certification pending"
 }

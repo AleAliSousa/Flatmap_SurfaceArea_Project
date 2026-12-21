@@ -2,6 +2,22 @@
   "overlap_method": "Each binary mask eroded by a 5x5 square (two pixels per side); report intersection before and after erosion. This is a geometry diagnostic, not uncertainty estimation.",
   "overlaps": [
     {
+      "map_id": "fig03C_schematic",
+      "field_a": "V1",
+      "field_b": "V2",
+      "overlap_pixels": 13,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 48,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
       "map_id": "fig05A_case1",
       "field_a": "PIP",
       "field_b": "LIP_combined",
@@ -14,6 +30,22 @@
       "field_a": "PIP",
       "field_b": "VIP",
       "overlap_pixels": 5,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 63,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "PIP",
+      "field_b": "DI",
+      "overlap_pixels": 27,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -43,9 +75,25 @@
     },
     {
       "map_id": "fig05A_case1",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 644,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig05A_case1",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 27,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 13,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -58,10 +106,58 @@
       "interpretation": "shared-border raster sliver"
     },
     {
+      "map_id": "fig05A_case1",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 67,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 62,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig05A_case1",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 231,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "V1",
+      "field_b": "V2",
+      "overlap_pixels": 20,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 33,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
       "map_id": "fig06A_case2",
       "field_a": "PIP",
       "field_b": "LIP_combined",
       "overlap_pixels": 6,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 120,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -99,9 +195,33 @@
     },
     {
       "map_id": "fig06A_case2",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 561,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 26,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "LIP_combined",
+      "field_b": "V3+DM",
+      "overlap_pixels": 16,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 20,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -114,10 +234,58 @@
       "interpretation": "shared-border raster sliver"
     },
     {
+      "map_id": "fig06A_case2",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 86,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 58,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig06A_case2",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 146,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "V1",
+      "field_b": "V2",
+      "overlap_pixels": 6,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 64,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
       "map_id": "fig07A_case3",
       "field_a": "PIP",
       "field_b": "LIP_combined",
-      "overlap_pixels": 11,
+      "overlap_pixels": 16,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 18,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -155,9 +323,25 @@
     },
     {
       "map_id": "fig07A_case3",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 532,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
       "field_a": "LIP_combined",
       "field_b": "VIP",
-      "overlap_pixels": 9,
+      "overlap_pixels": 12,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 15,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -170,10 +354,50 @@
       "interpretation": "shared-border raster sliver"
     },
     {
+      "map_id": "fig07A_case3",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 106,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 55,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 191,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig07A_case3",
+      "field_a": "DI",
+      "field_b": "V4",
+      "overlap_pixels": 1,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 92,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
       "map_id": "fig08A_case4",
       "field_a": "PIP",
       "field_b": "LIP_combined",
-      "overlap_pixels": 15,
+      "overlap_pixels": 8,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -181,7 +405,23 @@
       "map_id": "fig08A_case4",
       "field_a": "PIP",
       "field_b": "VIP",
-      "overlap_pixels": 2,
+      "overlap_pixels": 1,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 69,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "PIP",
+      "field_b": "DI",
+      "overlap_pixels": 15,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -219,6 +459,22 @@
     },
     {
       "map_id": "fig08A_case4",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 506,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V2",
+      "field_b": "POm",
+      "overlap_pixels": 44,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 10,
@@ -227,9 +483,57 @@
     },
     {
       "map_id": "fig08A_case4",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 21,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
       "field_a": "MST_combined",
       "field_b": "V4t",
       "overlap_pixels": 2,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 69,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 51,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 189,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig08A_case4",
+      "field_a": "V3+DM",
+      "field_b": "POm",
+      "overlap_pixels": 4,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 60,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -246,6 +550,22 @@
       "field_a": "PIP",
       "field_b": "VIP",
       "overlap_pixels": 1,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "PIP",
+      "field_b": "V3+DM",
+      "overlap_pixels": 80,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "PIP",
+      "field_b": "DI",
+      "overlap_pixels": 14,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -283,9 +603,65 @@
     },
     {
       "map_id": "fig09A_case5",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 414,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 30,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 11,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "V4t",
+      "field_b": "V4",
+      "overlap_pixels": 68,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 44,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig09A_case5",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 188,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "PO",
+      "field_b": "V3+DM",
+      "overlap_pixels": 68,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "PO",
+      "field_b": "POd",
+      "overlap_pixels": 12,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -294,6 +670,14 @@
       "field_a": "PIP",
       "field_b": "VIP",
       "overlap_pixels": 6,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "PIP",
+      "field_b": "POd",
+      "overlap_pixels": 23,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     },
@@ -331,9 +715,41 @@
     },
     {
       "map_id": "fig10A_case6",
+      "field_a": "V2",
+      "field_b": "V3+DM",
+      "overlap_pixels": 632,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig10A_case6",
       "field_a": "LIP_combined",
       "field_b": "VIP",
       "overlap_pixels": 10,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "LIP_combined",
+      "field_b": "DI",
+      "overlap_pixels": 16,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "V3+DM",
+      "field_b": "DI",
+      "overlap_pixels": 59,
+      "overlap_after_eroding_both_masks_2px": 0,
+      "interpretation": "shared-border raster sliver"
+    },
+    {
+      "map_id": "fig10A_case6",
+      "field_a": "V3+DM",
+      "field_b": "V4",
+      "overlap_pixels": 167,
       "overlap_after_eroding_both_masks_2px": 0,
       "interpretation": "shared-border raster sliver"
     }

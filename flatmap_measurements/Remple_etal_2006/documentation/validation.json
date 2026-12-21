@@ -7,49 +7,49 @@
       "map_id": "fig07A_320_sensory",
       "field_a": "V1_visible_component",
       "field_b": "V2",
-      "overlap_pixels": 104
+      "overlap_pixels": 95
     },
     {
       "map_id": "fig07A_320_sensory",
       "field_a": "S1_3b",
       "field_b": "S2_PV_modules",
-      "overlap_pixels": 151
+      "overlap_pixels": 1
     },
     {
       "map_id": "fig07B_320_S1_subregions",
       "field_a": "S1_foot",
       "field_b": "S1_forelimb",
-      "overlap_pixels": 12
+      "overlap_pixels": 14
     },
     {
       "map_id": "fig07B_320_S1_subregions",
       "field_a": "S1_forelimb",
       "field_b": "S1_unlabelled_intermediate_strip",
-      "overlap_pixels": 21
+      "overlap_pixels": 26
     },
     {
       "map_id": "fig07B_320_S1_subregions",
       "field_a": "S1_unlabelled_intermediate_strip",
       "field_b": "S1_face",
-      "overlap_pixels": 21
+      "overlap_pixels": 20
     },
     {
       "map_id": "fig07B_320_S1_subregions",
       "field_a": "S1_face",
       "field_b": "S1_oral",
-      "overlap_pixels": 28
+      "overlap_pixels": 41
     },
     {
       "map_id": "fig08A_310R_S1",
       "field_a": "S1_3b",
       "field_b": "S1_face_oral",
-      "overlap_pixels": 29320
+      "overlap_pixels": 27842
     },
     {
       "map_id": "fig08C_320L_S1",
       "field_a": "S1_3b",
       "field_b": "S1_face_oral",
-      "overlap_pixels": 26661
+      "overlap_pixels": 24221
     }
   ],
   "native_imagej_roundtrip": "passed",

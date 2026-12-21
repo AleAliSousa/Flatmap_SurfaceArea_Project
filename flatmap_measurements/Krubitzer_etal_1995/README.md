@@ -1,3 +1,7 @@
+**19 December 2026 update** · [Review the current contours](../review_2026-12-19/index.html) · [Area changes](../review_2026-12-19/area_changes.csv)
+
+This dataset now has 21 regional masks across 17 traced views. This review revised 1 existing contours and added 0 regions. Current per-view JSON and CSV files supersede earlier counts and historical previews below.
+
 **Published text scale checks:** [approximate A and V dimensions and small auditory patches](documentation/text_scale_checks.md) are retained here as source checks for the provisional tracings, not as independent field-area data.
 
 <!-- missing-region-actions-2026-10-20 -->

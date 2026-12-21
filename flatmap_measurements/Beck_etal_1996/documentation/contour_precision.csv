@@ -26,10 +26,10 @@ fig03_93_88,PV,complete,106,4,enlarged perimeter reviewed; short symbol continua
 fig04,S1,complete,122,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
 fig07A,S2,complete,427,4,enlarged perimeter reviewed; short symbol continuations documented,"Source-reviewed contour revision, 2026-10-31; see project_review_2026-10-31",pending
 fig07B,S2,complete,142,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
-fig08,S2,complete,233,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
-fig08,PV,complete,194,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
-fig09,S2,complete,214,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
-fig09,PV,complete,166,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
+fig08,S2,complete,320,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
+fig08,PV,complete,280,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
+fig09,S2,complete,323,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
+fig09,PV,complete,275,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
 fig10A,PV,complete,544,4,enlarged perimeter reviewed; short symbol continuations documented,"Source-reviewed contour revision, 2026-10-31; see project_review_2026-10-31",pending
 fig10B,PV,complete,682,4,enlarged perimeter reviewed; short symbol continuations documented,"Source-reviewed contour revision, 2026-10-31; see project_review_2026-10-31",pending
 fig11_92_78,Aud,complete_drawn_component_projection_uncertain,491,4,enlarged perimeter reviewed; short symbol continuations documented,Source-guided manual envelope; shared boundary paths reused,pending
@@ -42,7 +42,7 @@ fig12A,SR,complete,155,4,enlarged perimeter reviewed; short symbol continuations
 fig12B,S1,complete,86,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
 fig12B,SC,complete,75,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
 fig12B,SR,complete,101,4,enlarged perimeter reviewed; short symbol continuations documented,Manually identified anatomical envelope with regularized stroke-center following,pending
-fig15,S2,complete,119,4,enlarged perimeter reviewed; short symbol continuations documented,Dense source-guided white-stroke contour,pending
+fig15,S2,complete,868,4,enlarged perimeter reviewed; short symbol continuations documented,Dense source-guided white-stroke contour,pending
 fig16,V1,complete,92,4,enlarged perimeter reviewed; short symbol continuations documented,Regularized source-envelope following; pixel staircases suppressed before fitting to continuous printed stroke,pending
 fig16,S2,complete,98,4,enlarged perimeter reviewed; short symbol continuations documented,Regularized source-envelope following; pixel staircases suppressed before fitting to continuous printed stroke,pending
 fig16,CT,complete,47,4,enlarged perimeter reviewed; short symbol continuations documented,Regularized source-envelope following; pixel staircases suppressed before fitting to continuous printed stroke,pending
